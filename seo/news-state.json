@@ -1,10 +1,84 @@
 {
   "version": 3,
-  "last_generated_at": "2026-11-28T08:56:51.903196+00:00",
+  "last_generated_at": "2026-11-29T08:50:43.406700+00:00",
   "source_errors": [
     "Unity Discussions Latest: HTTP Error 403: Forbidden"
   ],
   "pages": [
+    {
+      "date": "2026-11-29",
+      "path": "/public/news/2026-11-29-unity-il2cpp-reverse-engineering-news.html",
+      "title": "Unity IL2CPP & IL2CPP decompilation News — November 29, 2026",
+      "description": "Curated Unity IL2CPP, IL2CPP decompilation updates for developers and security researchers. 3 relevant releases and technical developments with original sour…",
+      "item_count": 3,
+      "new_item_count": 3,
+      "updated_at": "2026-11-29T08:50:43.406700+00:00",
+      "entries": [
+        {
+          "entry_id": "51cd08779535b0d6a19cc4fc89d28641ac875b8a4ddf7fdfc4d094f0ac8b4084",
+          "title": "ddxnyy/phasmo-mod-menu — trending GitHub repository",
+          "url": "https://github.com/ddxnyy/phasmo-mod-menu",
+          "summary": "Phasmo Mod Menu: Ghost ESP, Fullbright, Sanity and Evidence Readout, Ghost-Type Guesser, Teleport Ke GitHub discovery signal: 210 stars, 0 forks, 0 open issues; language HTML; last pushed 2026-11-29. Topics: il2cpp-modding, phasmo, phasmophobia, phasmophobia-menu, phasmophobia-trainer-menu.",
+          "source": "GitHub Hot IL2CPP Projects",
+          "source_url": "https://api.github.com/search/repositories?q=il2cpp+in%3Aname%2Cdescription%2Creadme+created%3A%3E%3D2026-08-01+archived%3Afalse+fork%3Afalse+stars%3A%3E%3D2&sort=stars&order=desc&per_page=30",
+          "category": "github-hot-il2cpp",
+          "published": "2026-11-26T22:54:29+00:00",
+          "trust": 8,
+          "source_boost": 22,
+          "topic_terms": [
+            "Unity IL2CPP",
+            "IL2CPP decompilation"
+          ],
+          "matched_terms": [
+            "Unity IL2CPP",
+            "IL2CPP decompilation"
+          ],
+          "score": 56
+        },
+        {
+          "entry_id": "45850c750d32dd80d65e753b624456e1b08a60afbb803d964ff3eb107fa19a80",
+          "title": "Bump NUnit.Analyzers from 4.14.0 to 4.15.0 (#617)",
+          "url": "https://github.com/SamboyCoding/Cpp2IL/commit/e57e5d5f1ccf7e59ee8e6ef90c4d267a2ab84d5b",
+          "summary": "Bump NUnit.Analyzers from 4.14.0 to 4.15.0 (#617)",
+          "source": "Cpp2IL Development Commits",
+          "source_url": "https://github.com/SamboyCoding/Cpp2IL/commits/development.atom",
+          "category": "il2cpp-core",
+          "published": "2026-11-28T14:51:55+00:00",
+          "trust": 9,
+          "source_boost": 7,
+          "topic_terms": [
+            "Unity IL2CPP",
+            "IL2CPP decompilation"
+          ],
+          "matched_terms": [
+            "Unity IL2CPP",
+            "IL2CPP decompilation"
+          ],
+          "score": 31
+        },
+        {
+          "entry_id": "a0a0d2b8f82e199a4c44015f1589a02a65ae47d494cb571d15dfdcf217a656be",
+          "title": "Bump xunit.v3 from 4.0.0 to 4.0.1 (#618)",
+          "url": "https://github.com/SamboyCoding/Cpp2IL/commit/07b253c630a80aea735c4698bd9a518a51c007a0",
+          "summary": "Bump xunit.v3 from 4.0.0 to 4.0.1 (#618)",
+          "source": "Cpp2IL Development Commits",
+          "source_url": "https://github.com/SamboyCoding/Cpp2IL/commits/development.atom",
+          "category": "il2cpp-core",
+          "published": "2026-11-28T14:50:58+00:00",
+          "trust": 9,
+          "source_boost": 7,
+          "topic_terms": [
+            "Unity IL2CPP",
+            "IL2CPP decompilation"
+          ],
+          "matched_terms": [
+            "Unity IL2CPP",
+            "IL2CPP decompilation"
+          ],
+          "score": 31
+        }
+      ]
+    },
     {
       "date": "2026-11-28",
       "path": "/public/news/2026-11-28-unity-il2cpp-reverse-engineering-news.html",
