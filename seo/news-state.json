@@ -1,10 +1,102 @@
 {
   "version": 3,
-  "last_generated_at": "2026-11-29T08:50:43.406700+00:00",
+  "last_generated_at": "2026-11-30T09:56:38.820342+00:00",
   "source_errors": [
     "Unity Discussions Latest: HTTP Error 403: Forbidden"
   ],
   "pages": [
+    {
+      "date": "2026-11-30",
+      "path": "/public/news/2026-11-30-unity-il2cpp-reverse-engineering-news.html",
+      "title": "Unity IL2CPP & IL2CPP decompilation News — November 30, 2026",
+      "description": "Curated Unity IL2CPP, IL2CPP decompilation updates for developers and security researchers. 4 relevant releases and technical developments with original sour…",
+      "item_count": 4,
+      "new_item_count": 4,
+      "updated_at": "2026-11-30T09:56:38.820342+00:00",
+      "entries": [
+        {
+          "entry_id": "21f2da026d574b15435e5c01c05ff23388f3227acd09763547877dfb87e2e19e",
+          "title": "Delta-0126/unity-game-modding-framework — trending GitHub repository",
+          "url": "https://github.com/Delta-0126/unity-game-modding-framework",
+          "summary": "Free open-source Unity game mod loader and plugin framework for Mono, IL2CPP, XNA and .NET games on Windows. GitHub discovery signal: 268 stars, 0 forks, 0 open issues; language C#; last pushed 2026-11-29. Topics: bepinex, csharp, dotnet, framework, game-development, game-modding, il2cpp, mod-loader, modding, modloader.",
+          "source": "GitHub Hot IL2CPP Projects",
+          "source_url": "https://api.github.com/search/repositories?q=il2cpp+in%3Aname%2Cdescription%2Creadme+created%3A%3E%3D2026-08-02+archived%3Afalse+fork%3Afalse+stars%3A%3E%3D2&sort=stars&order=desc&per_page=30",
+          "category": "github-hot-il2cpp",
+          "published": "2026-11-29T10:12:21+00:00",
+          "trust": 8,
+          "source_boost": 22,
+          "topic_terms": [
+            "Unity IL2CPP",
+            "IL2CPP decompilation"
+          ],
+          "matched_terms": [
+            "Unity IL2CPP",
+            "IL2CPP decompilation",
+            "Unity runtime tooling"
+          ],
+          "score": 63
+        },
+        {
+          "entry_id": "8eb454c8792df9157b63f74f6048309b2d81cb924e7fa38e93c9cf34a29e94d1",
+          "title": "splashxmoon/friday-code — trending GitHub repository",
+          "url": "https://github.com/splashxmoon/friday-code",
+          "summary": "One app for all your coding agents. Run Claude Code, Codex, Cursor and 20 more side by side, or hand them a job. Runs local models too (Ollama, LM Studio, llama.cpp). GitHub discovery signal: 133 stars, 27 forks, 5 open issues; language TypeScript; last pushed 2026-11-30. Topics: ade, agent-orchestration, agentic-coding, ai-agents, ai-coding, claude-code, codex, coding-agents, cursor, desktop-app.",
+          "source": "GitHub Hot Frida Tools",
+          "source_url": "https://api.github.com/search/repositories?q=frida+in%3Aname%2Cdescription%2Creadme+created%3A%3E%3D2026-09-01+archived%3Afalse+fork%3Afalse+stars%3A%3E%3D3&sort=stars&order=desc&per_page=30",
+          "category": "github-hot-dynamic",
+          "published": "2026-10-26T04:31:26+00:00",
+          "trust": 8,
+          "source_boost": 15,
+          "topic_terms": [
+            "Dynamic instrumentation",
+            "APK and IPA analysis"
+          ],
+          "matched_terms": [
+            "APK and IPA analysis",
+            "Dynamic instrumentation"
+          ],
+          "score": 48
+        },
+        {
+          "entry_id": "e32c7d33d58e2cd12e7e74eed0a9f5e580764ea24d09e88260e71fa60cfa3fda",
+          "title": "Frida 17.29.0",
+          "url": "https://github.com/frida/frida/releases/tag/17.29.0",
+          "summary": "See https://frida.re/news/ for details.",
+          "source": "Frida Releases",
+          "source_url": "https://github.com/frida/frida/releases.atom",
+          "category": "dynamic-analysis",
+          "published": "2026-11-29T20:26:36+00:00",
+          "trust": 9,
+          "source_boost": 4,
+          "topic_terms": [
+            "Dynamic instrumentation",
+            "APK and IPA analysis"
+          ],
+          "matched_terms": [
+            "APK and IPA analysis",
+            "Dynamic instrumentation"
+          ],
+          "score": 37
+        },
+        {
+          "entry_id": "5da5b090da2ff15adce493b91549b4371a5db809e07bf1afabb0f9de76584516",
+          "title": "Show HN: We checked 232 Black Friday \"was\" prices; 51 aren't in price history",
+          "url": "https://dealteacher.com/fake-discounts/",
+          "summary": "Hacker News signal: 5 points and 0 comments; submitted by dealteacherjohn; source dealteacher.com. Discussion: https://news.ycombinator.com/item?id=50677877",
+          "source": "Show HN Reverse Engineering Tools",
+          "source_url": "https://news.ycombinator.com/show",
+          "category": "community-hot",
+          "published": "2026-11-28T14:11:23+00:00",
+          "trust": 7,
+          "source_boost": 3,
+          "topic_terms": [],
+          "matched_terms": [
+            "Dynamic instrumentation"
+          ],
+          "score": 20
+        }
+      ]
+    },
     {
       "date": "2026-11-29",
       "path": "/public/news/2026-11-29-unity-il2cpp-reverse-engineering-news.html",
