@@ -1,10 +1,127 @@
 {
   "version": 3,
-  "last_generated_at": "2026-11-30T09:56:38.820342+00:00",
+  "last_generated_at": "2026-12-01T17:28:38.614186+00:00",
   "source_errors": [
     "Unity Discussions Latest: HTTP Error 403: Forbidden"
   ],
   "pages": [
+    {
+      "date": "2026-12-01",
+      "path": "/public/news/2026-12-01-unity-il2cpp-reverse-engineering-news.html",
+      "title": "APK and IPA analysis & Android reverse engineering News — December 01, 2026",
+      "description": "Curated APK and IPA analysis, Android reverse engineering updates for developers and security researchers. 5 relevant releases and technical developments wit…",
+      "item_count": 5,
+      "new_item_count": 5,
+      "updated_at": "2026-12-01T17:28:38.614186+00:00",
+      "entries": [
+        {
+          "entry_id": "5cfd5a41a4e49867e04405249e12bb062e1cb802b3237593ebb88033cf3003f5",
+          "title": "muyang520/awesome-mobile-re-mcp-skills — trending GitHub repository",
+          "url": "https://github.com/muyang520/awesome-mobile-re-mcp-skills",
+          "summary": "50+ HTTP-Audited Android & iOS Reverse Engineering MCP Servers, 9 Agent Skills & Evidence-Driven Auto-RE CLIs (IDA, Ghidra, JADX, JEB, Frida 17, mobile-mcp, Unidbg, LLDB, mitmproxy, Flutter) | 50+ 逆向 MCP 与 9 大实战 Skills GitHub discovery signal: 5 stars, 5 forks, 0 open issues; language Python; last pushed 2026-12-01. Topics: agent-skills, android-reverse-engineering, awesome-list, claude-code, claude-skills, flutter, frida, ghidra, ida-pro, ios-reverse-engineering.",
+          "source": "GitHub Hot Android Reverse Engineering",
+          "source_url": "https://api.github.com/search/repositories?q=topic%3Aandroid-reverse-engineering+created%3A%3E%3D2026-09-02+archived%3Afalse+fork%3Afalse+stars%3A%3E%3D3&sort=stars&order=desc&per_page=30",
+          "category": "github-hot-mobile",
+          "published": "2026-11-30T07:35:49+00:00",
+          "trust": 8,
+          "source_boost": 13,
+          "topic_terms": [
+            "Android reverse engineering",
+            "APK and IPA analysis"
+          ],
+          "matched_terms": [
+            "APK and IPA analysis",
+            "Android reverse engineering",
+            "iOS reverse engineering",
+            "Binary reverse engineering",
+            "Dynamic instrumentation"
+          ],
+          "score": 64
+        },
+        {
+          "entry_id": "ef867dfcd13a43bad50f2c461230bd49c91e0121cc834d40d2e8032894a3fcd8",
+          "title": "Frida 17.30.0",
+          "url": "https://github.com/frida/frida/releases/tag/17.30.0",
+          "summary": "See https://frida.re/news/ for details.",
+          "source": "Frida Releases",
+          "source_url": "https://github.com/frida/frida/releases.atom",
+          "category": "dynamic-analysis",
+          "published": "2026-11-30T18:09:17+00:00",
+          "trust": 9,
+          "source_boost": 4,
+          "topic_terms": [
+            "Dynamic instrumentation",
+            "APK and IPA analysis"
+          ],
+          "matched_terms": [
+            "APK and IPA analysis",
+            "Dynamic instrumentation"
+          ],
+          "score": 37
+        },
+        {
+          "entry_id": "3ea6641e46c1caab90ec87bfd0e2acef37589cb9554c4409bc69958a6775dd7c",
+          "title": "dev/6.1.11251",
+          "url": "https://github.com/Vector35/binaryninja-api/releases/tag/dev%2F6.1.11251",
+          "summary": "Implemented efscfsf, efscfuf, efsctsf, and efsctuf.",
+          "source": "Binary Ninja API Releases",
+          "source_url": "https://github.com/Vector35/binaryninja-api/releases.atom",
+          "category": "reverse-engineering",
+          "published": "2026-12-01T12:02:56+00:00",
+          "trust": 9,
+          "source_boost": 3,
+          "topic_terms": [
+            "Binary reverse engineering",
+            "Decompiler research"
+          ],
+          "matched_terms": [
+            "Binary reverse engineering",
+            "Decompiler research"
+          ],
+          "score": 22
+        },
+        {
+          "entry_id": "5ca102c9ffb3bd6227f43cf12d7daf5b75c0bedfc8073765600104c32769493c",
+          "title": "dev/6.1.11248: Add Shannon TOC Format parsing.",
+          "url": "https://github.com/Vector35/binaryninja-api/releases/tag/dev%2F6.1.11248",
+          "summary": "Add a core Rust plugin, transforms, that unpacks container formats in the Container Browser, starting with the Samsung Shannon modem TOC. Each format registers as its own transform, so it is detected under its own name and can be excluded on its own. A format only lists its members: a member is a range of the input, produced on request, or unavailable with a reason. A member can carry a load address and an entry point for the core to apply when it is opened. A format or decoder can ask for a password, which the plugin takes from the Container Browser or the default password setting. Files and members that cannot be extracted appear as failed children with the reason. Add the corePlugins.transforms setting and TransformContext::has_available_files to the Rust API, include the plugin in macOS app signing and the Rust license pages, and test it with Python fixtures. The plugin is not part of the Free edition.",
+          "source": "Binary Ninja API Releases",
+          "source_url": "https://github.com/Vector35/binaryninja-api/releases.atom",
+          "category": "reverse-engineering",
+          "published": "2026-11-30T20:43:29+00:00",
+          "trust": 9,
+          "source_boost": 3,
+          "topic_terms": [
+            "Binary reverse engineering",
+            "Decompiler research"
+          ],
+          "matched_terms": [
+            "Binary reverse engineering",
+            "Decompiler research"
+          ],
+          "score": 22
+        },
+        {
+          "entry_id": "c68fa4234c91c2bc11055d4feffc615b3ca2677bba848e8364b13e355f66e2f7",
+          "title": "Unity 7000.0.0 Alpha",
+          "url": "https://unity.com/releases/editor/alpha/7000.0.0a23",
+          "summary": "Unity 7000.0.0 Alpha",
+          "source": "Unity Alpha Releases",
+          "source_url": "https://unity.com/releases/editor/alpha-releases.xml",
+          "category": "unity-releases",
+          "published": "2026-12-01T15:04:55+00:00",
+          "trust": 10,
+          "source_boost": 1,
+          "topic_terms": [
+            "Unity engine releases"
+          ],
+          "matched_terms": [
+            "Unity engine releases"
+          ],
+          "score": 12
+        }
+      ]
+    },
     {
       "date": "2026-11-30",
       "path": "/public/news/2026-11-30-unity-il2cpp-reverse-engineering-news.html",
