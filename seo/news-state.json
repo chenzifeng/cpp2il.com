@@ -1,10 +1,187 @@
 {
   "version": 3,
-  "last_generated_at": "2026-12-01T17:28:38.614186+00:00",
+  "last_generated_at": "2026-12-02T22:47:57.816444+00:00",
   "source_errors": [
     "Unity Discussions Latest: HTTP Error 403: Forbidden"
   ],
   "pages": [
+    {
+      "date": "2026-12-02",
+      "path": "/public/news/2026-12-02-unity-il2cpp-reverse-engineering-news.html",
+      "title": "Android reverse engineering & Binary reverse engineering News — December 02, 2026",
+      "description": "Curated Android reverse engineering, Binary reverse engineering updates for developers and security researchers. 8 relevant releases and technical developmen…",
+      "item_count": 8,
+      "new_item_count": 8,
+      "updated_at": "2026-12-02T22:47:57.816444+00:00",
+      "entries": [
+        {
+          "entry_id": "1e7b77ecd0840152f6e61dd8437f99f1b814f6be4f2281664a60e1eaa925dd90",
+          "title": "wquguru/rea-anything — trending GitHub repository",
+          "url": "https://github.com/wquguru/rea-anything",
+          "summary": "在线版本REA，基于DSH+REA GitHub discovery signal: 55 stars, 17 forks, 0 open issues; language Go; last pushed 2026-12-02. Topics: android, apk, binary-analysis, deepseek, ghidra, ipa, jadx, llm-agent, mcp, reverse-engineering.",
+          "source": "GitHub Hot Binary Analysis",
+          "source_url": "https://api.github.com/search/repositories?q=topic%3Abinary-analysis+created%3A%3E%3D2026-08-04+archived%3Afalse+fork%3Afalse+stars%3A%3E%3D3&sort=stars&order=desc&per_page=30",
+          "category": "github-hot-re",
+          "published": "2026-11-28T02:42:08+00:00",
+          "trust": 8,
+          "source_boost": 18,
+          "topic_terms": [
+            "Binary reverse engineering",
+            "Native binary tooling"
+          ],
+          "matched_terms": [
+            "Android reverse engineering",
+            "Binary reverse engineering",
+            "Native binary tooling"
+          ],
+          "score": 53
+        },
+        {
+          "entry_id": "0c33c17ff1f4e8d412e6c1701be0f26ebf88bd1d954287f8b3b79dde4586554e",
+          "title": "v1.264.0",
+          "url": "https://github.com/bytecodealliance/wasm-tools/releases/tag/v1.264.0",
+          "summary": "What's Changed Fix handling of non-i32 resource rep s by @alexcrichton in #2804 Start supporting 64-bit memories in wit-component by @alexcrichton in #2805 Fix handling borrow<T> in memory64-based components by @alexcrichton in #2807 Add initial cm64 support to component link by @alexcrichton in #2808 Add cm64 support to \"dummy modules\" by @alexcrichton in #2809 Fix borrow<T> support in SizeAlign by @alexcrichton in #2810 Bound memory and stack use when decoding and parsing by @sansmoraxz in #2813 wasm-smith : Add support for generating arbitrary branch hints by @fitzgen in #2816 Error on single items WIT can't express instead of panicking by @sansmoraxz in #2815 Bump toml from 1.1.5+spec-1.1.0 to 1.2.1+spec-1.1.0 by @dependabot [bot] in #2818 Error on malformed WIT packages instead of panicking by @sansmoraxz in #2819 fix(wit-parser): accept a repeated export alias and return decode errors by @imikushin in #2811 Carry core types in component/instance types too by @alexcrichton in #2821 fix: Code-motion mutation retains a full syntax-tree clone at every nesting level by @xixi-box in #2825 wit-component : export Instance , Item , and MainOrAdapter types by @austindrenski in #2827 Add a github actions lock file to the repo by @alexcrichton in #2830 Fix filling out implicit function types in the text format by @alexcrichton in #2831 Limit subtype-checking work done in instantiation by @alexcrichton in #2834 Gate more debug names in wit-component by @alexcrichton in #2835 Fix validation of named types in instances by @alexcrichton in #2833 Fix an exponential blowup when merging worlds by @alexcrichton in #2836 Fix a resolving some GC-related names in component types by @alexcrichton in #2822 Fix type-checking type-imports in components by @alexcrichton in #2829 Change listings of core_types to Arc by @alexcrichton in #2838 Comment an intentional spec divergence by @alexcrichton in #2839 More budget adjustments for instantiations by @alexcrichton in #2837 Memoize whether types have pointers within them by @alexcrichton in #2842 Update cpp_demangle dependency by @alexcrichton in #2846 Check that uses of one interface agree by @sansmoraxz in #2820 Further restrict valid types of some core functions in components by @alexcrichton in #2841 wit-parser: improve ResolveErrorKind::PackageNotFound by completing knowns by @pchickey in #2849 wit-parser: return errors instead of panicking when decoding by @sansmoraxz in #2850 Disallow aliases crossing component type boundaries too by @alexcrichton in #2848 Bump wasmtime from 50.0.0 to 51.0.0 by @dependabot [bot] in #2852 fix(metadata): replace existing OCI annotation sections by @subotac in #2812 wasm-mutate: add commutativity rewrites for ne comparisons by @pethapixels-create in #2854 Release wasm-tools 1.264.0 by @github-actions[bot] in #2858 New Contributors @sansmoraxz made their first contribution in #2813 @xixi-box made their first contribution in #2825 @austindrenski made their first contribution in #2827 @subotac made their first contribution in #2812 @pethapixels-create made their first contribution in #2854 Full Changelog : v1.263.0...v1.264.0",
+          "source": "wasm-tools Releases",
+          "source_url": "https://github.com/bytecodealliance/wasm-tools/releases.atom",
+          "category": "webassembly",
+          "published": "2026-12-02T20:31:57+00:00",
+          "trust": 10,
+          "source_boost": 4,
+          "topic_terms": [
+            "WebAssembly tooling",
+            "Decompiler research"
+          ],
+          "matched_terms": [
+            "WebAssembly tooling",
+            "WebAssembly runtime",
+            "Decompiler research"
+          ],
+          "score": 39
+        },
+        {
+          "entry_id": "0e71bf54a47a22f881dc3752e2da98367701f897098f9044f83fd27781369776",
+          "title": "Frida 17.30.1",
+          "url": "https://github.com/frida/frida/releases/tag/17.30.1",
+          "summary": "See https://frida.re/news/ for details.",
+          "source": "Frida Releases",
+          "source_url": "https://github.com/frida/frida/releases.atom",
+          "category": "dynamic-analysis",
+          "published": "2026-12-02T18:34:06+00:00",
+          "trust": 9,
+          "source_boost": 4,
+          "topic_terms": [
+            "Dynamic instrumentation",
+            "APK and IPA analysis"
+          ],
+          "matched_terms": [
+            "APK and IPA analysis",
+            "Dynamic instrumentation"
+          ],
+          "score": 37
+        },
+        {
+          "entry_id": "fb5e857a10de079cb5dad996a58bf83fefbfec4cd2427264dfc57c69b45353a6",
+          "title": "v1.6.0",
+          "url": "https://github.com/BepInEx/Il2CppInterop/releases/tag/v1.6.0",
+          "summary": "Bump version",
+          "source": "Il2CppInterop Releases",
+          "source_url": "https://github.com/BepInEx/Il2CppInterop/releases.atom",
+          "category": "unity-runtime",
+          "published": "2026-12-02T20:08:25+00:00",
+          "trust": 9,
+          "source_boost": 6,
+          "topic_terms": [
+            "Unity runtime tooling",
+            "Unity IL2CPP"
+          ],
+          "matched_terms": [
+            "Unity IL2CPP",
+            "Unity runtime tooling"
+          ],
+          "score": 27
+        },
+        {
+          "entry_id": "01e16793265ec374fa733834fbe8ad62913ceae40cf5b0ff1728a29c37a4377f",
+          "title": "v10.0.8",
+          "url": "https://github.com/angr/angr/releases/tag/v10.0.8",
+          "summary": "release version 10.0.8",
+          "source": "angr Releases",
+          "source_url": "https://github.com/angr/angr/releases.atom",
+          "category": "program-analysis",
+          "published": "2026-12-01T17:48:30+00:00",
+          "trust": 9,
+          "source_boost": 4,
+          "topic_terms": [
+            "Binary reverse engineering",
+            "Decompiler research"
+          ],
+          "matched_terms": [
+            "Binary reverse engineering",
+            "Decompiler research"
+          ],
+          "score": 23
+        },
+        {
+          "entry_id": "393ae01dbf71b25ac19de96a3aab7322bfd9948c7fdd9bedeadd35f8c56002fa",
+          "title": "dev/6.1.11262: Shared Cache: Add dependency files on bndb save",
+          "url": "https://github.com/Vector35/binaryninja-api/releases/tag/dev%2F6.1.11262",
+          "summary": "Fixes #8337",
+          "source": "Binary Ninja API Releases",
+          "source_url": "https://github.com/Vector35/binaryninja-api/releases.atom",
+          "category": "reverse-engineering",
+          "published": "2026-12-02T20:17:30+00:00",
+          "trust": 9,
+          "source_boost": 3,
+          "topic_terms": [
+            "Binary reverse engineering",
+            "Decompiler research"
+          ],
+          "matched_terms": [
+            "Binary reverse engineering",
+            "Decompiler research"
+          ],
+          "score": 22
+        },
+        {
+          "entry_id": "b1f394c9fec5c2e97b80c95565bee0205333e7e464945a826c608b8b7e875577",
+          "title": "dev/6.1.11259",
+          "url": "https://github.com/Vector35/binaryninja-api/releases/tag/dev%2F6.1.11259",
+          "summary": "Fix many bugs in patching and relocation handling",
+          "source": "Binary Ninja API Releases",
+          "source_url": "https://github.com/Vector35/binaryninja-api/releases.atom",
+          "category": "reverse-engineering",
+          "published": "2026-12-01T18:32:52+00:00",
+          "trust": 9,
+          "source_boost": 3,
+          "topic_terms": [
+            "Binary reverse engineering",
+            "Decompiler research"
+          ],
+          "matched_terms": [
+            "Binary reverse engineering",
+            "Decompiler research"
+          ],
+          "score": 22
+        },
+        {
+          "entry_id": "edf87b9bd90f5a7565d74a5b8531da37d0f6f7b58d51e1a1e48d3ab8efff181f",
+          "title": "STAPIN and PinSight: Extending Intel Pin with Source-Level Semantics for AI-Assisted Program Analysis",
+          "url": "https://arxiv.org/abs/2612.00363v1",
+          "summary": "Intel Pin is a widely used dynamic binary instrumentation (DBI) framework, but its runtime data is not directly associated with source-level variables, types, or expressions. STAPIN (Symbol Table API for Pin) integrates debugger-derived source semantics with Pin's live execution state, providing Pintools with access to source variables, types, locations, scopes, and expressions during execution. Across 22 SPEC CPU2017 benchmark cases, nearly 20,000 first-use symbol queries completed successfully, with 1.21x geometric-mean overhead relative to Pin-only instrumentation. Query completion does not establish systematic semantic-value correctness, and the overhead includes context transfer and instrumentation lifecycle costs. Optimized-code and multithreaded experiments demonstrate source-aware analysis and requesting-thread association across 24,984 recorded checks. We demonstrate STAPIN through PinSight, an MCP server that enables LLM clients to construct and execute task-specific dynamic analyses. Fixed and agent-generated analyses illustrate selective observation, compiled aggregation, and a multithreaded cross-routine investigation with 33.9 million recorded correlation events. These results demonstrate the feasibility of agent-assisted source-aware instrumentation; comparisons with GDB are limited by differing observation policies and timing boundaries.",
+          "source": "arXiv Reverse Engineering Research",
+          "source_url": "https://export.arxiv.org/api/query?search_query=all%3A%22binary%20analysis%22%20OR%20all%3A%22decompilation%22%20OR%20all%3A%22WebAssembly%22%20OR%20all%3A%22program%20analysis%22&start=0&max_results=30&sortBy=submittedDate&sortOrder=descending",
+          "category": "research",
+          "published": "2026-11-30T21:05:10+00:00",
+          "trust": 9,
+          "source_boost": 3,
+          "topic_terms": [],
+          "matched_terms": [
+            "Decompiler research"
+          ],
+          "score": 21
+        }
+      ]
+    },
     {
       "date": "2026-12-01",
       "path": "/public/news/2026-12-01-unity-il2cpp-reverse-engineering-news.html",

@@ -2,19 +2,19 @@
   "version": 3,
   "keywords": {
     "trending GitHub repository": {
-      "count": 194,
+      "count": 195,
       "first_seen": "2026-07-24",
-      "last_seen": "2026-12-01"
+      "last_seen": "2026-12-02"
     },
     "trending GitHub": {
-      "count": 194,
+      "count": 195,
       "first_seen": "2026-07-24",
-      "last_seen": "2026-12-01"
+      "last_seen": "2026-12-02"
     },
     "GitHub repository": {
-      "count": 194,
+      "count": 195,
       "first_seen": "2026-07-24",
-      "last_seen": "2026-12-01"
+      "last_seen": "2026-12-02"
     },
     "Unity": {
       "count": 70,
@@ -27,9 +27,9 @@
       "last_seen": "2026-11-20"
     },
     "wasm": {
-      "count": 44,
+      "count": 45,
       "first_seen": "2026-07-20",
-      "last_seen": "2026-11-08"
+      "last_seen": "2026-12-02"
     },
     "WebAssembly": {
       "count": 41,
@@ -37,9 +37,9 @@
       "last_seen": "2026-11-23"
     },
     "metadata": {
-      "count": 34,
+      "count": 35,
       "first_seen": "2026-07-24",
-      "last_seen": "2026-11-21"
+      "last_seen": "2026-12-02"
     },
     "decompilation": {
       "count": 30,
@@ -55,6 +55,11 @@
       "count": 21,
       "first_seen": "2026-07-24",
       "last_seen": "2026-11-08"
+    },
+    "apk": {
+      "count": 19,
+      "first_seen": "2026-07-24",
+      "last_seen": "2026-12-02"
     },
     "Wasm": {
       "count": 18,
@@ -75,11 +80,6 @@
       "count": 18,
       "first_seen": "2026-07-20",
       "last_seen": "2026-11-20"
-    },
-    "apk": {
-      "count": 18,
-      "first_seen": "2026-07-24",
-      "last_seen": "2026-11-14"
     },
     "WASM": {
       "count": 16,
