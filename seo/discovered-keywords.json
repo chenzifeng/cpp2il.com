@@ -17,9 +17,9 @@
       "last_seen": "2026-12-02"
     },
     "Unity": {
-      "count": 70,
+      "count": 71,
       "first_seen": "2026-07-20",
-      "last_seen": "2026-12-01"
+      "last_seen": "2026-12-04"
     },
     "decompiler": {
       "count": 52,
@@ -56,6 +56,21 @@
       "first_seen": "2026-07-24",
       "last_seen": "2026-11-08"
     },
+    "Unity f1 LTS": {
+      "count": 19,
+      "first_seen": "2026-07-20",
+      "last_seen": "2026-12-04"
+    },
+    "Unity f1": {
+      "count": 19,
+      "first_seen": "2026-07-20",
+      "last_seen": "2026-12-04"
+    },
+    "f1 LTS": {
+      "count": 19,
+      "first_seen": "2026-07-20",
+      "last_seen": "2026-12-04"
+    },
     "apk": {
       "count": 19,
       "first_seen": "2026-07-24",
@@ -65,21 +80,6 @@
       "count": 18,
       "first_seen": "2026-07-26",
       "last_seen": "2026-11-23"
-    },
-    "Unity f1 LTS": {
-      "count": 18,
-      "first_seen": "2026-07-20",
-      "last_seen": "2026-11-20"
-    },
-    "Unity f1": {
-      "count": 18,
-      "first_seen": "2026-07-20",
-      "last_seen": "2026-11-20"
-    },
-    "f1 LTS": {
-      "count": 18,
-      "first_seen": "2026-07-20",
-      "last_seen": "2026-11-20"
     },
     "WASM": {
       "count": 16,

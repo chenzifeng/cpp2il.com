@@ -1,10 +1,125 @@
 {
   "version": 3,
-  "last_generated_at": "2026-12-02T22:47:57.816444+00:00",
+  "last_generated_at": "2026-12-04T02:03:00.917007+00:00",
   "source_errors": [
-    "Unity Discussions Latest: HTTP Error 403: Forbidden"
+    "Unity Discussions Latest: HTTP Error 403: Forbidden",
+    "arXiv Reverse Engineering Research: HTTP Error 429: Unknown Error"
   ],
   "pages": [
+    {
+      "date": "2026-12-04",
+      "path": "/public/news/2026-12-04-unity-il2cpp-reverse-engineering-news.html",
+      "title": "APK and IPA analysis & Dynamic instrumentation News — December 04, 2026",
+      "description": "Curated APK and IPA analysis, Dynamic instrumentation updates for developers and security researchers. 5 relevant releases and technical developments with or…",
+      "item_count": 5,
+      "new_item_count": 5,
+      "updated_at": "2026-12-04T02:03:00.917007+00:00",
+      "entries": [
+        {
+          "entry_id": "712bfa8aac69b1078ee732434d41942b1a49c94e83504fdc27847e62fb0a1337",
+          "title": "Frida 17.30.2",
+          "url": "https://github.com/frida/frida/releases/tag/17.30.2",
+          "summary": "See https://frida.re/news/ for details.",
+          "source": "Frida Releases",
+          "source_url": "https://github.com/frida/frida/releases.atom",
+          "category": "dynamic-analysis",
+          "published": "2026-12-03T19:01:24+00:00",
+          "trust": 9,
+          "source_boost": 4,
+          "topic_terms": [
+            "Dynamic instrumentation",
+            "APK and IPA analysis"
+          ],
+          "matched_terms": [
+            "APK and IPA analysis",
+            "Dynamic instrumentation"
+          ],
+          "score": 37
+        },
+        {
+          "entry_id": "0bd633f554c79353035ac29a9bde25923f2b2d745c5610be3f671bf06285b83c",
+          "title": "version_134",
+          "url": "https://github.com/WebAssembly/binaryen/releases/tag/version_134.a",
+          "summary": "Note: This is missing the \"node\" build, due to a build error. That will be fixed in the next release (you can use the previous release for now if you need that build).",
+          "source": "Binaryen Releases",
+          "source_url": "https://github.com/WebAssembly/binaryen/releases.atom",
+          "category": "webassembly",
+          "published": "2026-12-03T22:43:14+00:00",
+          "trust": 10,
+          "source_boost": 4,
+          "topic_terms": [
+            "WebAssembly tooling",
+            "Unity WebGL reverse engineering"
+          ],
+          "matched_terms": [
+            "Unity WebGL reverse engineering",
+            "WebAssembly tooling"
+          ],
+          "score": 26
+        },
+        {
+          "entry_id": "60b91f9f0ef0be7a06327fbe9e154a7ecfadf1bea099fc44adb2e0387877ace0",
+          "title": "version_134",
+          "url": "https://github.com/WebAssembly/binaryen/releases/tag/version_134",
+          "summary": "Version 134 ( #9454 )",
+          "source": "Binaryen Releases",
+          "source_url": "https://github.com/WebAssembly/binaryen/releases.atom",
+          "category": "webassembly",
+          "published": "2026-12-03T20:38:26+00:00",
+          "trust": 10,
+          "source_boost": 4,
+          "topic_terms": [
+            "WebAssembly tooling",
+            "Unity WebGL reverse engineering"
+          ],
+          "matched_terms": [
+            "Unity WebGL reverse engineering",
+            "WebAssembly tooling"
+          ],
+          "score": 26
+        },
+        {
+          "entry_id": "5682768e6d9352a982b58b8598b4effc7f26b2189f75488de4f0bacaf92fa27c",
+          "title": "Unity 6000.3.30f1 LTS",
+          "url": "https://unity.com/releases/editor/whats-new/6000.3.30f1",
+          "summary": "Unity 6000.3.30f1 LTS",
+          "source": "Unity LTS Releases",
+          "source_url": "https://unity.com/releases/editor/lts-releases.xml",
+          "category": "unity-releases",
+          "published": "2026-12-03T10:36:13+00:00",
+          "trust": 10,
+          "source_boost": 3,
+          "topic_terms": [
+            "Unity engine releases"
+          ],
+          "matched_terms": [
+            "Unity engine releases"
+          ],
+          "score": 26
+        },
+        {
+          "entry_id": "d4a5496b4cb00310863be5926bc949441bd0f9ff7ee3ab068700ebdd4c5fb1ae",
+          "title": "Fix #493: add rule for Kilij LLVM obfuscator (#509)",
+          "url": "https://github.com/rednaga/APKiD/commit/06fbe4f781814fd98bcee5857bef07362d0dbf14",
+          "summary": "Fix #493: add rule for Kilij LLVM obfuscator (#509) * enhance: add rule for Kilij LLVM obfuscator (#493) Kilij names every obfuscation-generated symbol with \"__\" plus a per-build 4-hex-digit seed prefix and the FNV-1a tag of the global (16 hex digits, leading zeros trimmed). The prefix varies per build, the shape does not, so match the shape and require several hits. Refs #493 * kilij: short description, point sample at the published build",
+          "source": "APKiD Commits",
+          "source_url": "https://github.com/rednaga/APKiD/commits/master.atom",
+          "category": "mobile-security",
+          "published": "2026-12-03T08:53:14+00:00",
+          "trust": 8,
+          "source_boost": 4,
+          "topic_terms": [
+            "Android reverse engineering",
+            "Malware analysis tooling"
+          ],
+          "matched_terms": [
+            "Android reverse engineering",
+            "Malware analysis tooling"
+          ],
+          "score": 23
+        }
+      ]
+    },
     {
       "date": "2026-12-02",
       "path": "/public/news/2026-12-02-unity-il2cpp-reverse-engineering-news.html",
