@@ -41,20 +41,25 @@
       "first_seen": "2026-07-24",
       "last_seen": "2026-12-02"
     },
+    "reverse engineering": {
+      "count": 30,
+      "first_seen": "2026-07-24",
+      "last_seen": "2026-12-05"
+    },
     "decompilation": {
       "count": 30,
       "first_seen": "2026-07-20",
       "last_seen": "2026-11-20"
     },
-    "reverse engineering": {
-      "count": 29,
-      "first_seen": "2026-07-24",
-      "last_seen": "2026-11-14"
-    },
     "webassembly": {
       "count": 21,
       "first_seen": "2026-07-24",
       "last_seen": "2026-11-08"
+    },
+    "Wasm": {
+      "count": 20,
+      "first_seen": "2026-07-26",
+      "last_seen": "2026-12-05"
     },
     "Unity f1 LTS": {
       "count": 19,
@@ -76,20 +81,15 @@
       "first_seen": "2026-07-24",
       "last_seen": "2026-12-02"
     },
-    "Wasm": {
-      "count": 18,
-      "first_seen": "2026-07-26",
-      "last_seen": "2026-11-23"
-    },
     "WASM": {
       "count": 16,
       "first_seen": "2026-07-25",
       "last_seen": "2026-11-16"
     },
     "Reverse Engineering": {
-      "count": 10,
+      "count": 11,
       "first_seen": "2026-07-27",
-      "last_seen": "2026-12-01"
+      "last_seen": "2026-12-05"
     },
     "decompile": {
       "count": 10,
