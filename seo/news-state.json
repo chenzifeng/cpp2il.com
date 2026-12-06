@@ -1,10 +1,84 @@
 {
   "version": 3,
-  "last_generated_at": "2026-12-05T09:11:53.827307+00:00",
+  "last_generated_at": "2026-12-06T08:56:43.881266+00:00",
   "source_errors": [
     "Unity Discussions Latest: HTTP Error 403: Forbidden"
   ],
   "pages": [
+    {
+      "date": "2026-12-06",
+      "path": "/public/news/2026-12-06-unity-il2cpp-reverse-engineering-news.html",
+      "title": "Unity IL2CPP & IL2CPP decompilation News — December 06, 2026",
+      "description": "Curated Unity IL2CPP, IL2CPP decompilation updates for developers and security researchers. 3 relevant releases and technical developments with original sour…",
+      "item_count": 3,
+      "new_item_count": 3,
+      "updated_at": "2026-12-06T08:56:43.881266+00:00",
+      "entries": [
+        {
+          "entry_id": "bc1c725e5bf5bf7371298c81418722909fc9a40b84b2b46933c89af743c37d8f",
+          "title": "sgfsd/game-russificator — trending GitHub repository",
+          "url": "https://github.com/sgfsd/game-russificator",
+          "summary": "Русификатор игр в одну кнопку: Unity, Ren'Py, RPG Maker. Переводит файлы игры, а любую другую игру (Unreal, Godot) — поверх экрана. Офлайн-переводчик, нейросеть на ПК или по API-ключу. Бесплатно, без регистрации, открытый код. GitHub discovery signal: 91 stars, 3 forks, 11 open issues; language Python; last pushed 2026-11-03. Topics: bepinex, game-localization, game-translation, llm, localization, machine-translation, ocr, overlay, renpy, rpg-maker.",
+          "source": "GitHub Hot IL2CPP Projects",
+          "source_url": "https://api.github.com/search/repositories?q=il2cpp+in%3Aname%2Cdescription%2Creadme+created%3A%3E%3D2026-08-08+archived%3Afalse+fork%3Afalse+stars%3A%3E%3D2&sort=stars&order=desc&per_page=30",
+          "category": "github-hot-il2cpp",
+          "published": "2026-09-24T17:15:57+00:00",
+          "trust": 8,
+          "source_boost": 15,
+          "topic_terms": [
+            "Unity IL2CPP",
+            "IL2CPP decompilation"
+          ],
+          "matched_terms": [
+            "Unity IL2CPP",
+            "IL2CPP decompilation",
+            "Unity runtime tooling"
+          ],
+          "score": 46
+        },
+        {
+          "entry_id": "8682e311a35e23b374ccd5244389c6461c6b1a839468aa65ec8e614e1cee8d90",
+          "title": "stvemillertime/staticbench — trending GitHub repository",
+          "url": "https://github.com/stvemillertime/staticbench",
+          "summary": "Static malware analysis + detection workbench using YARA, FLOSS, Capa and your local coding agent. GitHub discovery signal: 21 stars, 2 forks, 0 open issues; language Go; last pushed 2026-12-05. Topics: malware-detection, mandiant-capa, strings, yara-x.",
+          "source": "GitHub Hot Program Analysis",
+          "source_url": "https://api.github.com/search/repositories?q=%22program+analysis%22+in%3Aname%2Cdescription%2Creadme+created%3A%3E%3D2026-06-09+archived%3Afalse+fork%3Afalse+stars%3A%3E%3D3&sort=stars&order=desc&per_page=25",
+          "category": "github-hot-research",
+          "published": "2026-12-01T19:43:57+00:00",
+          "trust": 8,
+          "source_boost": 15,
+          "topic_terms": [
+            "Decompiler research"
+          ],
+          "matched_terms": [
+            "Malware analysis tooling",
+            "Decompiler research"
+          ],
+          "score": 35
+        },
+        {
+          "entry_id": "6a02a9bb6a74151fdccc69ab937042128690a14ca53164cfcd4edcf115919541",
+          "title": "7.0.2",
+          "url": "https://github.com/emscripten-core/emscripten/releases/tag/7.0.2",
+          "summary": "What's Changed Removed built-in SCons support ( emscons and tools/scons ), which was deprecated in 6.0.11 ( #27848 ). Projects using SCons with Emscripten can configure CC , CXX , AR , and RANLIB directly to use emcc , em++ , emar , and emranlib . (See #27835 ) The WebGL extensions EXT_render_snorm , EXT_texture_mirror_clamp_to_edge , OES_sample_variables , OES_shader_multisample_interpolation , WEBGL_compressed_texture_pvrtc , WEBGL_render_shared_exponent and WEBGL_stencil_texturing are now enabled automatically at context creation and advertised in the GL_EXTENSIONS string, like the other supported extensions. Previously they could only be enabled by calling emscripten_webgl_enable_extension() explicitly. ( #28372 ) -jsDFOO=0 and -jsDFOO=false now pass FOO to JS library code as false rather than as the truthy strings '0' and 'false' , so that #if FOO is false. Other values are still passed as strings. ( #28364 ) The desktop OpenGL functions glClearDepth() and glDepthRange() were misplaced and linked as part of WebGL and GLES2/3 targeting builds. They are now moved correctly into -sLEGACY_GL_EMULATION mode. In GLES and WebGL, use the correct API functions glClearDepthf() and glDepthRangef() instead. ( #28379 ) mimalloc was updated to 3.7.1. ( #28399 ) The --emrun linker flag can again be used together with -sEXIT_RUNTIME=0 , which was made an error in 3.1.74. --emrun still enables EXIT_RUNTIME by default, but if it is explicitly disabled, the runtime is now kept alive after main() returns. emrun then captures stdout and stderr as before, but the page does not report an exit code to it. ( #28407 ) Contributors Thanks to the following contributors: @juj (123) @sbc100 (23) @ryanking13 (4) @brendandahl (2) @b1ink0 (1) @blackbird-aslough (1) @clementperon (1) @dschuff (1) @kleisauke (1) New Contributors @b1ink0 made their first contribution in #28414 @blackbird-aslough made their first contribution in #28402 Full Changelog : 7.0.1...7.0.2",
+          "source": "Emscripten Releases",
+          "source_url": "https://github.com/emscripten-core/emscripten/releases.atom",
+          "category": "webassembly",
+          "published": "2026-12-06T01:06:48+00:00",
+          "trust": 10,
+          "source_boost": 4,
+          "topic_terms": [
+            "WebAssembly tooling",
+            "Unity WebGL reverse engineering"
+          ],
+          "matched_terms": [
+            "Unity WebGL reverse engineering",
+            "WebAssembly tooling"
+          ],
+          "score": 34
+        }
+      ]
+    },
     {
       "date": "2026-12-05",
       "path": "/public/news/2026-12-05-unity-il2cpp-reverse-engineering-news.html",
