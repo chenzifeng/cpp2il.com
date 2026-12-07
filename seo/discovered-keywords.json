@@ -32,9 +32,9 @@
       "last_seen": "2026-12-02"
     },
     "WebAssembly": {
-      "count": 41,
+      "count": 42,
       "first_seen": "2026-07-24",
-      "last_seen": "2026-11-23"
+      "last_seen": "2026-12-07"
     },
     "metadata": {
       "count": 35,
@@ -82,34 +82,34 @@
       "last_seen": "2026-12-02"
     },
     "WASM": {
-      "count": 16,
+      "count": 17,
       "first_seen": "2026-07-25",
-      "last_seen": "2026-11-16"
+      "last_seen": "2026-12-07"
+    },
+    "decompile": {
+      "count": 11,
+      "first_seen": "2026-07-27",
+      "last_seen": "2026-12-07"
     },
     "Reverse Engineering": {
       "count": 11,
       "first_seen": "2026-07-27",
       "last_seen": "2026-12-05"
     },
-    "decompile": {
-      "count": 10,
-      "first_seen": "2026-07-27",
-      "last_seen": "2026-11-20"
-    },
     "dev Python": {
       "count": 8,
       "first_seen": "2026-07-26",
       "last_seen": "2026-09-30"
     },
+    "AOT": {
+      "count": 6,
+      "first_seen": "2026-10-23",
+      "last_seen": "2026-12-07"
+    },
     "ARM64": {
       "count": 6,
       "first_seen": "2026-11-05",
       "last_seen": "2026-11-24"
-    },
-    "AOT": {
-      "count": 5,
-      "first_seen": "2026-10-23",
-      "last_seen": "2026-11-23"
     },
     "TMS320 C6x Identify": {
       "count": 4,
