@@ -2,19 +2,19 @@
   "version": 3,
   "keywords": {
     "trending GitHub repository": {
-      "count": 197,
+      "count": 199,
       "first_seen": "2026-07-24",
-      "last_seen": "2026-12-06"
+      "last_seen": "2026-12-08"
     },
     "trending GitHub": {
-      "count": 197,
+      "count": 199,
       "first_seen": "2026-07-24",
-      "last_seen": "2026-12-06"
+      "last_seen": "2026-12-08"
     },
     "GitHub repository": {
-      "count": 197,
+      "count": 199,
       "first_seen": "2026-07-24",
-      "last_seen": "2026-12-06"
+      "last_seen": "2026-12-08"
     },
     "Unity": {
       "count": 72,
@@ -22,9 +22,9 @@
       "last_seen": "2026-12-06"
     },
     "decompiler": {
-      "count": 52,
+      "count": 53,
       "first_seen": "2026-07-20",
-      "last_seen": "2026-11-20"
+      "last_seen": "2026-12-08"
     },
     "wasm": {
       "count": 45,
@@ -42,9 +42,9 @@
       "last_seen": "2026-12-02"
     },
     "reverse engineering": {
-      "count": 30,
+      "count": 32,
       "first_seen": "2026-07-24",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-08"
     },
     "decompilation": {
       "count": 30,
@@ -82,9 +82,9 @@
       "last_seen": "2026-12-02"
     },
     "WASM": {
-      "count": 17,
+      "count": 18,
       "first_seen": "2026-07-25",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     "decompile": {
       "count": 11,
@@ -102,9 +102,9 @@
       "last_seen": "2026-09-30"
     },
     "AOT": {
-      "count": 6,
+      "count": 7,
       "first_seen": "2026-10-23",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     "ARM64": {
       "count": 6,
