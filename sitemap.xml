@@ -1,22 +1,219 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<?xml version='1.0' encoding='utf-8'?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://cpp2il.com/qa.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://cpp2il.com/qa.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cpp2il.com/en/qa.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cpp2il.com/qa.html" />
+  </url>
+  <url>
+    <loc>https://cpp2il.com/en/qa.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://cpp2il.com/qa.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cpp2il.com/en/qa.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cpp2il.com/qa.html" />
+  </url>
+  <url>
+    <loc>https://cpp2il.com/features/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://cpp2il.com/features/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cpp2il.com/en/features/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cpp2il.com/features/" />
+  </url>
+  <url>
+    <loc>https://cpp2il.com/features/il2cpp/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://cpp2il.com/features/il2cpp/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cpp2il.com/en/features/il2cpp/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cpp2il.com/features/il2cpp/" />
+  </url>
+  <url>
+    <loc>https://cpp2il.com/features/metadata/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://cpp2il.com/features/metadata/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cpp2il.com/en/features/metadata/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cpp2il.com/features/metadata/" />
+  </url>
+  <url>
+    <loc>https://cpp2il.com/features/apk/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://cpp2il.com/features/apk/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cpp2il.com/en/features/apk/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cpp2il.com/features/apk/" />
+  </url>
+  <url>
+    <loc>https://cpp2il.com/features/webgl/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://cpp2il.com/features/webgl/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cpp2il.com/en/features/webgl/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cpp2il.com/features/webgl/" />
+  </url>
+  <url>
+    <loc>https://cpp2il.com/features/native/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://cpp2il.com/features/native/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cpp2il.com/en/features/native/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cpp2il.com/features/native/" />
+  </url>
+  <url>
+    <loc>https://cpp2il.com/features/security-audit/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://cpp2il.com/features/security-audit/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cpp2il.com/en/features/security-audit/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cpp2il.com/features/security-audit/" />
+  </url>
+  <url>
+    <loc>https://cpp2il.com/en/features/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://cpp2il.com/features/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cpp2il.com/en/features/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cpp2il.com/features/" />
+  </url>
+  <url>
+    <loc>https://cpp2il.com/en/features/il2cpp/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://cpp2il.com/features/il2cpp/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cpp2il.com/en/features/il2cpp/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cpp2il.com/features/il2cpp/" />
+  </url>
+  <url>
+    <loc>https://cpp2il.com/en/features/metadata/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://cpp2il.com/features/metadata/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cpp2il.com/en/features/metadata/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cpp2il.com/features/metadata/" />
+  </url>
+  <url>
+    <loc>https://cpp2il.com/en/features/apk/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://cpp2il.com/features/apk/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cpp2il.com/en/features/apk/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cpp2il.com/features/apk/" />
+  </url>
+  <url>
+    <loc>https://cpp2il.com/en/features/webgl/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://cpp2il.com/features/webgl/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cpp2il.com/en/features/webgl/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cpp2il.com/features/webgl/" />
+  </url>
+  <url>
+    <loc>https://cpp2il.com/en/features/native/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://cpp2il.com/features/native/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cpp2il.com/en/features/native/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cpp2il.com/features/native/" />
+  </url>
+  <url>
+    <loc>https://cpp2il.com/en/features/security-audit/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://cpp2il.com/features/security-audit/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cpp2il.com/en/features/security-audit/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cpp2il.com/features/security-audit/" />
+  </url>
+  <url>
+    <loc>https://cpp2il.com/demo/product-demo/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://cpp2il.com/demo/product-demo/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cpp2il.com/en/demo/product-demo/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cpp2il.com/demo/product-demo/" />
+  </url>
+  <url>
+    <loc>https://cpp2il.com/demo/platform-intro/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://cpp2il.com/demo/platform-intro/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cpp2il.com/en/demo/platform-intro/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cpp2il.com/demo/platform-intro/" />
+  </url>
+  <url>
+    <loc>https://cpp2il.com/demo/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://cpp2il.com/demo/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cpp2il.com/en/demo/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cpp2il.com/demo/" />
+  </url>
+  <url>
+    <loc>https://cpp2il.com/en/demo/product-demo/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://cpp2il.com/demo/product-demo/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cpp2il.com/en/demo/product-demo/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cpp2il.com/demo/product-demo/" />
+  </url>
+  <url>
+    <loc>https://cpp2il.com/en/demo/platform-intro/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://cpp2il.com/demo/platform-intro/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cpp2il.com/en/demo/platform-intro/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cpp2il.com/demo/platform-intro/" />
+  </url>
+  <url>
+    <loc>https://cpp2il.com/en/demo/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://cpp2il.com/demo/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cpp2il.com/en/demo/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cpp2il.com/demo/" />
+  </url>
+  <url>
+    <loc>https://cpp2il.com/legal/terms/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://cpp2il.com/legal/terms/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cpp2il.com/en/legal/terms/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cpp2il.com/legal/terms/" />
+  </url>
+  <url>
+    <loc>https://cpp2il.com/legal/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://cpp2il.com/legal/privacy/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cpp2il.com/en/legal/privacy/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cpp2il.com/legal/privacy/" />
+  </url>
+  <url>
+    <loc>https://cpp2il.com/legal/acceptable-use/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://cpp2il.com/legal/acceptable-use/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cpp2il.com/en/legal/acceptable-use/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cpp2il.com/legal/acceptable-use/" />
+  </url>
+  <url>
+    <loc>https://cpp2il.com/legal/intellectual-property/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://cpp2il.com/legal/intellectual-property/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cpp2il.com/en/legal/intellectual-property/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cpp2il.com/legal/intellectual-property/" />
+  </url>
+  <url>
+    <loc>https://cpp2il.com/legal/limitations/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://cpp2il.com/legal/limitations/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cpp2il.com/en/legal/limitations/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cpp2il.com/legal/limitations/" />
+  </url>
+  <url>
+    <loc>https://cpp2il.com/legal/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://cpp2il.com/legal/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cpp2il.com/en/legal/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cpp2il.com/legal/" />
+  </url>
+  <url>
+    <loc>https://cpp2il.com/en/legal/terms/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://cpp2il.com/legal/terms/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cpp2il.com/en/legal/terms/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cpp2il.com/legal/terms/" />
+  </url>
+  <url>
+    <loc>https://cpp2il.com/en/legal/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://cpp2il.com/legal/privacy/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cpp2il.com/en/legal/privacy/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cpp2il.com/legal/privacy/" />
+  </url>
+  <url>
+    <loc>https://cpp2il.com/en/legal/acceptable-use/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://cpp2il.com/legal/acceptable-use/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cpp2il.com/en/legal/acceptable-use/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cpp2il.com/legal/acceptable-use/" />
+  </url>
+  <url>
+    <loc>https://cpp2il.com/en/legal/intellectual-property/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://cpp2il.com/legal/intellectual-property/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cpp2il.com/en/legal/intellectual-property/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cpp2il.com/legal/intellectual-property/" />
+  </url>
+  <url>
+    <loc>https://cpp2il.com/en/legal/limitations/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://cpp2il.com/legal/limitations/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cpp2il.com/en/legal/limitations/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cpp2il.com/legal/limitations/" />
+  </url>
+  <url>
+    <loc>https://cpp2il.com/en/legal/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://cpp2il.com/legal/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cpp2il.com/en/legal/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cpp2il.com/legal/" />
+  </url>
   <url>
     <loc>https://cpp2il.com/</loc>
-    <lastmod>2026-07-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.00</priority>
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://cpp2il.com/?lang=zh-CN" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://cpp2il.com/?lang=en" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://cpp2il.com/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cpp2il.com/en/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://cpp2il.com/" />
   </url>
   <url>
-    <loc>https://cpp2il.com/qa.html</loc>
-    <lastmod>2026-07-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.90</priority>
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://cpp2il.com/qa.html?lang=zh-CN" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://cpp2il.com/qa.html?lang=en" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://cpp2il.com/qa.html" />
+    <loc>https://cpp2il.com/en/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://cpp2il.com/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cpp2il.com/en/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cpp2il.com/" />
   </url>
 </urlset>

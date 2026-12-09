@@ -1,0 +1,39 @@
+name: CI · Validate static website
+on:
+  pull_request:
+  push:
+    branches: [main, master]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        with:
+          persist-credentials: false
+      - run: python -m pip install -r requirements.txt
+      - run: python .github/actions/seo-news/generate.py --config seo/news-config.json --validate-config
+      - run: python -m unittest discover -s tests -v
+      - run: node tests/language-detect.test.js
+      - run: python scripts/site_build.py && python scripts/validate_site.py
+      - run: python -m pip install playwright==1.57.0
+      - run: python -m playwright install --with-deps chromium
+      - run: python scripts/browser_smoke.py --navigate --all-pages
+  windows-encoding:
+    runs-on: windows-latest
+    timeout-minutes: 30
+    env:
+      PYTHONUTF8: '0'
+      PYTHONIOENCODING: utf-8
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        with:
+          persist-credentials: false
+      - run: python -m pip install -r requirements.txt
+      - run: python -X utf8=0 -m unittest discover -s tests -v
+      - run: python -X utf8=0 scripts/localization_queue.py --help
+      - run: python -X utf8=0 scripts/site_build.py
+      - run: python -X utf8=0 scripts/validate_site.py

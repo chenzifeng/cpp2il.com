@@ -1,0 +1,212 @@
+[
+  {
+    "code": "zh-CN",
+    "name": "简体中文",
+    "prefix": "",
+    "source": "en",
+    "direction": "ltr"
+  },
+  {
+    "code": "en",
+    "name": "English",
+    "prefix": "en",
+    "source": "en",
+    "direction": "ltr"
+  },
+  {
+    "code": "zh-TW",
+    "name": "繁體中文",
+    "prefix": "zh-tw",
+    "source": "zh-CN",
+    "direction": "ltr"
+  },
+  {
+    "code": "ja",
+    "name": "日本語",
+    "prefix": "ja",
+    "source": "en",
+    "direction": "ltr"
+  },
+  {
+    "code": "ko",
+    "name": "한국어",
+    "prefix": "ko",
+    "source": "en",
+    "direction": "ltr"
+  },
+  {
+    "code": "ru",
+    "name": "Русский",
+    "prefix": "ru",
+    "source": "en",
+    "direction": "ltr"
+  },
+  {
+    "code": "de",
+    "name": "Deutsch",
+    "prefix": "de",
+    "source": "en",
+    "direction": "ltr"
+  },
+  {
+    "code": "fr",
+    "name": "Français",
+    "prefix": "fr",
+    "source": "en",
+    "direction": "ltr"
+  },
+  {
+    "code": "es",
+    "name": "Español",
+    "prefix": "es",
+    "source": "en",
+    "direction": "ltr"
+  },
+  {
+    "code": "pt-BR",
+    "name": "Português (Brasil)",
+    "prefix": "pt-br",
+    "source": "en",
+    "direction": "ltr"
+  },
+  {
+    "code": "vi",
+    "name": "Tiếng Việt",
+    "prefix": "vi",
+    "source": "en",
+    "direction": "ltr"
+  },
+  {
+    "code": "id",
+    "name": "Bahasa Indonesia",
+    "prefix": "id",
+    "source": "en",
+    "direction": "ltr"
+  },
+  {
+    "code": "th",
+    "name": "ไทย",
+    "prefix": "th",
+    "source": "en",
+    "direction": "ltr"
+  },
+  {
+    "code": "tr",
+    "name": "Türkçe",
+    "prefix": "tr",
+    "source": "en",
+    "direction": "ltr"
+  },
+  {
+    "code": "ar",
+    "name": "العربية",
+    "prefix": "ar",
+    "source": "en",
+    "direction": "rtl"
+  },
+  {
+    "code": "hi",
+    "name": "हिन्दी",
+    "prefix": "hi",
+    "source": "en",
+    "direction": "ltr"
+  },
+  {
+    "code": "pl",
+    "name": "Polski",
+    "prefix": "pl",
+    "source": "en",
+    "direction": "ltr"
+  },
+  {
+    "code": "it",
+    "name": "Italiano",
+    "prefix": "it",
+    "source": "en",
+    "direction": "ltr"
+  },
+  {
+    "code": "uk",
+    "name": "Українська",
+    "prefix": "uk",
+    "source": "en",
+    "direction": "ltr"
+  },
+  {
+    "code": "nl",
+    "name": "Nederlands",
+    "prefix": "nl",
+    "source": "en",
+    "direction": "ltr"
+  },
+  {
+    "code": "ms",
+    "name": "Bahasa Melayu",
+    "prefix": "ms",
+    "source": "en",
+    "direction": "ltr"
+  },
+  {
+    "code": "fil",
+    "name": "Filipino",
+    "prefix": "fil",
+    "source": "en",
+    "direction": "ltr"
+  },
+  {
+    "code": "sv",
+    "name": "Svenska",
+    "prefix": "sv",
+    "source": "en",
+    "direction": "ltr"
+  },
+  {
+    "code": "cs",
+    "name": "Čeština",
+    "prefix": "cs",
+    "source": "en",
+    "direction": "ltr"
+  },
+  {
+    "code": "ro",
+    "name": "Română",
+    "prefix": "ro",
+    "source": "en",
+    "direction": "ltr"
+  },
+  {
+    "code": "hu",
+    "name": "Magyar",
+    "prefix": "hu",
+    "source": "en",
+    "direction": "ltr"
+  },
+  {
+    "code": "el",
+    "name": "Ελληνικά",
+    "prefix": "el",
+    "source": "en",
+    "direction": "ltr"
+  },
+  {
+    "code": "he",
+    "name": "עברית",
+    "prefix": "he",
+    "source": "en",
+    "direction": "rtl"
+  },
+  {
+    "code": "fa",
+    "name": "فارسی",
+    "prefix": "fa",
+    "source": "en",
+    "direction": "rtl"
+  },
+  {
+    "code": "bn",
+    "name": "বাংলা",
+    "prefix": "bn",
+    "source": "en",
+    "direction": "ltr"
+  }
+]

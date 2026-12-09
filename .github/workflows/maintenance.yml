@@ -1,0 +1,36 @@
+name: Maintenance · Site and source health
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '53 3 * * *'
+permissions:
+  contents: read
+jobs:
+  health:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        with:
+          persist-credentials: false
+      - run: python -m pip install -r requirements.txt
+      - run: python scripts/site_build.py && python scripts/validate_site.py
+      - if: always()
+        run: python scripts/operations.py health
+      - name: Live source endpoint audit (all configured sources)
+        if: always()
+        env:
+          GITHUB_API_TOKEN: ${{ github.token }}
+        run: python scripts/source_audit.py --workers 16
+      - name: Source health snapshot
+        if: always()
+        run: python scripts/source_report.py
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: source-health-report
+          path: |
+            reports/source-status.json
+            reports/source-audit.json
+          if-no-files-found: warn
+          retention-days: 30

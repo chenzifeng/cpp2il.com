@@ -1,0 +1,385 @@
+﻿name,type,category,language,enabled,endpoint_or_query,historical_status_not_live,last_changed_at
+Unity Official Blog,RSS/Atom,unity-official,en,True,https://blog.unity.com/rss,ok,2026-07-20T06:36:40.636942+00:00
+Unity LTS Releases,RSS/Atom,unity-releases,en,True,https://unity.com/releases/editor/lts-releases.xml,ok,2026-07-20T06:36:40.636942+00:00
+Unity Beta Releases,RSS/Atom,unity-releases,en,True,https://unity.com/releases/editor/beta-releases.xml,ok,2026-07-20T06:36:40.636942+00:00
+Unity Alpha Releases,RSS/Atom,unity-releases,en,True,https://unity.com/releases/editor/alpha-releases.xml,ok,2026-07-20T06:36:40.636942+00:00
+Unity C# Reference Commits,RSS/Atom,unity-source,en,True,https://github.com/Unity-Technologies/UnityCsReference/commits/master.atom,ok,2026-07-24T04:37:48.426658+00:00
+Unity Data Tools Releases,RSS/Atom,unity-assets,en,True,https://github.com/Unity-Technologies/UnityDataTools/releases.atom,ok,2026-07-24T04:37:48.426658+00:00
+Cpp2IL Releases,RSS/Atom,il2cpp-core,en,True,https://github.com/SamboyCoding/Cpp2IL/releases.atom,ok,2026-07-20T06:36:40.636942+00:00
+Cpp2IL Development Commits,RSS/Atom,il2cpp-core,en,True,https://github.com/SamboyCoding/Cpp2IL/commits/development.atom,ok,2026-07-20T06:36:40.636942+00:00
+Il2CppDumper Releases,RSS/Atom,il2cpp-core,en,True,https://github.com/Perfare/Il2CppDumper/releases.atom,ok,2026-07-20T06:36:40.636942+00:00
+Zygisk Il2CppDumper Releases,RSS/Atom,il2cpp-core,en,True,https://github.com/Perfare/Zygisk-Il2CppDumper/releases.atom,ok,2026-07-24T04:37:48.426658+00:00
+Il2CppInspector Releases,RSS/Atom,il2cpp-core,en,True,https://github.com/djkaty/Il2CppInspector/releases.atom,ok,2026-07-20T06:36:40.636942+00:00
+Il2CppVersions Commits,RSS/Atom,il2cpp-metadata,en,True,https://github.com/nneonneo/Il2CppVersions/commits/master.atom,ok,2026-11-10T08:28:22.137937+00:00
+AssetRipper Releases,RSS/Atom,unity-assets,en,True,https://github.com/AssetRipper/AssetRipper/releases.atom,ok,2026-07-20T06:36:40.636942+00:00
+AssetStudio Releases,RSS/Atom,unity-assets,en,True,https://github.com/Perfare/AssetStudio/releases.atom,ok,2026-07-24T04:37:48.426658+00:00
+UABEA Releases,RSS/Atom,unity-assets,en,True,https://github.com/nesrak1/UABEA/releases.atom,ok,2026-07-24T04:37:48.426658+00:00
+UnityPy Releases,RSS/Atom,unity-assets,en,True,https://github.com/K0lb3/UnityPy/releases.atom,ok,2026-07-24T04:37:48.426658+00:00
+BepInEx Releases,RSS/Atom,unity-runtime,en,True,https://github.com/BepInEx/BepInEx/releases.atom,ok,2026-07-20T06:36:40.636942+00:00
+Il2CppInterop Releases,RSS/Atom,unity-runtime,en,True,https://github.com/BepInEx/Il2CppInterop/releases.atom,ok,2026-07-20T06:36:40.636942+00:00
+HarmonyX Releases,RSS/Atom,unity-runtime,en,True,https://github.com/BepInEx/HarmonyX/releases.atom,ok,2026-07-24T04:37:48.426658+00:00
+MelonLoader Releases,RSS/Atom,unity-runtime,en,True,https://github.com/LavaGang/MelonLoader/releases.atom,ok,2026-07-20T06:36:40.636942+00:00
+UnityExplorer Releases,RSS/Atom,unity-runtime,en,True,https://github.com/sinai-dev/UnityExplorer/releases.atom,ok,2026-07-24T04:37:48.426658+00:00
+Harmony Releases,RSS/Atom,dotnet-runtime,en,True,https://github.com/pardeike/Harmony/releases.atom,ok,2026-07-24T04:37:48.426658+00:00
+MonoMod Releases,RSS/Atom,dotnet-runtime,en,True,https://github.com/MonoMod/MonoMod/releases.atom,ok,2026-07-24T04:37:48.426658+00:00
+ILSpy Releases,RSS/Atom,dotnet-decompilers,en,True,https://github.com/icsharpcode/ILSpy/releases.atom,ok,2026-07-20T06:36:40.636942+00:00
+dnSpyEx Releases,RSS/Atom,dotnet-decompilers,en,True,https://github.com/dnSpyEx/dnSpy/releases.atom,ok,2026-07-20T06:36:40.636942+00:00
+.NET Runtime Releases,RSS/Atom,dotnet-runtime,en,True,https://github.com/dotnet/runtime/releases.atom,ok,2026-07-24T04:37:48.426658+00:00
+.NET Blog,RSS/Atom,dotnet-official,en,True,https://devblogs.microsoft.com/dotnet/feed/,ok,2026-07-24T04:37:48.426658+00:00
+Ghidra Releases,RSS/Atom,reverse-engineering,en,True,https://github.com/NationalSecurityAgency/ghidra/releases.atom,ok,2026-07-20T06:36:40.636942+00:00
+radare2 Releases,RSS/Atom,reverse-engineering,en,True,https://github.com/radareorg/radare2/releases.atom,ok,2026-07-24T04:37:48.426658+00:00
+Rizin Releases,RSS/Atom,reverse-engineering,en,True,https://github.com/rizinorg/rizin/releases.atom,ok,2026-07-24T04:37:48.426658+00:00
+Cutter Releases,RSS/Atom,reverse-engineering,en,True,https://github.com/rizinorg/cutter/releases.atom,ok,2026-07-24T04:37:48.426658+00:00
+RetDec Releases,RSS/Atom,reverse-engineering,en,True,https://github.com/avast/retdec/releases.atom,ok,2026-07-24T04:37:48.426658+00:00
+angr Releases,RSS/Atom,program-analysis,en,True,https://github.com/angr/angr/releases.atom,ok,2026-07-24T04:37:48.426658+00:00
+LIEF Releases,RSS/Atom,native-binary,en,True,https://github.com/lief-project/LIEF/releases.atom,ok,2026-07-24T04:37:48.426658+00:00
+Capstone Releases,RSS/Atom,native-binary,en,True,https://github.com/capstone-engine/capstone/releases.atom,ok,2026-07-24T04:37:48.426658+00:00
+Unicorn Releases,RSS/Atom,native-binary,en,True,https://github.com/unicorn-engine/unicorn/releases.atom,ok,2026-07-24T04:37:48.426658+00:00
+Keystone Releases,RSS/Atom,native-binary,en,True,https://github.com/keystone-engine/keystone/releases.atom,ok,2026-07-24T04:37:48.426658+00:00
+x64dbg Releases,RSS/Atom,debugging,en,True,https://github.com/x64dbg/x64dbg/releases.atom,ok,2026-07-24T04:37:48.426658+00:00
+pwndbg Releases,RSS/Atom,debugging,en,True,https://github.com/pwndbg/pwndbg/releases.atom,ok,2026-07-24T04:37:48.426658+00:00
+pwntools Releases,RSS/Atom,debugging,en,True,https://github.com/Gallopsled/pwntools/releases.atom,ok,2026-07-24T04:37:48.426658+00:00
+Binary Ninja API Releases,RSS/Atom,reverse-engineering,en,True,https://github.com/Vector35/binaryninja-api/releases.atom,ok,2026-07-24T04:37:48.426658+00:00
+Frida Releases,RSS/Atom,dynamic-analysis,en,True,https://github.com/frida/frida/releases.atom,ok,2026-07-20T06:36:40.636942+00:00
+Frida Tools Releases,RSS/Atom,dynamic-analysis,en,True,https://github.com/frida/frida-tools/releases.atom,ok,2026-07-24T04:37:48.426658+00:00
+Objection Releases,RSS/Atom,dynamic-analysis,en,True,https://github.com/sensepost/objection/releases.atom,ok,2026-07-24T04:37:48.426658+00:00
+JADX Releases,RSS/Atom,android-reverse-engineering,en,True,https://github.com/skylot/jadx/releases.atom,ok,2026-07-24T04:37:48.426658+00:00
+Apktool Releases,RSS/Atom,android-reverse-engineering,en,True,https://github.com/iBotPeaches/Apktool/releases.atom,ok,2026-07-24T04:37:48.426658+00:00
+MobSF Releases,RSS/Atom,mobile-security,en,True,https://github.com/MobSF/Mobile-Security-Framework-MobSF/releases.atom,ok,2026-07-24T04:37:48.426658+00:00
+APKiD Commits,RSS/Atom,mobile-security,en,True,https://github.com/rednaga/APKiD/commits/master.atom,ok,2026-07-24T04:37:48.426658+00:00
+reFlutter Releases,RSS/Atom,mobile-reverse-engineering,en,True,https://github.com/Impact-I/reFlutter/releases.atom,ok,2026-07-24T04:37:48.426658+00:00
+capa Releases,RSS/Atom,malware-analysis,en,True,https://github.com/mandiant/capa/releases.atom,ok,2026-07-24T04:37:48.426658+00:00
+FLOSS Releases,RSS/Atom,malware-analysis,en,True,https://github.com/mandiant/flare-floss/releases.atom,ok,2026-07-24T04:37:48.426658+00:00
+Emscripten Releases,RSS/Atom,webassembly,en,True,https://github.com/emscripten-core/emscripten/releases.atom,ok,2026-07-20T06:36:40.636942+00:00
+WABT Releases,RSS/Atom,webassembly,en,True,https://github.com/WebAssembly/wabt/releases.atom,ok,2026-07-20T06:36:40.636942+00:00
+Binaryen Releases,RSS/Atom,webassembly,en,True,https://github.com/WebAssembly/binaryen/releases.atom,ok,2026-07-20T06:36:40.636942+00:00
+wasm-tools Releases,RSS/Atom,webassembly,en,True,https://github.com/bytecodealliance/wasm-tools/releases.atom,ok,2026-07-24T04:37:48.426658+00:00
+WASI SDK Releases,RSS/Atom,webassembly,en,True,https://github.com/WebAssembly/wasi-sdk/releases.atom,ok,2026-07-24T04:37:48.426658+00:00
+Wasmtime Releases,RSS/Atom,webassembly-runtime,en,True,https://github.com/bytecodealliance/wasmtime/releases.atom,ok,2026-07-20T06:36:40.636942+00:00
+WAMR Releases,RSS/Atom,webassembly-runtime,en,True,https://github.com/bytecodealliance/wasm-micro-runtime/releases.atom,ok,2026-07-24T04:37:48.426658+00:00
+Wasmer Releases,RSS/Atom,webassembly-runtime,en,True,https://github.com/wasmerio/wasmer/releases.atom,ok,2026-07-24T04:37:48.426658+00:00
+WasmEdge Releases,RSS/Atom,webassembly-runtime,en,True,https://github.com/WasmEdge/WasmEdge/releases.atom,ok,2026-07-24T04:37:48.426658+00:00
+wasm3 Releases,RSS/Atom,webassembly-runtime,en,True,https://github.com/wasm3/wasm3/releases.atom,ok,2026-09-11T06:04:51.208066+00:00
+wasmi Releases,RSS/Atom,webassembly-runtime,en,True,https://github.com/wasmi-labs/wasmi/releases.atom,ok,2026-07-24T04:37:48.426658+00:00
+wazero Releases,RSS/Atom,webassembly-runtime,en,True,https://github.com/tetratelabs/wazero/releases.atom,ok,2026-07-24T04:37:48.426658+00:00
+Chicory Releases,RSS/Atom,webassembly-runtime,en,True,https://github.com/dylibso/chicory/releases.atom,ok,2026-07-24T04:37:48.426658+00:00
+V8 Blog,RSS/Atom,browser-runtime,en,True,https://v8.dev/blog.atom,ok,2026-07-24T04:37:48.426658+00:00
+Mozilla Hacks,RSS/Atom,browser-runtime,en,True,https://hacks.mozilla.org/feed/,ok,2026-10-23T06:04:39.440829+00:00
+GitHub Security Blog,RSS/Atom,security-research,en,True,https://github.blog/security/feed/,ok,2026-07-24T04:37:48.426658+00:00
+Trail of Bits Blog,RSS/Atom,security-research,en,True,https://blog.trailofbits.com/feed/,ok,2026-07-24T04:37:48.426658+00:00
+Google Project Zero,RSS/Atom,security-research,en,True,https://googleprojectzero.blogspot.com/feeds/posts/default?alt=rss,ok,2026-10-29T07:11:56.055487+00:00
+Reverse Engineering Stack Exchange,RSS/Atom,community-qa,en,True,https://reverseengineering.stackexchange.com/feeds,ok,2026-07-24T04:37:48.426658+00:00
+Unity Discussions Latest,RSS/Atom,unity-community,en,True,https://discussions.unity.com/latest.rss,error,2026-07-25T04:32:00.184860+00:00
+arXiv Reverse Engineering Research,RSS/Atom,research,en,True,https://export.arxiv.org/api/query?search_query=all%3A%22binary%20analysis%22%20OR%20all%3A%22decompilation%22%20OR%20all%3A%22WebAssembly%22%20OR%20all%3A%22program%20analysis%22&start=0&max_results=30&sortBy=submittedDate&sortOrder=descending,ok,2026-12-05T09:11:53.827307+00:00
+Unity-Technologies/Addressables-Sample Releases,RSS/Atom,unity-tools,en,True,https://github.com/Unity-Technologies/Addressables-Sample/releases.atom,pending-live-check,
+Unity-Technologies/AssetBundles-Browser Releases,RSS/Atom,unity-tools,en,True,https://github.com/Unity-Technologies/AssetBundles-Browser/releases.atom,pending-live-check,
+Unity-Technologies/Unity-Robotics-Hub Releases,RSS/Atom,unity-tools,en,True,https://github.com/Unity-Technologies/Unity-Robotics-Hub/releases.atom,pending-live-check,
+Unity-Technologies/Graphics Releases,RSS/Atom,unity-tools,en,True,https://github.com/Unity-Technologies/Graphics/releases.atom,pending-live-check,
+Unity-Technologies/EntityComponentSystemSamples Releases,RSS/Atom,unity-tools,en,True,https://github.com/Unity-Technologies/EntityComponentSystemSamples/releases.atom,pending-live-check,
+Unity-Technologies/Unity.Mathematics Releases,RSS/Atom,unity-tools,en,True,https://github.com/Unity-Technologies/Unity.Mathematics/releases.atom,pending-live-check,
+Unity-Technologies/UnityGLTF Releases,RSS/Atom,unity-tools,en,True,https://github.com/Unity-Technologies/UnityGLTF/releases.atom,pending-live-check,
+Unity-Technologies/UnityRenderStreaming Releases,RSS/Atom,unity-tools,en,True,https://github.com/Unity-Technologies/UnityRenderStreaming/releases.atom,pending-live-check,
+Unity-Technologies/UnityWebRTC Releases,RSS/Atom,unity-tools,en,True,https://github.com/Unity-Technologies/UnityWebRTC/releases.atom,pending-live-check,
+Cysharp/UniTask Releases,RSS/Atom,unity-tools,en,True,https://github.com/Cysharp/UniTask/releases.atom,pending-live-check,
+Cysharp/MemoryPack Releases,RSS/Atom,unity-tools,en,True,https://github.com/Cysharp/MemoryPack/releases.atom,pending-live-check,
+focus-creative-games/hybridclr Releases,RSS/Atom,unity-tools,en,True,https://github.com/focus-creative-games/hybridclr/releases.atom,pending-live-check,
+focus-creative-games/luban Releases,RSS/Atom,unity-tools,en,True,https://github.com/focus-creative-games/luban/releases.atom,pending-live-check,
+Tencent/puerts Releases,RSS/Atom,unity-tools,en,True,https://github.com/Tencent/puerts/releases.atom,pending-live-check,
+esotericsoftware/spine-runtimes Releases,RSS/Atom,unity-tools,en,True,https://github.com/esotericsoftware/spine-runtimes/releases.atom,pending-live-check,
+Unity-Technologies/ProjectAuditor Releases,RSS/Atom,unity-tools,en,True,https://github.com/Unity-Technologies/ProjectAuditor/releases.atom,pending-live-check,
+dotnet/sdk Releases,RSS/Atom,dotnet-tools,en,True,https://github.com/dotnet/sdk/releases.atom,pending-live-check,
+dotnet/roslyn Releases,RSS/Atom,dotnet-tools,en,True,https://github.com/dotnet/roslyn/releases.atom,pending-live-check,
+dotnet/aspnetcore Releases,RSS/Atom,dotnet-tools,en,True,https://github.com/dotnet/aspnetcore/releases.atom,pending-live-check,
+dotnet/diagnostics Releases,RSS/Atom,dotnet-tools,en,True,https://github.com/dotnet/diagnostics/releases.atom,pending-live-check,
+mono/mono Releases,RSS/Atom,dotnet-tools,en,True,https://github.com/mono/mono/releases.atom,pending-live-check,
+0xd4d/dnlib Releases,RSS/Atom,dotnet-tools,en,True,https://github.com/0xd4d/dnlib/releases.atom,pending-live-check,
+AsmResolver/AsmResolver Releases,RSS/Atom,dotnet-tools,en,True,https://github.com/AsmResolver/AsmResolver/releases.atom,pending-live-check,
+jbevain/cecil Releases,RSS/Atom,dotnet-tools,en,True,https://github.com/jbevain/cecil/releases.atom,pending-live-check,
+dnSpy/dnSpy Releases,RSS/Atom,dotnet-tools,en,True,https://github.com/dnSpy/dnSpy/releases.atom,pending-live-check,
+AvaloniaUI/Avalonia Releases,RSS/Atom,dotnet-tools,en,True,https://github.com/AvaloniaUI/Avalonia/releases.atom,pending-live-check,
+microsoft/ClangSharp Releases,RSS/Atom,dotnet-tools,en,True,https://github.com/microsoft/ClangSharp/releases.atom,pending-live-check,
+microsoft/CsWin32 Releases,RSS/Atom,dotnet-tools,en,True,https://github.com/microsoft/CsWin32/releases.atom,pending-live-check,
+microsoft/WinDbg-Samples Releases,RSS/Atom,dotnet-tools,en,True,https://github.com/microsoft/WinDbg-Samples/releases.atom,pending-live-check,
+llvm/llvm-project Releases,RSS/Atom,binary-tools,en,True,https://github.com/llvm/llvm-project/releases.atom,pending-live-check,
+microsoft/Detours Releases,RSS/Atom,binary-tools,en,True,https://github.com/microsoft/Detours/releases.atom,pending-live-check,
+google/bloaty Releases,RSS/Atom,binary-tools,en,True,https://github.com/google/bloaty/releases.atom,pending-live-check,
+google/binexport Releases,RSS/Atom,binary-tools,en,True,https://github.com/google/binexport/releases.atom,pending-live-check,
+google/binnavi Releases,RSS/Atom,binary-tools,en,True,https://github.com/google/binnavi/releases.atom,pending-live-check,
+google/syzkaller Releases,RSS/Atom,binary-tools,en,True,https://github.com/google/syzkaller/releases.atom,pending-live-check,
+google/oss-fuzz Releases,RSS/Atom,binary-tools,en,True,https://github.com/google/oss-fuzz/releases.atom,pending-live-check,
+google/fuzztest Releases,RSS/Atom,binary-tools,en,True,https://github.com/google/fuzztest/releases.atom,pending-live-check,
+google/AFL Releases,RSS/Atom,binary-tools,en,True,https://github.com/google/AFL/releases.atom,pending-live-check,
+AFLplusplus/AFLplusplus Releases,RSS/Atom,binary-tools,en,True,https://github.com/AFLplusplus/AFLplusplus/releases.atom,pending-live-check,
+trailofbits/manticore Releases,RSS/Atom,binary-tools,en,True,https://github.com/trailofbits/manticore/releases.atom,pending-live-check,
+trailofbits/mcsema Releases,RSS/Atom,binary-tools,en,True,https://github.com/trailofbits/mcsema/releases.atom,pending-live-check,
+trailofbits/remill Releases,RSS/Atom,binary-tools,en,True,https://github.com/trailofbits/remill/releases.atom,pending-live-check,
+trailofbits/pe-parse Releases,RSS/Atom,binary-tools,en,True,https://github.com/trailofbits/pe-parse/releases.atom,pending-live-check,
+trailofbits/uthenticode Releases,RSS/Atom,binary-tools,en,True,https://github.com/trailofbits/uthenticode/releases.atom,pending-live-check,
+sashs/Ropper Releases,RSS/Atom,binary-tools,en,True,https://github.com/sashs/Ropper/releases.atom,pending-live-check,
+JonathanSalwan/ROPgadget Releases,RSS/Atom,binary-tools,en,True,https://github.com/JonathanSalwan/ROPgadget/releases.atom,pending-live-check,
+nccgroup/TriforceAFL Releases,RSS/Atom,binary-tools,en,True,https://github.com/nccgroup/TriforceAFL/releases.atom,pending-live-check,
+rizinorg/rz-ghidra Releases,RSS/Atom,binary-tools,en,True,https://github.com/rizinorg/rz-ghidra/releases.atom,pending-live-check,
+rizinorg/rz-libdemangle Releases,RSS/Atom,binary-tools,en,True,https://github.com/rizinorg/rz-libdemangle/releases.atom,pending-live-check,
+radareorg/r2ghidra Releases,RSS/Atom,binary-tools,en,True,https://github.com/radareorg/r2ghidra/releases.atom,pending-live-check,
+zyantific/zydis Releases,RSS/Atom,binary-tools,en,True,https://github.com/zyantific/zydis/releases.atom,pending-live-check,
+icedland/iced Releases,RSS/Atom,binary-tools,en,True,https://github.com/icedland/iced/releases.atom,pending-live-check,
+mrexodia/TitanHide Releases,RSS/Atom,binary-tools,en,True,https://github.com/mrexodia/TitanHide/releases.atom,pending-live-check,
+hasherezade/pe-sieve Releases,RSS/Atom,binary-tools,en,True,https://github.com/hasherezade/pe-sieve/releases.atom,pending-live-check,
+hasherezade/pe-bear Releases,RSS/Atom,binary-tools,en,True,https://github.com/hasherezade/pe-bear/releases.atom,pending-live-check,
+hasherezade/libpeconv Releases,RSS/Atom,binary-tools,en,True,https://github.com/hasherezade/libpeconv/releases.atom,pending-live-check,
+erocarrera/pefile Releases,RSS/Atom,binary-tools,en,True,https://github.com/erocarrera/pefile/releases.atom,pending-live-check,
+eliben/pyelftools Releases,RSS/Atom,binary-tools,en,True,https://github.com/eliben/pyelftools/releases.atom,pending-live-check,
+fox-it/dissect Releases,RSS/Atom,binary-tools,en,True,https://github.com/fox-it/dissect/releases.atom,pending-live-check,
+androguard/androguard Releases,RSS/Atom,mobile-tools,en,True,https://github.com/androguard/androguard/releases.atom,pending-live-check,
+JesusFreke/smali Releases,RSS/Atom,mobile-tools,en,True,https://github.com/JesusFreke/smali/releases.atom,pending-live-check,
+google/bundletool Releases,RSS/Atom,mobile-tools,en,True,https://github.com/google/bundletool/releases.atom,pending-live-check,
+google/android-classyshark Releases,RSS/Atom,mobile-tools,en,True,https://github.com/google/android-classyshark/releases.atom,pending-live-check,
+google/dagger Releases,RSS/Atom,mobile-tools,en,True,https://github.com/google/dagger/releases.atom,pending-live-check,
+google/oboe Releases,RSS/Atom,mobile-tools,en,True,https://github.com/google/oboe/releases.atom,pending-live-check,
+google/filament Releases,RSS/Atom,mobile-tools,en,True,https://github.com/google/filament/releases.atom,pending-live-check,
+google/flatbuffers Releases,RSS/Atom,mobile-tools,en,True,https://github.com/google/flatbuffers/releases.atom,pending-live-check,
+google/perfetto Releases,RSS/Atom,mobile-tools,en,True,https://github.com/google/perfetto/releases.atom,pending-live-check,
+google/boringssl Releases,RSS/Atom,mobile-tools,en,True,https://github.com/google/boringssl/releases.atom,pending-live-check,
+Genymobile/scrcpy Releases,RSS/Atom,mobile-tools,en,True,https://github.com/Genymobile/scrcpy/releases.atom,pending-live-check,
+saurik/ldid Releases,RSS/Atom,mobile-tools,en,True,https://github.com/saurik/ldid/releases.atom,pending-live-check,
+facebook/idb Releases,RSS/Atom,mobile-tools,en,True,https://github.com/facebook/idb/releases.atom,pending-live-check,
+facebook/FBRetainCycleDetector Releases,RSS/Atom,mobile-tools,en,True,https://github.com/facebook/FBRetainCycleDetector/releases.atom,pending-live-check,
+facebook/hermes Releases,RSS/Atom,mobile-tools,en,True,https://github.com/facebook/hermes/releases.atom,pending-live-check,
+facebook/fresco Releases,RSS/Atom,mobile-tools,en,True,https://github.com/facebook/fresco/releases.atom,pending-live-check,
+apple/swift Releases,RSS/Atom,mobile-tools,en,True,https://github.com/apple/swift/releases.atom,pending-live-check,
+apple/swift-driver Releases,RSS/Atom,mobile-tools,en,True,https://github.com/apple/swift-driver/releases.atom,pending-live-check,
+apple/swift-package-manager Releases,RSS/Atom,mobile-tools,en,True,https://github.com/apple/swift-package-manager/releases.atom,pending-live-check,
+apple/swift-protobuf Releases,RSS/Atom,mobile-tools,en,True,https://github.com/apple/swift-protobuf/releases.atom,pending-live-check,
+WebAssembly/spec Releases,RSS/Atom,wasm-tools,en,True,https://github.com/WebAssembly/spec/releases.atom,pending-live-check,
+WebAssembly/component-model Releases,RSS/Atom,wasm-tools,en,True,https://github.com/WebAssembly/component-model/releases.atom,pending-live-check,
+WebAssembly/design Releases,RSS/Atom,wasm-tools,en,True,https://github.com/WebAssembly/design/releases.atom,pending-live-check,
+WebAssembly/proposals Releases,RSS/Atom,wasm-tools,en,True,https://github.com/WebAssembly/proposals/releases.atom,pending-live-check,
+WebAssembly/threads Releases,RSS/Atom,wasm-tools,en,True,https://github.com/WebAssembly/threads/releases.atom,pending-live-check,
+WebAssembly/gc Releases,RSS/Atom,wasm-tools,en,True,https://github.com/WebAssembly/gc/releases.atom,pending-live-check,
+WebAssembly/memory64 Releases,RSS/Atom,wasm-tools,en,True,https://github.com/WebAssembly/memory64/releases.atom,pending-live-check,
+WebAssembly/exception-handling Releases,RSS/Atom,wasm-tools,en,True,https://github.com/WebAssembly/exception-handling/releases.atom,pending-live-check,
+bytecodealliance/wit-bindgen Releases,RSS/Atom,wasm-tools,en,True,https://github.com/bytecodealliance/wit-bindgen/releases.atom,pending-live-check,
+bytecodealliance/javy Releases,RSS/Atom,wasm-tools,en,True,https://github.com/bytecodealliance/javy/releases.atom,pending-live-check,
+bytecodealliance/wasmtime-py Releases,RSS/Atom,wasm-tools,en,True,https://github.com/bytecodealliance/wasmtime-py/releases.atom,pending-live-check,
+bytecodealliance/componentize-py Releases,RSS/Atom,wasm-tools,en,True,https://github.com/bytecodealliance/componentize-py/releases.atom,pending-live-check,
+bytecodealliance/cargo-component Releases,RSS/Atom,wasm-tools,en,True,https://github.com/bytecodealliance/cargo-component/releases.atom,pending-live-check,
+bytecodealliance/wasm-pkg-tools Releases,RSS/Atom,wasm-tools,en,True,https://github.com/bytecodealliance/wasm-pkg-tools/releases.atom,pending-live-check,
+bytecodealliance/waffle Releases,RSS/Atom,wasm-tools,en,True,https://github.com/bytecodealliance/waffle/releases.atom,pending-live-check,
+WebAssembly/wasi-libc Releases,RSS/Atom,wasm-tools,en,True,https://github.com/WebAssembly/wasi-libc/releases.atom,pending-live-check,
+emscripten-core/emsdk Releases,RSS/Atom,wasm-tools,en,True,https://github.com/emscripten-core/emsdk/releases.atom,pending-live-check,
+AssemblyScript/assemblyscript Releases,RSS/Atom,wasm-tools,en,True,https://github.com/AssemblyScript/assemblyscript/releases.atom,pending-live-check,
+rustwasm/wasm-bindgen Releases,RSS/Atom,wasm-tools,en,True,https://github.com/rustwasm/wasm-bindgen/releases.atom,pending-live-check,
+rustwasm/wasm-pack Releases,RSS/Atom,wasm-tools,en,True,https://github.com/rustwasm/wasm-pack/releases.atom,pending-live-check,
+wasm-bindgen/wasm-bindgen Releases,RSS/Atom,wasm-tools,en,True,https://github.com/wasm-bindgen/wasm-bindgen/releases.atom,pending-live-check,
+wasmCloud/wasmCloud Releases,RSS/Atom,wasm-tools,en,True,https://github.com/wasmCloud/wasmCloud/releases.atom,pending-live-check,
+fermyon/spin Releases,RSS/Atom,wasm-tools,en,True,https://github.com/fermyon/spin/releases.atom,pending-live-check,
+fermyon/spin-js-sdk Releases,RSS/Atom,wasm-tools,en,True,https://github.com/fermyon/spin-js-sdk/releases.atom,pending-live-check,
+web-infra-dev/rspack Releases,RSS/Atom,wasm-tools,en,True,https://github.com/web-infra-dev/rspack/releases.atom,pending-live-check,
+GoogleChromeLabs/jsvu Releases,RSS/Atom,wasm-tools,en,True,https://github.com/GoogleChromeLabs/jsvu/releases.atom,pending-live-check,
+GoogleChromeLabs/squoosh Releases,RSS/Atom,wasm-tools,en,True,https://github.com/GoogleChromeLabs/squoosh/releases.atom,pending-live-check,
+denoland/deno Releases,RSS/Atom,wasm-tools,en,True,https://github.com/denoland/deno/releases.atom,pending-live-check,
+nodejs/node Releases,RSS/Atom,wasm-tools,en,True,https://github.com/nodejs/node/releases.atom,pending-live-check,
+rust-lang/rust Releases,RSS/Atom,compiler-tools,en,True,https://github.com/rust-lang/rust/releases.atom,pending-live-check,
+rust-lang/cargo Releases,RSS/Atom,compiler-tools,en,True,https://github.com/rust-lang/cargo/releases.atom,pending-live-check,
+rust-lang/rust-analyzer Releases,RSS/Atom,compiler-tools,en,True,https://github.com/rust-lang/rust-analyzer/releases.atom,pending-live-check,
+ziglang/zig Releases,RSS/Atom,compiler-tools,en,True,https://github.com/ziglang/zig/releases.atom,pending-live-check,
+gcc-mirror/gcc Releases,RSS/Atom,compiler-tools,en,True,https://github.com/gcc-mirror/gcc/releases.atom,pending-live-check,
+swiftlang/swift Releases,RSS/Atom,compiler-tools,en,True,https://github.com/swiftlang/swift/releases.atom,pending-live-check,
+swiftlang/llvm-project Releases,RSS/Atom,compiler-tools,en,True,https://github.com/swiftlang/llvm-project/releases.atom,pending-live-check,
+microsoft/onnxruntime Releases,RSS/Atom,compiler-tools,en,True,https://github.com/microsoft/onnxruntime/releases.atom,pending-live-check,
+microsoft/microsoft-pdb Releases,RSS/Atom,compiler-tools,en,True,https://github.com/microsoft/microsoft-pdb/releases.atom,pending-live-check,
+microsoft/DirectXShaderCompiler Releases,RSS/Atom,compiler-tools,en,True,https://github.com/microsoft/DirectXShaderCompiler/releases.atom,pending-live-check,
+KhronosGroup/SPIRV-Tools Releases,RSS/Atom,compiler-tools,en,True,https://github.com/KhronosGroup/SPIRV-Tools/releases.atom,pending-live-check,
+KhronosGroup/SPIRV-Cross Releases,RSS/Atom,compiler-tools,en,True,https://github.com/KhronosGroup/SPIRV-Cross/releases.atom,pending-live-check,
+KhronosGroup/glslang Releases,RSS/Atom,compiler-tools,en,True,https://github.com/KhronosGroup/glslang/releases.atom,pending-live-check,
+KhronosGroup/Vulkan-Docs Releases,RSS/Atom,compiler-tools,en,True,https://github.com/KhronosGroup/Vulkan-Docs/releases.atom,pending-live-check,
+gpuweb/gpuweb Releases,RSS/Atom,compiler-tools,en,True,https://github.com/gpuweb/gpuweb/releases.atom,pending-live-check,
+gfx-rs/wgpu Releases,RSS/Atom,compiler-tools,en,True,https://github.com/gfx-rs/wgpu/releases.atom,pending-live-check,
+google/dawn Releases,RSS/Atom,compiler-tools,en,True,https://github.com/google/dawn/releases.atom,pending-live-check,
+google/angle Releases,RSS/Atom,compiler-tools,en,True,https://github.com/google/angle/releases.atom,pending-live-check,
+shader-slang/slang Releases,RSS/Atom,compiler-tools,en,True,https://github.com/shader-slang/slang/releases.atom,pending-live-check,
+Android Developers Blog,RSS/Atom,mobile-official,en,True,https://android-developers.googleblog.com/feeds/posts/default?alt=rss,pending-live-check,
+Apple Developer News,RSS/Atom,mobile-official,en,True,https://developer.apple.com/news/rss/news.rss,pending-live-check,
+LLVM Blog,RSS/Atom,compiler-official,en,True,https://blog.llvm.org/feed.xml,pending-live-check,
+Rust Blog,RSS/Atom,compiler-official,en,True,https://blog.rust-lang.org/feed.xml,pending-live-check,
+Bytecode Alliance Blog,RSS/Atom,wasm-official,en,True,https://bytecodealliance.org/feed.xml,pending-live-check,
+Chrome Developers,RSS/Atom,web-official,en,True,https://developer.chrome.com/static/blog/feed.xml,pending-live-check,
+WebKit Blog,RSS/Atom,web-official,en,True,https://webkit.org/feed/,pending-live-check,
+Mozilla Standards,RSS/Atom,web-official,en,True,https://blog.mozilla.org/en/feed/,pending-live-check,
+Microsoft C++ Blog,RSS/Atom,compiler-official,en,True,https://devblogs.microsoft.com/cppblog/feed/,pending-live-check,
+Microsoft Visual Studio Blog,RSS/Atom,compiler-official,en,True,https://devblogs.microsoft.com/visualstudio/feed/,pending-live-check,
+Microsoft Security Blog,RSS/Atom,security-research,en,True,https://www.microsoft.com/en-us/security/blog/feed/,pending-live-check,
+Google Security Blog,RSS/Atom,security-research,en,True,https://security.googleblog.com/feeds/posts/default?alt=rss,pending-live-check,
+Google Research Blog,RSS/Atom,research,en,True,https://research.google/blog/rss/,pending-live-check,
+Cloudflare Blog,RSS/Atom,web-official,en,True,https://blog.cloudflare.com/rss/,pending-live-check,
+NCC Group Research,RSS/Atom,security-research,en,True,https://research.nccgroup.com/feed/,pending-live-check,
+Quarkslab Blog,RSS/Atom,security-research,en,True,https://blog.quarkslab.com/feeds/all.atom.xml,pending-live-check,
+Binary Ninja Blog,RSS/Atom,security-research,en,True,https://binary.ninja/feed.xml,pending-live-check,
+PortSwigger Research,RSS/Atom,security-research,en,True,https://portswigger.net/research/rss,pending-live-check,
+SANS ISC,RSS/Atom,security-research,en,True,https://isc.sans.edu/rssfeed.xml,pending-live-check,
+Stack Overflow Unity,RSS/Atom,community,en,True,https://stackoverflow.com/feeds/tag?tagnames=unity-game-engine&sort=newest,pending-live-check,
+Stack Overflow WebAssembly,RSS/Atom,community,en,True,https://stackoverflow.com/feeds/tag?tagnames=webassembly&sort=newest,pending-live-check,
+Stack Overflow IL2CPP,RSS/Atom,community,en,True,https://stackoverflow.com/feeds/tag?tagnames=il2cpp&sort=newest,pending-live-check,
+DEV WebAssembly,RSS/Atom,community,en,True,https://dev.to/feed/tag/webassembly,pending-live-check,
+DEV Unity,RSS/Atom,community,en,True,https://dev.to/feed/tag/unity,pending-live-check,
+Qiita Unity,RSS/Atom,community-ja,ja,True,https://qiita.com/tags/unity/feed,pending-live-check,
+Qiita WebAssembly,RSS/Atom,community-ja,ja,True,https://qiita.com/tags/webassembly/feed,pending-live-check,
+Zenn Unity,RSS/Atom,community-ja,ja,True,https://zenn.dev/topics/unity/feed,pending-live-check,
+Zenn WebAssembly,RSS/Atom,community-ja,ja,True,https://zenn.dev/topics/webassembly/feed,pending-live-check,
+Unity Japan Blog,RSS/Atom,community-ja,ja,True,https://blog.unity.com/ja/rss,pending-live-check,
+Habr Programming,RSS/Atom,community-ru,ru,True,https://habr.com/ru/rss/hubs/programming/articles/?fl=ru,pending-live-check,
+Habr Reverse Engineering,RSS/Atom,community-ru,ru,True,https://habr.com/ru/rss/hubs/reverse_engineering/articles/?fl=ru,pending-live-check,
+Habr Information Security,RSS/Atom,community-ru,ru,True,https://habr.com/ru/rss/hubs/infosecurity/articles/?fl=ru,pending-live-check,
+OpenNET,RSS/Atom,community-ru,ru,True,https://www.opennet.ru/opennews/opennews_all.rss,pending-live-check,
+OSChina News,RSS/Atom,community-zh,zh-CN,True,https://www.oschina.net/news/rss,pending-live-check,
+CNBlogs Site,RSS/Atom,community-zh,zh-CN,True,https://www.cnblogs.com/rss,pending-live-check,
+InfoQ Chinese,RSS/Atom,community-zh,zh-CN,True,https://www.infoq.cn/feed,pending-live-check,
+LinuxFr,RSS/Atom,community-fr,fr,True,https://linuxfr.org/news.atom,pending-live-check,
+Developpez,RSS/Atom,community-fr,fr,True,https://www.developpez.com/index/rss,pending-live-check,
+Heise Developer,RSS/Atom,community-de,de,True,https://www.heise.de/developer/rss/news-atom.xml,pending-live-check,
+Golem,RSS/Atom,community-de,de,True,https://rss.golem.de/rss.php?feed=RSS2.0,pending-live-check,
+Genbeta,RSS/Atom,community-es,es,True,https://www.genbeta.com/index.xml,pending-live-check,
+Xataka,RSS/Atom,community-es,es,True,https://www.xataka.com/index.xml,pending-live-check,
+Diolinux,RSS/Atom,community-pt,pt-BR,True,https://diolinux.com.br/feed,pending-live-check,
+LWN,RSS/Atom,community,en,True,https://lwn.net/headlines/rss,pending-live-check,
+Phoronix,RSS/Atom,community,en,True,https://www.phoronix.com/rss.php,pending-live-check,
+Khronos News,RSS/Atom,standards,en,True,https://www.khronos.org/news/rss/,pending-live-check,
+W3C News,RSS/Atom,standards,en,True,https://www.w3.org/news/feed/,pending-live-check,
+arXiv Programming Languages,RSS/Atom,research,en,True,https://export.arxiv.org/rss/cs.PL,pending-live-check,
+arXiv Software Engineering,RSS/Atom,research,en,True,https://export.arxiv.org/rss/cs.SE,pending-live-check,
+arXiv Cryptography and Security,RSS/Atom,research,en,True,https://export.arxiv.org/rss/cs.CR,pending-live-check,
+dev il2cpp,RSS/Atom,community,en,True,https://dev.to/feed/tag/il2cpp,pending-live-check,
+dev csharp,RSS/Atom,community,en,True,https://dev.to/feed/tag/csharp,pending-live-check,
+dev dotnet,RSS/Atom,community,en,True,https://dev.to/feed/tag/dotnet,pending-live-check,
+dev gamedev,RSS/Atom,community,en,True,https://dev.to/feed/tag/gamedev,pending-live-check,
+dev reverseengineering,RSS/Atom,community,en,True,https://dev.to/feed/tag/reverseengineering,pending-live-check,
+dev cybersecurity,RSS/Atom,community,en,True,https://dev.to/feed/tag/cybersecurity,pending-live-check,
+dev android,RSS/Atom,community,en,True,https://dev.to/feed/tag/android,pending-live-check,
+dev ios,RSS/Atom,community,en,True,https://dev.to/feed/tag/ios,pending-live-check,
+dev llvm,RSS/Atom,community,en,True,https://dev.to/feed/tag/llvm,pending-live-check,
+dev compiler,RSS/Atom,community,en,True,https://dev.to/feed/tag/compiler,pending-live-check,
+dev rust,RSS/Atom,community,en,True,https://dev.to/feed/tag/rust,pending-live-check,
+dev wasm,RSS/Atom,community,en,True,https://dev.to/feed/tag/wasm,pending-live-check,
+dev webgl,RSS/Atom,community,en,True,https://dev.to/feed/tag/webgl,pending-live-check,
+dev vulkan,RSS/Atom,community,en,True,https://dev.to/feed/tag/vulkan,pending-live-check,
+dev debugging,RSS/Atom,community,en,True,https://dev.to/feed/tag/debugging,pending-live-check,
+dev performance,RSS/Atom,community,en,True,https://dev.to/feed/tag/performance,pending-live-check,
+qiita il2cpp,RSS/Atom,community-ja,ja,True,https://qiita.com/tags/il2cpp/feed,pending-live-check,
+qiita csharp,RSS/Atom,community-ja,ja,True,https://qiita.com/tags/csharp/feed,pending-live-check,
+qiita dotnet,RSS/Atom,community-ja,ja,True,https://qiita.com/tags/dotnet/feed,pending-live-check,
+qiita wasm,RSS/Atom,community-ja,ja,True,https://qiita.com/tags/wasm/feed,pending-live-check,
+qiita webgl,RSS/Atom,community-ja,ja,True,https://qiita.com/tags/webgl/feed,pending-live-check,
+qiita android,RSS/Atom,community-ja,ja,True,https://qiita.com/tags/android/feed,pending-live-check,
+qiita ios,RSS/Atom,community-ja,ja,True,https://qiita.com/tags/ios/feed,pending-live-check,
+qiita rust,RSS/Atom,community-ja,ja,True,https://qiita.com/tags/rust/feed,pending-live-check,
+qiita llvm,RSS/Atom,community-ja,ja,True,https://qiita.com/tags/llvm/feed,pending-live-check,
+qiita ghidra,RSS/Atom,community-ja,ja,True,https://qiita.com/tags/ghidra/feed,pending-live-check,
+qiita frida,RSS/Atom,community-ja,ja,True,https://qiita.com/tags/frida/feed,pending-live-check,
+qiita リバースエンジニアリング,RSS/Atom,community-ja,ja,True,https://qiita.com/tags/%E3%83%AA%E3%83%90%E3%83%BC%E3%82%B9%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%8B%E3%82%A2%E3%83%AA%E3%83%B3%E3%82%B0/feed,pending-live-check,
+zenn il2cpp,RSS/Atom,community-ja,ja,True,https://zenn.dev/topics/il2cpp/feed,pending-live-check,
+zenn csharp,RSS/Atom,community-ja,ja,True,https://zenn.dev/topics/csharp/feed,pending-live-check,
+zenn dotnet,RSS/Atom,community-ja,ja,True,https://zenn.dev/topics/dotnet/feed,pending-live-check,
+zenn wasm,RSS/Atom,community-ja,ja,True,https://zenn.dev/topics/wasm/feed,pending-live-check,
+zenn webgl,RSS/Atom,community-ja,ja,True,https://zenn.dev/topics/webgl/feed,pending-live-check,
+zenn android,RSS/Atom,community-ja,ja,True,https://zenn.dev/topics/android/feed,pending-live-check,
+zenn ios,RSS/Atom,community-ja,ja,True,https://zenn.dev/topics/ios/feed,pending-live-check,
+zenn rust,RSS/Atom,community-ja,ja,True,https://zenn.dev/topics/rust/feed,pending-live-check,
+zenn llvm,RSS/Atom,community-ja,ja,True,https://zenn.dev/topics/llvm/feed,pending-live-check,
+zenn ghidra,RSS/Atom,community-ja,ja,True,https://zenn.dev/topics/ghidra/feed,pending-live-check,
+zenn frida,RSS/Atom,community-ja,ja,True,https://zenn.dev/topics/frida/feed,pending-live-check,
+stack c%23,RSS/Atom,community,en,True,https://stackoverflow.com/feeds/tag?tagnames=c%23&sort=newest,pending-live-check,
+stack .net,RSS/Atom,community,en,True,https://stackoverflow.com/feeds/tag?tagnames=.net&sort=newest,pending-live-check,
+stack android,RSS/Atom,community,en,True,https://stackoverflow.com/feeds/tag?tagnames=android&sort=newest,pending-live-check,
+stack ios,RSS/Atom,community,en,True,https://stackoverflow.com/feeds/tag?tagnames=ios&sort=newest,pending-live-check,
+stack llvm,RSS/Atom,community,en,True,https://stackoverflow.com/feeds/tag?tagnames=llvm&sort=newest,pending-live-check,
+stack compiler-construction,RSS/Atom,community,en,True,https://stackoverflow.com/feeds/tag?tagnames=compiler-construction&sort=newest,pending-live-check,
+stack ghidra,RSS/Atom,community,en,True,https://stackoverflow.com/feeds/tag?tagnames=ghidra&sort=newest,pending-live-check,
+stack frida,RSS/Atom,community,en,True,https://stackoverflow.com/feeds/tag?tagnames=frida&sort=newest,pending-live-check,
+stack reverse-engineering,RSS/Atom,community,en,True,https://stackoverflow.com/feeds/tag?tagnames=reverse-engineering&sort=newest,pending-live-check,
+stack webgl,RSS/Atom,community,en,True,https://stackoverflow.com/feeds/tag?tagnames=webgl&sort=newest,pending-live-check,
+stack vulkan,RSS/Atom,community,en,True,https://stackoverflow.com/feeds/tag?tagnames=vulkan&sort=newest,pending-live-check,
+stack debugging,RSS/Atom,community,en,True,https://stackoverflow.com/feeds/tag?tagnames=debugging&sort=newest,pending-live-check,
+stack arm64,RSS/Atom,community,en,True,https://stackoverflow.com/feeds/tag?tagnames=arm64&sort=newest,pending-live-check,
+stack assembly,RSS/Atom,community,en,True,https://stackoverflow.com/feeds/tag?tagnames=assembly&sort=newest,pending-live-check,
+Stack Overflow Japanese,RSS/Atom,community-ja,ja,True,https://ja.stackoverflow.com/feeds/tag?tagnames=unity&sort=newest,pending-live-check,
+Stack Overflow Russian,RSS/Atom,community-ru,ru,True,https://ru.stackoverflow.com/feeds/tag?tagnames=unity3d&sort=newest,pending-live-check,
+Stack Overflow Spanish,RSS/Atom,community-es,es,True,https://es.stackoverflow.com/feeds/tag?tagnames=unity3d&sort=newest,pending-live-check,
+Stack Overflow Portuguese,RSS/Atom,community-pt,pt-BR,True,https://pt.stackoverflow.com/feeds/tag?tagnames=unity3d&sort=newest,pending-live-check,
+Habr Unity,RSS/Atom,community-ru,ru,True,https://habr.com/ru/rss/hubs/unity/articles/?fl=ru,pending-live-check,
+Habr Game Development,RSS/Atom,community-ru,ru,True,https://habr.com/ru/rss/hubs/gamedev/articles/?fl=ru,pending-live-check,
+Habr C++,RSS/Atom,community-ru,ru,True,https://habr.com/ru/rss/hubs/cpp/articles/?fl=ru,pending-live-check,
+Habr .NET,RSS/Atom,community-ru,ru,True,https://habr.com/ru/rss/hubs/net/articles/?fl=ru,pending-live-check,
+Microsoft DevBlogs .NET MAUI,RSS/Atom,dotnet-official,en,True,https://devblogs.microsoft.com/dotnet/category/maui/feed/,pending-live-check,
+Microsoft Developer Blog,RSS/Atom,compiler-official,en,True,https://devblogs.microsoft.com/developers/feed/,pending-live-check,
+Microsoft Azure SDK Blog,RSS/Atom,compiler-official,en,True,https://devblogs.microsoft.com/azure-sdk/feed/,pending-live-check,
+Google Open Source Blog,RSS/Atom,compiler-official,en,True,https://opensource.googleblog.com/feeds/posts/default?alt=rss,pending-live-check,
+Google Testing Blog,RSS/Atom,compiler-official,en,True,https://testing.googleblog.com/feeds/posts/default?alt=rss,pending-live-check,
+Chromium Blog,RSS/Atom,web-official,en,True,https://blog.chromium.org/feeds/posts/default?alt=rss,pending-live-check,
+Chromium Releases,RSS/Atom,web-official,en,True,https://chromereleases.googleblog.com/feeds/posts/default?alt=rss,pending-live-check,
+Mozilla Security Blog,RSS/Atom,security-research,en,True,https://blog.mozilla.org/security/feed/,pending-live-check,
+Mozilla Performance,RSS/Atom,web-official,en,True,https://blog.mozilla.org/performance/feed/,pending-live-check,
+Rust Inside Blog,RSS/Atom,compiler-official,en,True,https://blog.rust-lang.org/inside-rust/feed.xml,pending-live-check,
+Go Blog,RSS/Atom,compiler-official,en,True,https://go.dev/blog/feed.atom,pending-live-check,
+Swift Blog,RSS/Atom,compiler-official,en,True,https://www.swift.org/atom.xml,pending-live-check,
+Kotlin Blog,RSS/Atom,compiler-official,en,True,https://blog.jetbrains.com/kotlin/feed/,pending-live-check,
+JetBrains .NET Blog,RSS/Atom,dotnet-official,en,True,https://blog.jetbrains.com/dotnet/feed/,pending-live-check,
+JetBrains CLion,RSS/Atom,compiler-official,en,True,https://blog.jetbrains.com/clion/feed/,pending-live-check,
+arXiv Systems,RSS/Atom,research,en,True,https://export.arxiv.org/rss/cs.OS,pending-live-check,
+arXiv Architecture,RSS/Atom,research,en,True,https://export.arxiv.org/rss/cs.AR,pending-live-check,
+arXiv Performance,RSS/Atom,research,en,True,https://export.arxiv.org/rss/cs.PF,pending-live-check,
+Unity-Technologies/com.unity.netcode.gameobjects Releases,RSS/Atom,unity-tools,en,True,https://github.com/Unity-Technologies/com.unity.netcode.gameobjects/releases.atom,pending-live-check,
+Unity-Technologies/ml-agents Releases,RSS/Atom,unity-tools,en,True,https://github.com/Unity-Technologies/ml-agents/releases.atom,pending-live-check,
+Unity-Technologies/FPSSample Releases,RSS/Atom,unity-tools,en,True,https://github.com/Unity-Technologies/FPSSample/releases.atom,pending-live-check,
+Unity-Technologies/NativeRenderingPlugin Releases,RSS/Atom,unity-tools,en,True,https://github.com/Unity-Technologies/NativeRenderingPlugin/releases.atom,pending-live-check,
+Unity-Technologies/arfoundation-samples Releases,RSS/Atom,unity-tools,en,True,https://github.com/Unity-Technologies/arfoundation-samples/releases.atom,pending-live-check,
+Unity-Technologies/NavMeshComponents Releases,RSS/Atom,unity-tools,en,True,https://github.com/Unity-Technologies/NavMeshComponents/releases.atom,pending-live-check,
+Cysharp/ZString Releases,RSS/Atom,unity-tools,en,True,https://github.com/Cysharp/ZString/releases.atom,pending-live-check,
+Cysharp/MessagePipe Releases,RSS/Atom,unity-tools,en,True,https://github.com/Cysharp/MessagePipe/releases.atom,pending-live-check,
+Cysharp/R3 Releases,RSS/Atom,unity-tools,en,True,https://github.com/Cysharp/R3/releases.atom,pending-live-check,
+Cysharp/MagicOnion Releases,RSS/Atom,unity-tools,en,True,https://github.com/Cysharp/MagicOnion/releases.atom,pending-live-check,
+dotnet/efcore Releases,RSS/Atom,compiler-tools,en,True,https://github.com/dotnet/efcore/releases.atom,pending-live-check,
+dotnet/source-build Releases,RSS/Atom,compiler-tools,en,True,https://github.com/dotnet/source-build/releases.atom,pending-live-check,
+dotnet/corert Releases,RSS/Atom,compiler-tools,en,True,https://github.com/dotnet/corert/releases.atom,pending-live-check,
+mono/CppSharp Releases,RSS/Atom,compiler-tools,en,True,https://github.com/mono/CppSharp/releases.atom,pending-live-check,
+microsoft/winget-cli Releases,RSS/Atom,compiler-tools,en,True,https://github.com/microsoft/winget-cli/releases.atom,pending-live-check,
+microsoft/vcpkg Releases,RSS/Atom,compiler-tools,en,True,https://github.com/microsoft/vcpkg/releases.atom,pending-live-check,
+microsoft/TypeScript Releases,RSS/Atom,compiler-tools,en,True,https://github.com/microsoft/TypeScript/releases.atom,pending-live-check,
+google/benchmark Releases,RSS/Atom,compiler-tools,en,True,https://github.com/google/benchmark/releases.atom,pending-live-check,
+google/googletest Releases,RSS/Atom,compiler-tools,en,True,https://github.com/google/googletest/releases.atom,pending-live-check,
+google/re2 Releases,RSS/Atom,compiler-tools,en,True,https://github.com/google/re2/releases.atom,pending-live-check,
+Stack Overflow ja c#,RSS/Atom,technical-community,ja,True,https://ja.stackoverflow.com/feeds/tag?tagnames=c%23&sort=newest,pending-live-check,
+Stack Overflow ja android,RSS/Atom,technical-community,ja,True,https://ja.stackoverflow.com/feeds/tag?tagnames=android&sort=newest,pending-live-check,
+Stack Overflow ja ios,RSS/Atom,technical-community,ja,True,https://ja.stackoverflow.com/feeds/tag?tagnames=ios&sort=newest,pending-live-check,
+Stack Overflow ja webgl,RSS/Atom,technical-community,ja,True,https://ja.stackoverflow.com/feeds/tag?tagnames=webgl&sort=newest,pending-live-check,
+Stack Overflow ja webassembly,RSS/Atom,technical-community,ja,True,https://ja.stackoverflow.com/feeds/tag?tagnames=webassembly&sort=newest,pending-live-check,
+Stack Overflow ja .net,RSS/Atom,technical-community,ja,True,https://ja.stackoverflow.com/feeds/tag?tagnames=.net&sort=newest,pending-live-check,
+Stack Overflow ru c#,RSS/Atom,technical-community,ru,True,https://ru.stackoverflow.com/feeds/tag?tagnames=c%23&sort=newest,pending-live-check,
+Stack Overflow ru android,RSS/Atom,technical-community,ru,True,https://ru.stackoverflow.com/feeds/tag?tagnames=android&sort=newest,pending-live-check,
+Stack Overflow ru ios,RSS/Atom,technical-community,ru,True,https://ru.stackoverflow.com/feeds/tag?tagnames=ios&sort=newest,pending-live-check,
+Stack Overflow ru webgl,RSS/Atom,technical-community,ru,True,https://ru.stackoverflow.com/feeds/tag?tagnames=webgl&sort=newest,pending-live-check,
+Stack Overflow ru webassembly,RSS/Atom,technical-community,ru,True,https://ru.stackoverflow.com/feeds/tag?tagnames=webassembly&sort=newest,pending-live-check,
+Stack Overflow ru .net,RSS/Atom,technical-community,ru,True,https://ru.stackoverflow.com/feeds/tag?tagnames=.net&sort=newest,pending-live-check,
+Stack Overflow es c#,RSS/Atom,technical-community,es,True,https://es.stackoverflow.com/feeds/tag?tagnames=c%23&sort=newest,pending-live-check,
+Stack Overflow es android,RSS/Atom,technical-community,es,True,https://es.stackoverflow.com/feeds/tag?tagnames=android&sort=newest,pending-live-check,
+Stack Overflow es ios,RSS/Atom,technical-community,es,True,https://es.stackoverflow.com/feeds/tag?tagnames=ios&sort=newest,pending-live-check,
+Stack Overflow es webgl,RSS/Atom,technical-community,es,True,https://es.stackoverflow.com/feeds/tag?tagnames=webgl&sort=newest,pending-live-check,
+Stack Overflow es webassembly,RSS/Atom,technical-community,es,True,https://es.stackoverflow.com/feeds/tag?tagnames=webassembly&sort=newest,pending-live-check,
+Stack Overflow es .net,RSS/Atom,technical-community,es,True,https://es.stackoverflow.com/feeds/tag?tagnames=.net&sort=newest,pending-live-check,
+Stack Overflow pt c#,RSS/Atom,technical-community,pt,True,https://pt.stackoverflow.com/feeds/tag?tagnames=c%23&sort=newest,pending-live-check,
+Stack Overflow pt android,RSS/Atom,technical-community,pt,True,https://pt.stackoverflow.com/feeds/tag?tagnames=android&sort=newest,pending-live-check,
+Stack Overflow pt ios,RSS/Atom,technical-community,pt,True,https://pt.stackoverflow.com/feeds/tag?tagnames=ios&sort=newest,pending-live-check,
+Stack Overflow pt webgl,RSS/Atom,technical-community,pt,True,https://pt.stackoverflow.com/feeds/tag?tagnames=webgl&sort=newest,pending-live-check,
+Stack Overflow pt webassembly,RSS/Atom,technical-community,pt,True,https://pt.stackoverflow.com/feeds/tag?tagnames=webassembly&sort=newest,pending-live-check,
+Stack Overflow pt .net,RSS/Atom,technical-community,pt,True,https://pt.stackoverflow.com/feeds/tag?tagnames=.net&sort=newest,pending-live-check,
+GitHub Hot IL2CPP Projects,GitHub Search,github-hot-il2cpp,en,True,"il2cpp in:name,description,readme created:>={since} archived:false fork:false",ok,2026-07-24T04:37:48.426658+00:00
+GitHub Hot Unity Reverse Engineering,GitHub Search,github-hot-unity,en,True,"""unity reverse engineering"" in:name,description,readme created:>={since} archived:false fork:false",ok,2026-11-25T09:54:07.993998+00:00
+GitHub Hot Android Reverse Engineering,GitHub Search,github-hot-mobile,en,True,topic:android-reverse-engineering created:>={since} archived:false fork:false,ok,2026-12-08T11:54:38.340588+00:00
+GitHub Hot iOS Reverse Engineering,GitHub Search,github-hot-mobile,en,True,"""ios reverse engineering"" in:name,description,readme created:>={since} archived:false fork:false",ok,2026-12-05T09:11:53.827307+00:00
+GitHub Hot Ghidra Extensions,GitHub Search,github-hot-re,en,True,"ghidra in:name,description,readme created:>={since} archived:false fork:false",ok,2026-07-24T04:37:48.426658+00:00
+GitHub Hot Frida Tools,GitHub Search,github-hot-dynamic,en,True,"frida in:name,description,readme created:>={since} archived:false fork:false",ok,2026-07-24T04:37:48.426658+00:00
+GitHub Hot Decompilers,GitHub Search,github-hot-decompiler,en,True,topic:decompiler created:>={since} archived:false fork:false,ok,2026-07-24T04:37:48.426658+00:00
+GitHub Hot Binary Analysis,GitHub Search,github-hot-re,en,True,topic:binary-analysis created:>={since} archived:false fork:false,ok,2026-07-24T04:37:48.426658+00:00
+GitHub Hot WebAssembly Tools,GitHub Search,github-hot-wasm,en,True,topic:webassembly created:>={since} archived:false fork:false,ok,2026-07-24T04:37:48.426658+00:00
+GitHub Hot Program Analysis,GitHub Search,github-hot-research,en,True,"""program analysis"" in:name,description,readme created:>={since} archived:false fork:false",ok,2026-07-24T04:37:48.426658+00:00
+Hacker News Technical Top Stories,Hacker News,community-hot,en,True,topstories,ok,2026-12-08T11:54:38.340588+00:00
+Show HN Reverse Engineering Tools,Hacker News,community-hot,en,True,showstories,ok,2026-12-09T12:53:53.200009+00:00

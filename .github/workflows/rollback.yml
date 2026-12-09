@@ -1,0 +1,36 @@
+name: Rollback · Explicit production recovery
+on:
+  workflow_dispatch:
+    inputs:
+      deployment_id:
+        description: 'Successful production deployment UUID from Cloudflare'
+        type: string
+        required: true
+      confirm:
+        description: 'Confirm rollback (set PAUSE_PRODUCTION=true first)'
+        type: boolean
+        required: true
+        default: false
+permissions:
+  contents: read
+concurrency:
+  group: cpp2il-production
+  cancel-in-progress: false
+jobs:
+  rollback:
+    if: github.ref_name == github.event.repository.default_branch && vars.DEPLOY_TARGET != 'github-pages' && inputs.confirm && vars.PAUSE_PRODUCTION == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd
+        with:
+          persist-credentials: false
+      - run: python -m pip install -r requirements.txt
+      - env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CF_PROJECT: ${{ vars.CLOUDFLARE_PAGES_PROJECT }}
+          PAUSE_PRODUCTION: ${{ vars.PAUSE_PRODUCTION }}
+          DEPLOYMENT: ${{ inputs.deployment_id }}
+        run: python scripts/cloudflare_rollback.py "$DEPLOYMENT" --confirm
+      - run: python scripts/operations.py health

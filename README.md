@@ -1,3 +1,7 @@
+> **V5.4 GitHub-ready** — [上传与部署说明 / Deployment](DEPLOY_GITHUB.md) · [当前功能](UPGRADE_V5_4.md)
+>
+> 官网固定语言包离线构建；新闻保留原始语言；AI 只用于新闻审核。旧版升级文档仅为历史记录。
+
 # cpp2il.github.io
 Unity CPP2IL is a reverse-engineering platform for Unity IL2CPP. It processes APK, IPA, WASM, ELF, and Mach-O packages — extracting metadata, rebuilding type hierarchies, restoring call graphs and control flow, then decompiles to readable C# with a traceable IR pipeline. Designed for game security research, code auditing, and compatibility analysis
 

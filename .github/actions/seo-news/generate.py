@@ -19,6 +19,7 @@ import math
 import os
 import re
 import sys
+import threading
 import time
 import urllib.error
 import urllib.parse
@@ -71,6 +72,7 @@ class FeedSpec:
     topic_terms: tuple[str, ...]
     include_any: tuple[str, ...]
     exclude_any: tuple[str, ...]
+    language: str = "und"
 
 
 @dataclass(frozen=True)
@@ -124,6 +126,16 @@ class Entry:
     topic_terms: list[str]
     matched_terms: list[str]
     score: int
+    language: str = "und"
+
+
+def source_language(*values):
+    """Prefer declared source language; never translate or infer from a filename."""
+    for value in values:
+        code=str(value or "").strip().replace("_", "-")
+        if code.lower() != "und" and re.fullmatch(r"[A-Za-z]{2,8}(?:-[A-Za-z0-9]{1,8})*", code):
+            return code
+    return "und"
 
 
 def eprint(*args: object) -> None:
@@ -254,6 +266,7 @@ def load_feeds(raw: Sequence[dict]) -> list[FeedSpec]:
                 topic_terms=tuple(clean_text(str(x)) for x in item.get("topic_terms", []) if clean_text(str(x))),
                 include_any=tuple(clean_text(str(x)) for x in item.get("include_any", []) if clean_text(str(x))),
                 exclude_any=tuple(clean_text(str(x)) for x in item.get("exclude_any", []) if clean_text(str(x))),
+                language=source_language(item.get("language")),
             )
         )
     return result
@@ -350,7 +363,26 @@ def validate_config(config: dict) -> tuple[list[Keyword], list[FeedSpec], list[G
         unknown = [term for term in source.topic_terms if term.casefold() not in configured_terms]
         if unknown:
             raise ValueError(f"Source {source.name!r} references unknown topic terms: {unknown}")
+    # Exempt only explicitly configured research publication feeds, never arbitrary news.
+    article_feeds = config.get("generation", {}).get("technical_article_feeds", [])
+    allowed = {f.url for f in feeds if f.category == "research"}
+    if not isinstance(article_feeds, list) or any(not isinstance(u, str) or u not in allowed for u in article_feeds):
+        raise ValueError("technical_article_feeds must reference configured research feeds")
     return keywords, feeds, github_searches, hacker_news
+
+
+def split_editorial_candidates(entries, article_feeds):
+    """A repository-configured research source is a technical article, not AI-reviewed news."""
+    allowed=set(article_feeds)
+    articles,news=[],[]
+    for entry in entries:
+        # The provenance is assigned by the feed parser, not by text inside a feed item.
+        host=urllib.parse.urlsplit(entry.url).hostname
+        if entry.category=="research" and entry.source_url in allowed and host in {"arxiv.org","www.arxiv.org","export.arxiv.org"}:
+            articles.append(entry)
+        else:
+            news.append(entry)
+    return articles,news
 
 
 def fetch_feed(
@@ -478,7 +510,7 @@ def parse_github_search_result(raw: object, spec: GithubSearchSpec, now: dt.date
         entries.append(
             Entry(
                 entry_id=stable_entry_id(url, full_name),
-                title=f"{full_name} — trending GitHub repository",
+                title=full_name,
                 url=url,
                 summary=" ".join(summary_parts),
                 source=spec.name,
@@ -610,17 +642,27 @@ def fetch_hacker_news(
 
 def parse_feed(xml_bytes: bytes, spec: FeedSpec, fallback_time: dt.datetime | None = None) -> list[Entry]:
     root = ET.fromstring(xml_bytes)
+    if root.tag.rsplit("}", 1)[-1].lower() not in {"rss", "feed", "rdf"}:
+        raise ValueError("Not an RSS/Atom feed")
     nodes = [
         node for node in root.iter()
         if node.tag.rsplit("}", 1)[-1].lower() in {"item", "entry"}
     ]
     entries: list[Entry] = []
+    xml_lang = "{http://www.w3.org/XML/1998/namespace}lang"
+    channel = next((child for child in root if child.tag.rsplit("}", 1)[-1].lower() == "channel"), root)
+    declared = next((child.text for child in channel if child.tag.rsplit("}", 1)[-1].lower() == "language"), None)
+    feed_language = source_language(root.get(xml_lang), channel.get(xml_lang), declared, spec.language)
     for node in nodes:
         title = clean_text(child_text(node, ["title"]))
         url = entry_link(node)
         summary = clean_text(child_text(node, ["summary", "description", "content", "encoded"]))
         published_raw = child_text(node, ["published", "updated", "pubDate", "date"])
-        if not title or not url:
+        if not title or not url or not published_raw:
+            continue
+        try:
+            published = parse_datetime(published_raw)
+        except (ValueError, TypeError, OverflowError):
             continue
         try:
             safe_http_url(url)
@@ -635,12 +677,13 @@ def parse_feed(xml_bytes: bytes, spec: FeedSpec, fallback_time: dt.datetime | No
                 source=spec.name,
                 source_url=spec.url,
                 category=spec.category,
-                published=parse_datetime(published_raw, fallback_time),
+                published=published,
                 trust=spec.trust,
                 source_boost=spec.source_boost,
                 topic_terms=list(spec.topic_terms),
                 matched_terms=[],
                 score=0,
+                language=source_language(node.get(xml_lang), next((child.text for child in node if child.tag.rsplit("}", 1)[-1].lower() == "language"), None), feed_language),
             )
         )
     return entries
@@ -736,9 +779,10 @@ def select_diverse(
 def discover_phrases(entries: Sequence[Entry], seed_terms: set[str]) -> dict[str, int]:
     counts: dict[str, int] = {}
     for entry in entries:
-        text = f"{entry.title} {entry.summary}"
+        title = re.sub(r"\s*[—–-]\s*trending GitHub repository$", "", entry.title, flags=re.I)
+        text = f"{title} {entry.summary.split('GitHub discovery signal:')[0]}"
         technical = [m.group(0).strip() for m in TECH_TOKEN_RE.finditer(text)]
-        words = [word for word in WORD_RE.findall(entry.title) if word.casefold() not in STOPWORDS]
+        words = [word for word in WORD_RE.findall(title) if word.casefold() not in STOPWORDS]
         candidates: set[str] = {clean_text(value) for value in technical}
         for size in (2, 3):
             for index in range(0, len(words) - size + 1):
@@ -747,7 +791,7 @@ def discover_phrases(entries: Sequence[Entry], seed_terms: set[str]) -> dict[str
                     candidates.add(phrase)
         for phrase in candidates:
             folded = phrase.casefold()
-            if folded in seed_terms or folded in STOPWORDS:
+            if folded in seed_terms or folded in STOPWORDS or any(w in folded for w in ("trending github", "github repository", "github discovery signal")):
                 continue
             counts[phrase] = counts.get(phrase, 0) + 1
     return counts
@@ -770,6 +814,15 @@ def write_if_changed(path: Path, content: str) -> bool:
         return False
     path.write_text(content, encoding="utf-8", newline="\n")
     return True
+
+
+def write_evergreen(path: Path, content: str) -> bool:
+    def signature(text: str) -> str:
+        text = re.sub(r'"dateModified"\s*:\s*"[^"]+"', '"dateModified":""', text)
+        return re.sub(r'Updated \d{4}-\d{2}-\d{2} \d{2}:\d{2} UTC', 'Updated', text)
+    if path.exists() and signature(path.read_text(encoding="utf-8")) == signature(content):
+        return False
+    return write_if_changed(path, content)
 
 
 def absolute_url(base_url: str, path: str) -> str:
@@ -824,6 +877,7 @@ def serialize_entry(entry: Entry) -> dict:
         "topic_terms": entry.topic_terms,
         "matched_terms": entry.matched_terms,
         "score": entry.score,
+        "language": entry.language,
     }
 
 
@@ -842,6 +896,7 @@ def deserialize_entry(raw: dict) -> Entry:
         topic_terms=list(raw.get("topic_terms", [])),
         matched_terms=list(raw.get("matched_terms", [])),
         score=int(raw.get("score", 0)),
+        language=source_language(raw.get("language")),
     )
 
 
@@ -876,6 +931,7 @@ def update_health_record(previous: dict | None, status: str, item_count: int, er
         "consecutive_failures": failures,
         "last_error": error,
         "last_changed_at": now.isoformat() if changed else previous.get("last_changed_at", now.isoformat()),
+        "last_attempt_at": now.isoformat(),
     }
 
 
@@ -924,7 +980,7 @@ def html_page(
     item_list: list[dict] = []
     for position, entry in enumerate(entries, start=1):
         matched = ", ".join(entry.matched_terms[:3]) or "related technical tooling"
-        excerpt = clean_text(entry.summary, int(site.get("excerpt_length", 320)))
+        excerpt = ""  # Link-first curation; do not republish third-party excerpts by default.
         if not excerpt:
             excerpt = f"Technical update from {entry.source}. Open the original source for the complete release notes."
         cards.append(f"""
@@ -933,7 +989,7 @@ def html_page(
             <span><span class="category">{html.escape(category_label(entry.category))}</span> {html.escape(entry.source)}</span>
             <time datetime="{entry.published.isoformat()}">{entry.published.strftime('%Y-%m-%d')}</time>
           </div>
-          <h2><a href="{html.escape(entry.url, quote=True)}" rel="noopener noreferrer">{html.escape(entry.title)}</a></h2>
+          <h2><a href="{html.escape(entry.url, quote=True)}" rel="noopener noreferrer" lang="{html.escape(source_language(entry.language), quote=True)}" dir="auto">{html.escape(entry.title)}</a></h2>
           <p>{html.escape(excerpt)}</p>
           <p class="why"><strong>Why it matters:</strong> Relevant to {html.escape(matched)}.</p>
           <a class="source" href="{html.escape(entry.url, quote=True)}" rel="noopener noreferrer">Read the original source →</a>
@@ -972,23 +1028,23 @@ def html_page(
   <meta property="og:url" content="{html.escape(page_url, quote=True)}">
   <script type="application/ld+json">{json.dumps(schema, ensure_ascii=False).replace('</', '<\\/')}</script>
   <style>
-    :root {{ color-scheme:dark; --bg:#080b12; --panel:#111725; --text:#eef3ff; --muted:#9da9bd; --line:#263146; --accent:#72a7ff; }}
+    :root {{ color-scheme:light; --bg:#faf9f5; --panel:#ffffff; --text:#252520; --muted:#696860; --line:#e0ded6; --accent:#b95132; }}
     * {{ box-sizing:border-box; }} body {{ margin:0; background:var(--bg); color:var(--text); font:16px/1.65 system-ui,-apple-system,Segoe UI,sans-serif; }}
     a {{ color:var(--accent); }} .wrap {{ width:min(1080px,calc(100% - 32px)); margin:auto; }}
     header {{ padding:64px 0 28px; border-bottom:1px solid var(--line); }} .eyebrow {{ color:var(--accent); font-weight:700; letter-spacing:.08em; text-transform:uppercase; }}
-    h1 {{ margin:.25em 0; font-size:clamp(2rem,6vw,4.3rem); line-height:1.04; }} .lede {{ max-width:820px; color:var(--muted); font-size:1.08rem; }}
-    .tags {{ display:flex; flex-wrap:wrap; gap:8px; margin-top:22px; }} .tag {{ text-decoration:none; padding:6px 11px; border:1px solid var(--line); border-radius:999px; background:#0d1320; }}
+    h1 {{ margin:.25em 0; font-size:clamp(2rem,4.5vw,3.2rem); line-height:1.04; }} .lede {{ max-width:820px; color:var(--muted); font-size:1.08rem; }}
+    .tags {{ display:flex; flex-wrap:wrap; gap:8px; margin-top:22px; }} .tag {{ text-decoration:none; padding:6px 11px; border:1px solid var(--line); border-radius:999px; background:#f1efe9; }}
     main {{ display:grid; gap:18px; padding:32px 0 64px; }} .card {{ padding:24px; border:1px solid var(--line); border-radius:18px; background:var(--panel); }}
     .card h2 {{ margin:.45em 0; line-height:1.25; }} .card h2 a {{ color:var(--text); text-decoration:none; }} .card h2 a:hover {{ color:var(--accent); }}
-    .meta {{ display:flex; justify-content:space-between; gap:12px; color:var(--muted); font-size:.9rem; }} .category {{ color:#c6d6f3; border:1px solid var(--line); border-radius:6px; padding:2px 6px; margin-right:6px; }}
-    .why {{ color:#c6d1e5; }} .source {{ font-weight:700; text-decoration:none; }} footer {{ padding:28px 0 50px; color:var(--muted); border-top:1px solid var(--line); }}
+    .meta {{ display:flex; justify-content:space-between; gap:12px; color:var(--muted); font-size:.9rem; }} .category {{ color:#51493e; border:1px solid var(--line); border-radius:6px; padding:2px 6px; margin-right:6px; }}
+    .why {{ color:#51493e; }} .source {{ font-weight:700; text-decoration:none; }} footer {{ padding:28px 0 50px; color:var(--muted); border-top:1px solid var(--line); }}
   </style>
 </head>
 <body>
   <header><div class="wrap">
     <div class="eyebrow">{site_name} Technical News</div>
     <h1>{html.escape(title)}</h1>
-    <p class="lede">{html.escape(description)} This page links to original publishers, uses short excerpts, and does not reproduce complete articles.</p>
+    <p class="lede">{html.escape(description)} This page links to original publishers, provides topical references, and does not reproduce complete articles.</p>
     <div class="tags">{''.join(keyword_links)}</div>
   </div></header>
   <main class="wrap">{''.join(cards)}</main>
@@ -1010,7 +1066,7 @@ def render_hot_page(site: dict, entries: Sequence[Entry], generated_at: dt.datet
     cards: list[str] = []
     for entry in entries:
         cards.append(
-            f"""<article><div class="meta"><span>{html.escape(category_label(entry.category))}</span><time datetime="{entry.published.isoformat()}">{entry.published.strftime('%Y-%m-%d')}</time></div><h2><a href="{html.escape(entry.url, quote=True)}" rel="noopener noreferrer">{html.escape(entry.title)}</a></h2><p>{html.escape(clean_text(entry.summary, 420))}</p><p class="tags">{html.escape(', '.join(entry.matched_terms[:4]))}</p></article>"""
+            f"""<article><div class="meta"><span>{html.escape(category_label(entry.category))}</span><time datetime="{entry.published.isoformat()}">{entry.published.strftime('%Y-%m-%d')}</time></div><h2><a href="{html.escape(entry.url, quote=True)}" rel="noopener noreferrer" lang="{html.escape(source_language(entry.language), quote=True)}" dir="auto">{html.escape(entry.title)}</a></h2><p>{html.escape("Open the original repository or source for details.")}</p><p class="tags">{html.escape(', '.join(entry.matched_terms[:4]))}</p></article>"""
         )
     description = (
         "Current GitHub repositories and community stories discovered from focused IL2CPP, Unity, "
@@ -1037,7 +1093,7 @@ def render_hot_page(site: dict, entries: Sequence[Entry], generated_at: dt.datet
 <title>Trending GitHub Reverse Engineering Projects | {html.escape(site['name'])}</title>
 <meta name="description" content="{html.escape(description, quote=True)}"><link rel="canonical" href="{hot_url}">
 <script type="application/ld+json">{json.dumps(schema, ensure_ascii=False).replace('</', '<\\/')}</script>
-<style>:root{{color-scheme:dark;--bg:#080b12;--panel:#111725;--text:#eef3ff;--muted:#9da9bd;--line:#263146;--accent:#72a7ff}}*{{box-sizing:border-box}}body{{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 system-ui,sans-serif}}main{{width:min(1080px,calc(100% - 32px));margin:auto;padding:52px 0}}a{{color:var(--accent)}}h1{{font-size:clamp(2.2rem,6vw,4.4rem);line-height:1.04}}.lead,.meta,.tags{{color:var(--muted)}}.grid{{display:grid;gap:16px}}article{{padding:22px;border:1px solid var(--line);border-radius:16px;background:var(--panel)}}article h2{{margin:.35em 0;line-height:1.25}}article h2 a{{color:var(--text);text-decoration:none}}.meta{{display:flex;justify-content:space-between;gap:12px;font-size:.9rem}}nav{{display:flex;gap:16px;flex-wrap:wrap}}</style>
+<style>:root{{color-scheme:light;--bg:#faf9f5;--panel:#ffffff;--text:#252520;--muted:#696860;--line:#e0ded6;--accent:#b95132}}*{{box-sizing:border-box}}body{{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 system-ui,sans-serif}}main{{width:min(1080px,calc(100% - 32px));margin:auto;padding:52px 0}}a{{color:var(--accent)}}h1{{font-size:clamp(2rem,4.5vw,3.2rem);line-height:1.04}}.lead,.meta,.tags{{color:var(--muted)}}.grid{{display:grid;gap:16px}}article{{padding:22px;border:1px solid var(--line);border-radius:16px;background:var(--panel)}}article h2{{margin:.35em 0;line-height:1.25}}article h2 a{{color:var(--text);text-decoration:none}}.meta{{display:flex;justify-content:space-between;gap:12px;font-size:.9rem}}nav{{display:flex;gap:16px;flex-wrap:wrap}}</style>
 </head><body><main><nav><a href="/">← {html.escape(site['name'])}</a><a href="{archive_path}">News archive</a><a href="{sources_path}">Sources</a></nav><h1>Trending GitHub & Community Signals</h1><p class="lead">{html.escape(description)} Updated {generated_at.strftime('%Y-%m-%d %H:%M UTC')}.</p><div class="grid">{''.join(cards)}</div></main></body></html>"""
 
 def render_sources_page(
@@ -1058,10 +1114,8 @@ def render_sources_page(
         all_sources.append((source.name, "Hacker News API", source.category, "https://news.ycombinator.com/", source.enabled))
     for name, kind, category, url, enabled in sorted(all_sources, key=lambda item: (item[2], item[0].casefold())):
         record = source_health.get(name, {})
-        status = str(record.get("status", "pending" if enabled else "disabled"))
-        count = int(record.get("item_count", 0) or 0)
-        error = clean_text(str(record.get("last_error", "")), 120)
-        detail = f"{count} fetched" if status == "ok" else (error or status)
+        status = "configured" if enabled else "disabled"
+        detail = "Availability is monitored privately; configuration is not a live health guarantee." if enabled else "Not collected"
         rows.append(
             f'<tr><td><a href="{html.escape(url, quote=True)}" rel="noopener noreferrer">{html.escape(name)}</a></td><td>{html.escape(kind)}</td><td>{html.escape(category_label(category))}</td><td class="status {html.escape(status)}">{html.escape(status)}</td><td>{html.escape(detail)}</td></tr>'
         )
@@ -1071,7 +1125,7 @@ def render_sources_page(
     sources_path = site_url_path(site, "news/sources.html")
     sources_url = absolute_url(base_url, sources_path)
     description = "Transparent list of feeds and discovery APIs used by the CPP2IL technical news curator."
-    return f"""<!doctype html><html lang="{html.escape(site.get('language', 'en'))}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>News Sources | {html.escape(site['name'])}</title><meta name="description" content="{html.escape(description, quote=True)}"><link rel="canonical" href="{sources_url}"><style>:root{{color-scheme:dark;--bg:#080b12;--text:#eef3ff;--muted:#9da9bd;--line:#263146;--accent:#72a7ff}}*{{box-sizing:border-box}}body{{margin:0;background:var(--bg);color:var(--text);font:15px/1.55 system-ui,sans-serif}}main{{width:min(1180px,calc(100% - 28px));margin:auto;padding:48px 0}}a{{color:var(--accent)}}h1{{font-size:clamp(2rem,6vw,4rem)}}p{{color:var(--muted)}}.table{{overflow:auto;border:1px solid var(--line);border-radius:14px}}table{{width:100%;border-collapse:collapse;min-width:850px}}th,td{{padding:13px 14px;text-align:left;border-bottom:1px solid var(--line)}}th{{position:sticky;top:0;background:#111725}}.status.ok{{color:#74d99f}}.status.error{{color:#ff8b8b}}.status.disabled{{color:#9da9bd}}nav{{display:flex;gap:16px;flex-wrap:wrap}}</style></head><body><main><nav><a href="/">← {html.escape(site['name'])}</a><a href="{archive_path}">News archive</a><a href="{hot_path}">GitHub hot</a></nav><h1>News Sources</h1><p>{html.escape(description)} Last checked {generated_at.strftime('%Y-%m-%d %H:%M UTC')}.</p><div class="table"><table><thead><tr><th>Source</th><th>Type</th><th>Category</th><th>Status</th><th>Latest check</th></tr></thead><tbody>{''.join(rows)}</tbody></table></div></main></body></html>"""
+    return f"""<!doctype html><html lang="{html.escape(site.get('language', 'en'))}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>News Sources | {html.escape(site['name'])}</title><meta name="description" content="{html.escape(description, quote=True)}"><link rel="canonical" href="{sources_url}"><style>:root{{color-scheme:light;--bg:#faf9f5;--text:#252520;--muted:#696860;--line:#e0ded6;--accent:#b95132}}*{{box-sizing:border-box}}body{{margin:0;background:var(--bg);color:var(--text);font:15px/1.55 system-ui,sans-serif}}main{{width:min(1180px,calc(100% - 28px));margin:auto;padding:48px 0}}a{{color:var(--accent)}}h1{{font-size:clamp(2rem,6vw,4rem)}}p{{color:var(--muted)}}.table{{overflow:auto;border:1px solid var(--line);border-radius:14px}}table{{width:100%;border-collapse:collapse;min-width:850px}}th,td{{padding:13px 14px;text-align:left;border-bottom:1px solid var(--line)}}th{{position:sticky;top:0;background:#ffffff}}.status.ok{{color:#15803d}}.status.error{{color:#b42318}}.status.disabled{{color:#696860}}nav{{display:flex;gap:16px;flex-wrap:wrap}}</style></head><body><main><nav><a href="/">← {html.escape(site['name'])}</a><a href="{archive_path}">News archive</a><a href="{hot_path}">GitHub hot</a></nav><h1>News Sources</h1><p>{html.escape(description)}</p><div class="table"><table><thead><tr><th>Source</th><th>Type</th><th>Category</th><th>Status</th><th>Availability note</th></tr></thead><tbody>{''.join(rows)}</tbody></table></div></main></body></html>"""
 
 def render_index(site: dict, pages: Sequence[dict]) -> str:
     base_url = site["base_url"].rstrip("/")
@@ -1080,7 +1134,7 @@ def render_index(site: dict, pages: Sequence[dict]) -> str:
     sources_path = site_url_path(site, "news/sources.html")
     rss_path = site_url_path(site, "news.xml")
     rows = []
-    for page in pages[:90]:
+    for page in pages:
         page_path = migrate_page_path(site, str(page["path"]))
         rows.append(
             f'<li><a href="{html.escape(page_path, quote=True)}">{html.escape(page["title"])}</a>'
@@ -1098,8 +1152,8 @@ def render_index(site: dict, pages: Sequence[dict]) -> str:
 <title>Technical News | {html.escape(site['name'])}</title><meta name="description" content="{description}">
 <link rel="canonical" href="{absolute_url(base_url, archive_path)}"><link rel="alternate" type="application/rss+xml" href="{absolute_url(base_url, rss_path)}">
 <script type="application/ld+json">{json.dumps(schema, ensure_ascii=False)}</script>
-<style>body{{margin:0;background:#080b12;color:#eef3ff;font:16px/1.6 system-ui,sans-serif}}main{{width:min(960px,calc(100% - 32px));margin:auto;padding:64px 0}}a{{color:#85b2ff}}h1{{font-size:clamp(2.2rem,7vw,4.8rem);line-height:1}}p,small{{color:#a7b2c5}}ul{{list-style:none;padding:0;border-top:1px solid #263146}}li{{display:flex;justify-content:space-between;gap:18px;padding:18px 0;border-bottom:1px solid #263146}}li span{{display:flex;gap:12px;white-space:nowrap}}time{{color:#8d99ac}}</style>
-</head><body><main><a href="/">← {html.escape(site['name'])}</a><p><a href="{hot_path}">Trending GitHub</a> · <a href="{sources_path}">Sources & health</a> · <a href="{rss_path}">RSS</a></p><h1>Technical News</h1><p>{description}</p><ul>{''.join(rows)}</ul></main></body></html>
+<style>body{{margin:0;background:#faf9f5;color:#252520;font:16px/1.6 system-ui,sans-serif}}main{{width:min(960px,calc(100% - 32px));margin:auto;padding:64px 0}}a{{color:#b95132}}h1{{font-size:clamp(2rem,4.5vw,3.2rem);line-height:1}}p,small{{color:#696860}}ul{{list-style:none;padding:0;border-top:1px solid #e0ded6}}li{{display:flex;justify-content:space-between;gap:18px;padding:18px 0;border-bottom:1px solid #e0ded6}}li span{{display:flex;gap:12px;white-space:nowrap}}time{{color:#696860}}</style>
+</head><body><main><a href="/">← {html.escape(site['name'])}</a><p><a href="{hot_path}">Trending GitHub</a> · <a href="{sources_path}">Sources</a> · <a href="{rss_path}">RSS</a></p><h1>Technical News</h1><p>{description}</p><ul>{''.join(rows)}</ul></main></body></html>
 """
 
 def render_rss(site: dict, pages: Sequence[dict], generated_at: dt.datetime) -> str:
@@ -1122,7 +1176,7 @@ def render_standard_sitemap(site: dict, pages: Sequence[dict]) -> str:
         f"<url><loc>{xml_escape(absolute_url(base_url, site_url_path(site, 'news/github-hot.html')))}</loc></url>",
         f"<url><loc>{xml_escape(absolute_url(base_url, site_url_path(site, 'news/sources.html')))}</loc></url>",
     ]
-    for page in pages[:365]:
+    for page in pages:
         path = migrate_page_path(site, str(page["path"]))
         loc = absolute_url(base_url, path)
         urls.append(f"<url><loc>{xml_escape(loc)}</loc><lastmod>{xml_escape(page.get('updated_at', page['date']))}</lastmod></url>")
@@ -1226,7 +1280,7 @@ def main() -> int:
     ) -> list[Entry]:
         relevant: list[Entry] = []
         for entry in entries:
-            if entry.published < cutoff:
+            if entry.published < cutoff or entry.published > now + dt.timedelta(hours=6):
                 continue
             scored = score_entry(entry, keywords, include_any, exclude_any, global_excludes)
             if scored.score >= min_score and scored.matched_terms:
@@ -1240,11 +1294,27 @@ def main() -> int:
         if not spec.enabled:
             source_health[spec.name] = update_health_record(previous_sources.get(spec.name), "disabled", 0, "", now)
 
-    enabled_feeds = [spec for spec in feeds if spec.enabled]
+    enabled_feeds = []
+    for spec in feeds:
+        if not spec.enabled:
+            continue
+        previous = previous_sources.get(spec.name, {})
+        attempt = previous.get("last_attempt_at") or previous.get("last_changed_at")
+        if previous.get("consecutive_failures", 0) >= 3 and attempt:
+            try:
+                cooling = now - parse_datetime(attempt) < dt.timedelta(hours=24)
+            except (ValueError, TypeError):
+                cooling = False
+            if cooling:
+                source_health[spec.name] = previous
+                continue
+        enabled_feeds.append(spec)
 
+    domain_locks = {urllib.parse.urlsplit(spec.url).hostname: threading.BoundedSemaphore(2) for spec in enabled_feeds}
     def process_feed(spec: FeedSpec) -> tuple[FeedSpec, list[Entry], list[Entry], str]:
         try:
-            xml_bytes = fetch_feed(spec.url, user_agent, timeout, max_feed_bytes, retries, retry_delay)
+            with domain_locks[urllib.parse.urlsplit(spec.url).hostname]:
+                xml_bytes = fetch_feed(spec.url, user_agent, timeout, max_feed_bytes, retries, retry_delay)
             parsed = parse_feed(xml_bytes, spec, now)
             relevant = curate(parsed, spec.include_any, spec.exclude_any, spec.max_items)
             return spec, parsed, relevant, ""
@@ -1328,6 +1398,7 @@ def main() -> int:
             "configured": len(feeds) + len(github_searches) + len(hacker_news_sources),
             "successful": success_count,
             "failed": len(source_errors),
+            "cooldown": sum(s.enabled for s in feeds) - len(enabled_feeds),
         },
         "sources": source_health,
     }
@@ -1341,31 +1412,51 @@ def main() -> int:
         if page.get("path"):
             page["path"] = migrate_page_path(site, str(page["path"]))
 
-    # These evergreen pages are refreshed even when there is not enough new material
-    # for a new daily digest.
-    hot_selected = select_diverse(
-        deduplicate(hot_candidates),
-        hot_page_max_items,
-        max_items_per_source=max(3, max_per_source),
-        max_items_per_category=max(10, max_per_category),
-    )
-    if hot_selected:
-        write_if_changed(news_dir / "github-hot.html", render_hot_page(site, hot_selected, now))
-    write_if_changed(
-        news_dir / "sources.html",
-        render_sources_page(site, feeds, github_searches, hacker_news_sources, source_health, now),
-    )
-    write_if_changed(news_dir / "index.html", render_index(site, pages))
-    write_if_changed(output_dir / "sitemap-news.xml", render_standard_sitemap(site, pages))
-
     today_page = next((page for page in pages if page.get("date") == today), None)
     existing_today = [deserialize_entry(item) for item in today_page.get("entries", [])] if today_page else []
     previous_ids = historical_entry_ids(pages, today)
     existing_ids = {entry.entry_id for entry in existing_today}
+    known_urls = {normalize_url(str(e.get("url", ""))) for p in pages for e in p.get("entries", []) if e.get("url")}
 
     deduped_candidates = deduplicate(all_candidates)
-    fresh_candidates = [entry for entry in deduped_candidates if entry.entry_id not in previous_ids and entry.entry_id not in existing_ids]
+    fresh_candidates = [entry for entry in deduped_candidates if entry.entry_id not in previous_ids and entry.entry_id not in existing_ids and normalize_url(entry.url) not in known_urls]
     fresh_candidates.sort(key=lambda item: (item.score, item.published), reverse=True)
+
+    # News and the hot list pass the editorial gate; explicitly listed research articles use local rules only.
+    # Historical pages are retained unchanged; they predate this policy.
+    sys.path.insert(0, str(workspace / "scripts"))
+    from news_review import Reviewer
+    from event_dedup import filter_events
+    historical = [deserialize_entry(e) for p in pages if p.get("date", "") >= (now.date()-dt.timedelta(days=14)).isoformat() for e in p.get("entries", [])]
+    before_events = len(fresh_candidates)
+    fresh_candidates = filter_events(fresh_candidates, historical)
+    print(f"Cross-source duplicate candidates withheld: {before_events-len(fresh_candidates)}")
+    reviewer = Reviewer(seo_dir / "news-review.json", generation.get("ai_review", {}))
+    pool = select_diverse(fresh_candidates, max_items * 2, max_per_source * 2, max_per_category * 2)
+    technical_articles, pool = split_editorial_candidates(pool, generation.get("technical_article_feeds", []))
+    fresh_candidates = reviewer.filter(pool)
+    hot_pool = select_diverse(filter_events(deduplicate(hot_candidates), []), hot_page_max_items, max(3, max_per_source), max(10, max_per_category))
+    hot_selected = reviewer.filter(hot_pool)
+    if hot_selected and not reviewer.failed:
+        write_evergreen(news_dir / "github-hot.html", render_hot_page(site, hot_selected, now))
+    write_if_changed(news_dir / "sources.html", render_sources_page(site, feeds, github_searches, hacker_news_sources, source_health, now))
+    write_if_changed(news_dir / "index.html", render_index(site, pages))
+    write_if_changed(output_dir / "sitemap-news.xml", render_standard_sitemap(site, pages))
+    print("AI editorial review:", json.dumps(reviewer.stats))
+    for name, value in reviewer.stats.items():
+        set_github_output("review_" + name, str(value))
+
+    set_github_output("source_success_count", str(success_count))
+    set_github_output("source_failure_count", str(len(source_errors)))
+    if success_count == 0:
+        print("No source succeeded; existing news retained.")
+        return 2
+
+    if reviewer.failed:
+        print("AI review failed; new news withheld; only configured technical articles may proceed.")
+        fresh_candidates = []
+    fresh_candidates += technical_articles
+    set_github_output("technical_article_count", str(len(technical_articles)))
 
     if not today_page and len(fresh_candidates) < min_new_items:
         print(f"Only {len(fresh_candidates)} new relevant entries found; minimum is {min_new_items}. Daily page not generated.")
@@ -1395,9 +1486,10 @@ def main() -> int:
         return 0
 
     seed_folded = {alias.casefold() for keyword in keywords for alias in keyword.aliases}
-    phrase_counts = discover_phrases(selected, seed_folded)
+    phrase_counts = discover_phrases([e for e in selected if e.entry_id not in existing_ids], seed_folded)
     old_discovered = load_json(discovered_path, {"keywords": {}})
     store = old_discovered.get("keywords", {}) if isinstance(old_discovered, dict) else {}
+    store = {k:v for k,v in store.items() if not any(w in k.casefold() for w in ("trending github", "github repository", "github discovery signal"))}
     for phrase, count in phrase_counts.items():
         record = store.get(phrase, {})
         store[phrase] = {
@@ -1443,7 +1535,7 @@ def main() -> int:
     pages = [page for page in pages if page.get("date") != today]
     pages.append(page_record)
     pages.sort(key=lambda page: (page.get("date", ""), page.get("updated_at", "")), reverse=True)
-    pages = pages[:365]
+    
     state_document = {
         "version": 3,
         "last_generated_at": now.isoformat(),

@@ -1,0 +1,9 @@
+[
+  {"id":"kilo","endpoint":"https://ai-gateway.kilo.ai/api/v1/chat/completions","model":"kilo-auto/free","workers":4,"interval":0,"enabled":true},
+  {"id":"ovhcloud","endpoint":"https://oai.endpoints.kepler.ai.cloud.ovh.net/v1/chat/completions","model":"Olala-v1.0-mini-7A1B","workers":1,"interval":31,"enabled":true},
+  {"id":"grexlabs","endpoint":"https://www.grexlabs.in/api/v1/chat/completions","model":"auto:free","workers":1,"interval":2,"enabled":true},
+  {"id":"llm7","endpoint":"https://api.llm7.io/v1/chat/completions","model":"default","workers":1,"interval":30,"enabled":false,"requires":"AI_LLM7_APPROVED + LLM7_API_KEY (written permission and verified no-charge account)"},
+  {"id":"pollinations","endpoint":"https://text.pollinations.ai/openai","model":"openai-fast","workers":1,"interval":31,"enabled":true},
+  {"id":"aihorde","endpoint":"https://oai.aihorde.net/v1/chat/completions","model":"discover","workers":1,"interval":30,"enabled":true},
+  {"id":"mlvoca","endpoint":"https://mlvoca.com/api/generate","model":"tinyllama","workers":1,"interval":15,"enabled":false,"requires":"research-only probe; no commercial use"}
+]

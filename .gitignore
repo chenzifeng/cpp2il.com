@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.dist-tmp/
+dist/
+reports/*.json
+.env
+
+.bootstrap.lock

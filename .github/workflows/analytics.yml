@@ -1,0 +1,36 @@
+name: Analytics · Search Console
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '41 4 * * *'
+permissions:
+  contents: read
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        with:
+          persist-credentials: false
+      - run: python -m pip install -r requirements.txt -r requirements-operations.txt
+      - name: Query real search analytics
+        env:
+          GSC_SERVICE_ACCOUNT_JSON: ${{ secrets.GSC_SERVICE_ACCOUNT_JSON }}
+          GSC_PROPERTY: ${{ vars.GSC_PROPERTY || 'sc-domain:cpp2il.com' }}
+        run: |
+          if [ -z "$GSC_SERVICE_ACCOUNT_JSON" ]; then echo '::warning::Search Console credentials not configured'; exit 0; fi
+          python scripts/operations.py analytics
+      - name: Generate evidence-based weekly SEO report
+        if: always()
+        run: python scripts/seo_report.py
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        if: always()
+        with:
+          name: search-console-report
+          path: |
+            reports/search-console.json
+            reports/weekly-seo.json
+            reports/weekly-seo.md
+          if-no-files-found: ignore
+          retention-days: 30
