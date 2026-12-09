@@ -110,7 +110,7 @@ jobs:
           fi
       - name: Save successful search notification receipt
         if: steps.configured.outputs.ready == 'true' && steps.current_receipt.outputs.cache-hit != 'true' && hashFiles('reports/indexnow-receipt.json') != ''
-        uses: actions/cache/save@5a3ec84eff668545956fd18022155c47e93e2684
+        uses: actions/cache/save@55cc8345863c7cc4c66a329aec7e433d2d1c52a9
         with:
           path: reports/indexnow-receipt.json
           key: indexnow-v1-${{ steps.compare.outputs.release_id }}

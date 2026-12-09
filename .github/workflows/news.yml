@@ -48,7 +48,7 @@ jobs:
         run: python .github/actions/seo-news/generate.py --config seo/news-config.json
       - name: Save provider cooldowns and health
         if: always() && hashFiles('reports/ai-router-state.json') != ''
-        uses: actions/cache/save@5a3ec84eff668545956fd18022155c47e93e2684
+        uses: actions/cache/save@55cc8345863c7cc4c66a329aec7e433d2d1c52a9
         with:
           path: reports/ai-router-state.json
           key: ai-router-v1-${{ github.run_id }}-${{ github.run_attempt }}
