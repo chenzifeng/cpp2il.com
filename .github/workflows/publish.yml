@@ -74,7 +74,7 @@ jobs:
       - name: Check receipt for current release
         if: steps.configured.outputs.ready == 'true'
         id: current_receipt
-        uses: actions/cache/restore@5a3ec84eff668545956fd18022155c47e93e2684
+        uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9
         with:
           path: reports/indexnow-receipt.json
           key: indexnow-v1-${{ steps.compare.outputs.release_id }}
@@ -82,7 +82,7 @@ jobs:
       - name: Check receipt for previous release
         if: steps.compare.outputs.changed == 'true' && steps.compare.outputs.previous_id != 'none'
         id: previous_receipt
-        uses: actions/cache/restore@5a3ec84eff668545956fd18022155c47e93e2684
+        uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9
         with:
           path: reports/indexnow-receipt.json
           key: indexnow-v1-${{ steps.compare.outputs.previous_id }}
