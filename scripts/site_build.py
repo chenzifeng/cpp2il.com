@@ -145,7 +145,7 @@ def decorate(soup,code,path,variants):
             if isinstance(x,dict):return {k:(canonical if k=='url' and v in {BASE+url('en',path),BASE+path} and x.get('@type') not in ['Organization','WebSite'] else code if k=='inLanguage' else fix(v)) for k,v in x.items()}
             return x
         tag.string=jsjson(fix(obj))
-    for old in soup.select('.lang-switch'):old.decompose()
+    for old in soup.select('.lang-switch,.v4-language-picker'):old.decompose()
     for a in soup.find_all('a',hreflang=True):a.decompose()
     for a in soup.select('a[href]'):
         if a.get_text(strip=True) in {'English','中文','中','EN'} and a.get('href','').startswith('/'):
@@ -156,8 +156,8 @@ def decorate(soup,code,path,variants):
             info=path_of(a['href'],source)
             if info:
                 p,frag,q=info;dest_code=code if code in variants[p] else source;a['href']=url(dest_code,p)+('?' + q if q else '')+('#'+frag if frag else '')
-    # Remove the old bilingual switch in favor of one consistent selector.
-    for old in soup.select('.lang-switch'):old.decompose()
+    # Remove any source-template picker in favor of the server-rendered selector.
+    for old in soup.select('.lang-switch,.v4-language-picker'):old.decompose()
     # Shared accessible selector uses crawlable links, with root-only browser language detection.
     picker=soup.new_tag('details',attrs={'class':'v4-language-picker'}); summary=soup.new_tag('summary');summary.string='🌐 '+BY[code]['name'];picker.append(summary)
     options=soup.new_tag('div');picker.append(options)
@@ -170,7 +170,7 @@ def decorate(soup,code,path,variants):
     if code=='zh-TW' and code not in variants['/legal/']:
         note=soup.new_tag('aside',attrs={'class':'v4-locale-note'});note.string='繁體中文為簡體中文轉換版本；法律與政策請參閱簡體中文原文。';soup.body.append(note)
     holder=soup.select_one('header nav') or soup.select_one('header') or soup.select_one('nav') or soup.body;holder.append(picker)
-    link('stylesheet','/assets/languages.css')
+    if not soup.select_one('link[href="/assets/languages.css"]'):link('stylesheet','/assets/languages.css')
     script=soup.new_tag('script',src='/assets/language-detect.js',defer=True);soup.head.append(script)
     return soup
 
@@ -260,4 +260,8 @@ def build(out):
     if out==tmp:return active
     if out.exists():shutil.rmtree(out)
     tmp.rename(out);print(f'Built {len(active)} published languages, {sum(map(len,variants.values()))} core pages, {len(manifest)} files');return active
-if __name__=='__main__':build(ROOT/'dist')
+if __name__=='__main__':
+    build(ROOT/'dist')
+    from sync_root_locales import sync
+    published=sync(ROOT)
+    print(f'Published {len(published)} locale directories to the repository root preview')

@@ -1,0 +1,948 @@
+<!DOCTYPE html>
+
+<html data-lang="en" dir="ltr" lang="fr">
+<head><meta charset="utf-8"/>
+<meta content="codeva-VoCRV6fduN" name="baidu-site-verification"/>
+<!-- Open Graph -->
+<!-- Twitter Card -->
+<!-- JSON-LD: SoftwareApplication -->
+<!-- JSON-LD: VideoObject -->
+<style>
+    /* ══════════════════════════════════════════
+       0. 变量与基础样式（参考 cpp2il.com 暖白 + 陶土橙）
+       ══════════════════════════════════════════ */
+    :root{
+      --ink:#18181b;
+      --ink-2:#27272a;
+      --muted:#52525b;
+      --soft:#71717a;
+      --bg:#faf9f5;
+      --bg-sidebar:#f3f1eb;
+      --card:#ffffff;
+      --glass:rgba(255,255,255,.86);
+      --line:#e6e2da;
+      --line-strong:#d4cec3;
+      --primary:#bd4e28;
+      --primary-hover:#a6421f;
+      --primary-soft:rgba(189,78,40,.08);
+      --primary-border:rgba(189,78,40,.32);
+      --primary-tint:#fdf6f3;
+      --success:#15803d;
+      --info:#2563eb;
+      --info-bg:#eff6ff;
+      --info-border:#bfdbfe;
+      --warn:#d97706;
+      --danger:#dc2626;
+      --editor-bg:#1e1e1e;
+      --editor-bar:#252526;
+      --shadow-sm:0 4px 16px rgba(24,24,27,.04);
+      --shadow:0 18px 50px rgba(24,24,27,.07);
+      --shadow-strong:0 28px 80px rgba(24,24,27,.11);
+      --ease:cubic-bezier(.22,.8,.22,1);
+    }
+
+    *,*::before,*::after{box-sizing:border-box}
+    html{width:100%;min-height:100%;scroll-behavior:smooth;background:var(--bg);color:var(--ink);overflow-x:hidden}
+    body{
+      min-width:320px;min-height:100%;margin:0;overflow-x:hidden;
+      font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",Arial,sans-serif;
+      background:
+        radial-gradient(920px 520px at 80% 0%, rgba(189,78,40,.07), transparent 68%),
+        radial-gradient(720px 440px at 12% 10%, rgba(139,92,246,.05), transparent 65%),
+        var(--bg);
+      -webkit-font-smoothing:antialiased;
+    }
+    body::before{
+      content:"";position:fixed;inset:0;z-index:-2;pointer-events:none;
+      background-image:linear-gradient(rgba(24,24,27,.03) 1px,transparent 1px),linear-gradient(90deg,rgba(24,24,27,.03) 1px,transparent 1px);
+      background-size:44px 44px;
+      -webkit-mask-image:radial-gradient(ellipse at center,#000 0%,rgba(0,0,0,.6) 44%,transparent 86%);
+      mask-image:radial-gradient(ellipse at center,#000 0%,rgba(0,0,0,.6) 44%,transparent 86%);
+    }
+    button,a,input,select{font:inherit}
+    a{text-decoration:none;color:inherit}
+    img,video{max-width:100%;height:auto}
+    section{scroll-margin-top:84px}
+    ol,ul{margin:0;padding:0;list-style:none}
+
+    :focus-visible{outline:2.5px solid var(--primary);outline-offset:2px;border-radius:8px}
+    :focus:not(:focus-visible){outline:none}
+
+    .skip-link{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+    .skip-link:focus{
+      position:fixed;top:12px;left:12px;width:auto;height:auto;margin:0;clip:auto;overflow:visible;white-space:normal;z-index:100;
+      padding:12px 20px;border-radius:12px;background:#fff;box-shadow:var(--shadow);
+      font-weight:700;color:var(--primary);border:1px solid var(--line);
+    }
+
+    .wrap{width:calc(100% - 48px);max-width:1240px;margin-left:auto;margin-right:auto}
+
+    /* ══════════════════════════════════════════
+       1. 顶部导航
+       ══════════════════════════════════════════ */
+    .topbar{position:fixed;left:0;right:0;top:0;z-index:40;padding:14px 20px 0;pointer-events:none}
+    .nav{
+      width:100%;max-width:1240px;height:58px;margin:0 auto;padding:0 10px 0 16px;
+      display:flex;align-items:center;justify-content:space-between;gap:16px;
+      border:1px solid var(--line);border-radius:999px;background:var(--glass);
+      box-shadow:0 12px 36px rgba(24,24,27,.07);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);
+      pointer-events:auto;
+    }
+    @supports not (backdrop-filter:blur(1px)){.nav{background:rgba(255,255,255,.96)}}
+    .brand{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:-.03em;color:var(--ink);white-space:nowrap;font-size:15px}
+    .brand-mark{
+      width:30px;height:30px;border-radius:9px;
+      background:linear-gradient(135deg,#8b5cf6 0%,#bd4e28 100%);
+      box-shadow:0 6px 14px rgba(189,78,40,.22);
+      position:relative;overflow:hidden;flex:0 0 auto;
+    }
+    .brand-mark::after{content:"";position:absolute;inset:7px;border-radius:6px;border:2px solid rgba(255,255,255,.92)}
+
+    .nav-links{display:flex;align-items:center;gap:4px;color:var(--muted);font-size:13.5px;font-weight:600;min-width:0}
+    .nav-links a{padding:8px 12px;border-radius:999px;transition:background .2s var(--ease),color .2s var(--ease);white-space:nowrap}
+    .nav-links a:hover{background:var(--primary-soft);color:var(--primary)}
+
+    .nav-actions{display:flex;align-items:center;gap:8px;flex:0 0 auto}
+    .lang-switch{display:inline-flex;align-items:center;gap:3px;padding:3px;border:1px solid var(--line);border-radius:999px;background:var(--bg-sidebar)}
+    .lang-btn{height:30px;min-width:34px;padding:0 9px;border:0;border-radius:999px;background:transparent;color:var(--muted);font-size:12px;font-weight:700;cursor:pointer;transition:all .18s var(--ease)}
+    .lang-btn:hover{color:var(--ink)}
+    .lang-btn.active{color:#fff;background:var(--primary)}
+
+    .btn{
+      height:40px;display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:0 16px;
+      border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink);
+      font-size:13.5px;font-weight:650;letter-spacing:-.01em;white-space:nowrap;cursor:pointer;
+      box-shadow:var(--shadow-sm);transition:all .2s var(--ease);
+    }
+    .nav .btn{height:38px;border-radius:999px;padding:0 15px}
+    .btn:hover{transform:translateY(-1px);border-color:var(--line-strong);box-shadow:0 10px 24px rgba(24,24,27,.08)}
+    .btn.primary{border-color:transparent;color:#fff;background:var(--primary);box-shadow:0 10px 24px rgba(189,78,40,.22)}
+    .btn.primary:hover{background:var(--primary-hover);box-shadow:0 14px 30px rgba(189,78,40,.28)}
+    .btn.ghost{background:#fff}
+    .play-icon{width:20px;height:20px;display:grid;place-items:center;border-radius:999px;background:var(--primary-soft);color:var(--primary);font-size:9px;flex:0 0 auto}
+
+    /* ══════════════════════════════════════════
+       2. Hero
+       ══════════════════════════════════════════ */
+    .hero{position:relative;padding:clamp(94px,7vw,112px) 0 clamp(40px,4vw,56px)}
+    .hero-inner{display:flex;flex-direction:column;align-items:center;gap:36px;width:100%}
+    .hero-copy{max-width:780px;text-align:center;width:100%}
+    .eyebrow{
+      display:inline-flex;align-items:center;gap:8px;margin:0 0 14px;padding:6px 12px;
+      border:1px solid var(--line);border-radius:999px;background:#fff;color:var(--primary);
+      font-size:12px;font-weight:700;letter-spacing:.03em;box-shadow:var(--shadow-sm);max-width:100%;
+    }
+    .eyebrow::before{content:"";width:7px;height:7px;border-radius:999px;background:var(--primary);flex:0 0 auto}
+    h1{
+      margin:0;color:var(--ink);font-size:clamp(34px,4vw,54px);line-height:1.1;
+      letter-spacing:-.04em;font-weight:850;text-wrap:balance;
+    }
+    .gradient-text{background:linear-gradient(120deg,var(--primary),#d97706 58%,#7c5cff);-webkit-background-clip:text;background-clip:text;color:transparent}
+    .lead{margin:16px auto 0;max-width:660px;color:var(--muted);font-size:clamp(15.5px,1.2vw,17.5px);line-height:1.72;font-weight:450}
+    .hero-cta{display:flex;align-items:center;flex-wrap:wrap;gap:12px;margin-top:24px;justify-content:center}
+    .hero-cta .btn{height:44px;padding:0 20px;border-radius:12px;font-size:14px}
+
+    .hero-meta{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:24px auto 0;max-width:620px}
+    .meta-card{padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:#fff;box-shadow:var(--shadow-sm);min-width:0;text-align:left}
+    .meta-card b{display:block;color:var(--ink);font-size:13.5px;font-weight:750;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+    .meta-card span{display:block;margin-top:3px;color:var(--soft);font-size:12px}
+
+    /* ══════════════════════════════════════════
+       3. 交互式工作台演示（还原两张 cpp2il.com 截图）
+       ══════════════════════════════════════════ */
+    .visual{position:relative;width:100%;max-width:1080px}
+    .workbench-window{border:1px solid var(--line-strong);border-radius:18px;background:var(--bg);box-shadow:var(--shadow-strong);overflow:hidden}
+    .wb-topbar{height:44px;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:0 16px;border-bottom:1px solid var(--line);background:#fff}
+    .wb-top-left{display:flex;align-items:center;gap:12px;min-width:0}
+    .lights{display:flex;gap:6px;flex:0 0 auto}
+    .lights span{width:9px;height:9px;border-radius:999px;background:#e4e0d8}
+    .lights span:first-child{background:#f28b82}
+    .lights span:nth-child(2){background:#fbbc04}
+    .lights span:nth-child(3){background:#34a853}
+    .wb-url{padding:4px 10px;border-radius:7px;background:var(--bg-sidebar);border:1px solid var(--line);color:var(--muted);font-size:11.5px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+    .wb-live-pill{display:inline-flex;align-items:center;gap:6px;padding:4px 10px;border-radius:999px;background:var(--primary-tint);border:1px solid var(--primary-border);color:var(--primary);font-size:11.5px;font-weight:700;white-space:nowrap}
+    .wb-live-pill::before{content:"";width:6px;height:6px;border-radius:999px;background:var(--primary)}
+
+    .wb-shell{display:grid;grid-template-columns:184px minmax(0,1fr);min-height:510px}
+    .wb-sidebar{padding:12px 10px;border-right:1px solid var(--line);background:var(--bg-sidebar);display:flex;flex-direction:column;justify-content:space-between;gap:14px}
+    .wb-nav-list{display:flex;flex-direction:column;gap:3px}
+    .wb-nav-btn{
+      width:100%;display:flex;align-items:center;gap:8px;padding:8px 10px;border:0;border-radius:8px;
+      background:transparent;color:var(--muted);font-size:12.5px;font-weight:600;text-align:left;cursor:pointer;transition:all .15s var(--ease);
+    }
+    .wb-nav-btn:hover{background:rgba(24,24,27,.045);color:var(--ink)}
+    .wb-nav-btn.active{background:#e8e4db;color:var(--ink);font-weight:700}
+    .wb-sidebar-foot{padding:10px 8px 2px;border-top:1px solid var(--line);display:flex;align-items:center;gap:10px;color:var(--soft);font-size:11px;font-weight:600}
+
+    .wb-main{padding:16px 18px;background:var(--bg);min-width:0;display:flex;flex-direction:column;gap:12px}
+    .wb-header{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+    .wb-title-group h3{margin:0;font-size:17px;font-weight:750;color:var(--ink);display:flex;align-items:center;gap:8px}
+    .wb-count-pill{padding:2px 8px;border-radius:6px;background:var(--bg-sidebar);border:1px solid var(--line);font-size:11px;font-weight:650;color:var(--muted)}
+    .wb-title-group p{margin:2px 0 0;font-size:12px;color:var(--soft)}
+    .wb-header-actions{display:flex;align-items:center;gap:8px}
+    .wb-btn-sm{height:30px;padding:0 11px;border-radius:7px;border:1px solid var(--line);background:#fff;color:var(--ink-2);font-size:12px;font-weight:650;cursor:pointer;display:inline-flex;align-items:center;gap:5px;transition:all .15s var(--ease)}
+    .wb-btn-sm:hover{border-color:var(--line-strong);background:var(--bg-sidebar)}
+    .wb-btn-sm.primary{background:var(--primary);border-color:var(--primary);color:#fff}
+    .wb-btn-sm.primary:hover{background:var(--primary-hover)}
+
+    .wb-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+    .wb-stat-card{padding:8px 11px;border:1px solid var(--line);border-radius:9px;background:#fff;display:flex;align-items:center;gap:7px;font-size:12px;color:var(--muted)}
+    .wb-stat-card strong{font-size:13.5px;color:var(--ink);font-weight:750}
+    .wb-stat-dot{width:17px;height:17px;border-radius:999px;display:grid;place-items:center;font-size:10px;font-weight:800;flex:0 0 auto}
+    .wb-stat-dot.blue{background:rgba(37,99,235,.1);color:var(--info)}
+    .wb-stat-dot.green{background:rgba(21,128,61,.1);color:var(--success)}
+    .wb-stat-dot.amber{background:rgba(217,119,6,.1);color:var(--warn)}
+    .wb-stat-dot.red{background:rgba(220,38,38,.1);color:var(--danger)}
+
+    /* 工作台核心容器 */
+    .wb-panel{border:1px solid var(--line);border-radius:11px;background:#fff;overflow:hidden;display:flex;flex-direction:column;flex:1}
+    .wb-panel-tabs{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);background:var(--bg);padding-right:12px;gap:8px;flex-wrap:wrap}
+    .wb-tab-group{display:flex;align-items:center}
+    .wb-tab{padding:9px 15px;border:0;background:transparent;color:var(--muted);font-size:12.5px;font-weight:650;cursor:pointer;display:inline-flex;align-items:center;gap:6px;transition:all .15s var(--ease)}
+    .wb-tab.active{background:var(--primary);color:#fff}
+
+    /* 授权合规提示条（同步截图中蓝色提示栏） */
+    .wb-notice{
+      display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;
+      padding:7px 14px;background:var(--info-bg);border-bottom:1px solid var(--info-border);
+      color:#1d4ed8;font-size:12px;font-weight:600;
+    }
+    .wb-notice-link{text-decoration:underline;cursor:pointer;background:transparent;border:0;padding:0;color:#1d4ed8;font-size:11.5px;font-weight:650}
+
+    /* 视图 1：项目管理 + DLL 列表 */
+    .wb-split{display:grid;grid-template-columns:235px minmax(0,1fr);min-height:330px}
+    .wb-projects{padding:12px;border-right:1px solid var(--line);display:flex;flex-direction:column;gap:8px;background:#fff}
+    .wb-col-head{display:flex;align-items:center;justify-content:space-between;font-size:12.5px;font-weight:700;color:var(--ink)}
+    .wb-proj-card{width:100%;text-align:left;padding:10px 11px;border:1px solid var(--line);border-radius:9px;background:#fff;cursor:pointer;transition:all .15s var(--ease);display:flex;flex-direction:column;gap:4px}
+    .wb-proj-card:hover{border-color:var(--line-strong);background:var(--bg)}
+    .wb-proj-card.active{border-color:var(--primary);background:var(--primary-tint)}
+    .wb-proj-top{display:flex;align-items:center;justify-content:space-between;gap:6px}
+    .wb-proj-name{font-size:12.5px;font-weight:700;color:var(--ink);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+    .wb-badge-done{padding:2px 7px;border-radius:999px;background:var(--primary);color:#fff;font-size:10px;font-weight:700;white-space:nowrap}
+    .wb-proj-meta{font-size:11px;color:var(--soft)}
+
+    .wb-detail{padding:12px 14px;display:flex;flex-direction:column;gap:10px;min-width:0;background:#fff}
+    .wb-filter-row{display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+    .wb-search{flex:1;min-width:130px;height:30px;padding:0 10px;border:1px solid var(--line);border-radius:7px;background:var(--bg);color:var(--ink);font-size:12px}
+    .wb-sort-btn{height:30px;padding:0 9px;border:1px solid var(--line);border-radius:7px;background:#fff;color:var(--muted);font-size:11.5px;font-weight:600;cursor:pointer}
+    .wb-sort-btn.active{border-color:var(--primary-border);background:var(--primary-tint);color:var(--primary)}
+    .wb-dll-list{display:flex;flex-direction:column;gap:7px}
+    .wb-dll-row{padding:9px 11px;border:1px solid var(--line);border-radius:9px;background:#fff;display:flex;align-items:center;justify-content:space-between;gap:8px}
+    .wb-dll-row:hover{border-color:var(--line-strong);box-shadow:var(--shadow-sm)}
+    .wb-dll-name{font-size:12.5px;font-weight:700;color:var(--ink)}
+    .wb-dll-size{font-size:11px;color:var(--soft);margin-top:2px}
+    .wb-dll-actions{display:flex;align-items:center;gap:7px;flex:0 0 auto}
+    .wb-badge-analyzed{padding:2px 8px;border-radius:999px;background:var(--success);color:#fff;font-size:10px;font-weight:700}
+    .wb-view-btn{height:26px;padding:0 10px;border:0;border-radius:6px;background:var(--primary);color:#fff;font-size:11.5px;font-weight:650;cursor:pointer}
+    .wb-view-btn:hover{background:var(--primary-hover)}
+
+    /* 视图 2：Assembly-CSharp 文件树 + 暗色代码编辑器（同步新截图） */
+    .wb-ide{display:grid;grid-template-columns:245px minmax(0,1fr);min-height:330px}
+    .wb-tree-pane{padding:10px 12px;border-right:1px solid var(--line);background:#fff;display:flex;flex-direction:column;gap:8px;min-width:0}
+    .wb-tree-list{display:flex;flex-direction:column;gap:2px;max-height:260px;overflow-y:auto}
+    .wb-tree-folder{display:flex;align-items:center;gap:6px;padding:5px 6px;font-size:12px;font-weight:650;color:var(--muted)}
+    .wb-tree-item{
+      width:100%;display:flex;align-items:center;justify-content:space-between;gap:6px;
+      padding:5px 8px 5px 14px;border:0;border-radius:6px;background:transparent;
+      color:var(--ink-2);font-size:12px;text-align:left;cursor:pointer;transition:background .12s;
+    }
+    .wb-tree-item:hover{background:var(--bg-sidebar)}
+    .wb-tree-item.active{background:var(--primary-tint);color:var(--primary);font-weight:650}
+    .wb-tree-left{display:flex;align-items:center;gap:6px;min-width:0}
+    .wb-tree-left span:last-child{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+    .wb-dot-green{width:6px;height:6px;border-radius:999px;background:#22c55e;flex:0 0 auto}
+    .wb-ver-pill{padding:1px 5px;border-radius:4px;background:var(--primary-soft);color:var(--primary);font-size:10px;font-weight:700;flex:0 0 auto}
+
+    .wb-editor-pane{display:flex;flex-direction:column;background:var(--editor-bg);color:#d4d4d4;min-width:0}
+    .wb-editor-tabs{display:flex;align-items:center;justify-content:space-between;background:var(--editor-bar);border-bottom:1px solid #333;padding:0 10px;height:34px}
+    .wb-editor-tab{display:inline-flex;align-items:center;gap:6px;padding:6px 10px;background:var(--editor-bg);color:#fff;font-size:12px;font-weight:600;border-top:2px solid var(--primary)}
+    .wb-editor-toolbar{
+      display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;
+      padding:6px 12px;background:#fff;border-bottom:1px solid var(--line);color:var(--ink);font-size:11.5px;
+    }
+    .wb-editor-pills{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+    .wb-pill-select{padding:3px 8px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink-2);font-size:11px;font-weight:600}
+    .wb-code-scroll{padding:14px 16px;overflow:auto;flex:1;font-family:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12px;line-height:1.65;text-align:left}
+    .wb-code-line{display:flex;gap:14px}
+    .wb-ln{width:22px;text-align:right;color:#6e7681;user-select:none;flex:0 0 auto}
+    .dk-kw{color:#569cd6}
+    .dk-type{color:#4ec9b0}
+    .dk-attr{color:#dcdcaa}
+    .dk-str{color:#ce9178}
+    .dk-cmt{color:#6a9955;font-style:italic}
+
+    /* ══════════════════════════════════════════
+       4. 通用 Section & 规格矩阵
+       ══════════════════════════════════════════ */
+    .section{position:relative;padding:76px 0}
+    .section-head{display:flex;align-items:flex-end;justify-content:space-between;gap:28px;margin-bottom:26px}
+    .section-kicker{margin:0 0 8px;color:var(--primary);font-size:12px;font-weight:750;letter-spacing:.12em;text-transform:uppercase}
+    .section h2{margin:0;color:var(--ink);font-size:clamp(26px,3vw,40px);line-height:1.12;letter-spacing:-.035em;font-weight:800;text-wrap:balance}
+    .section-desc{max-width:470px;margin:0;color:var(--muted);font-size:15px;line-height:1.7}
+
+    .demo-section{padding-top:36px}
+    .video-card{padding:14px;border:1px solid var(--line);border-radius:20px;background:#fff;box-shadow:var(--shadow)}
+    .video-toolbar{min-height:46px;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:2px 6px 12px;border-bottom:1px solid var(--line);flex-wrap:wrap}
+    .video-tabs{display:inline-flex;gap:4px;padding:3px;border-radius:9px;background:var(--bg-sidebar);border:1px solid var(--line)}
+    .video-tab-btn{height:30px;padding:0 13px;border:0;border-radius:6px;background:transparent;color:var(--muted);font-size:12.5px;font-weight:650;cursor:pointer;transition:all .15s}
+    .video-tab-btn.active{background:#fff;color:var(--primary);box-shadow:0 2px 6px rgba(24,24,27,.06)}
+    .video-tags{display:flex;gap:6px;flex-wrap:wrap}
+    .video-tags span{padding:4px 10px;border-radius:999px;background:var(--primary-tint);border:1px solid var(--primary-border);color:var(--primary);font-size:11.5px;font-weight:650}
+    .video-shell{margin-top:12px;border-radius:13px;overflow:hidden;background:#111827;border:1px solid var(--line)}
+    .iframe-wrap{position:relative;width:100%;padding-top:56.25%}
+    .iframe-wrap iframe{position:absolute;top:0;left:0;width:100%;height:100%;border:0}
+    .video-panel[hidden]{display:none}
+
+    .capabilities{padding-top:60px}
+    .capability-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+    .capability-card{padding:22px;border:1px solid var(--line);border-radius:16px;background:#fff;box-shadow:var(--shadow-sm)}
+    .capability-card h3{margin:0 0 10px;color:var(--ink);font-size:17px;font-weight:750}
+    .capability-card p{margin:0;color:var(--muted);font-size:14px;line-height:1.7}
+
+    /* 语义化格式规格矩阵（代替堆砌词云，更利于 SEO） */
+    .spec-strip{
+      margin-top:16px;padding:18px 22px;border:1px solid var(--line);border-radius:16px;background:#fff;
+      display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;box-shadow:var(--shadow-sm);
+    }
+    .spec-col h4{margin:0 0 6px;font-size:13px;font-weight:750;color:var(--primary)}
+    .spec-col p{margin:0;font-size:13px;line-height:1.65;color:var(--muted)}
+
+    .pipeline{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+    .step{padding:22px;border:1px solid var(--line);border-radius:16px;background:#fff;box-shadow:var(--shadow-sm)}
+    .step small{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:9px;background:var(--primary);color:#fff;font-size:12.5px;font-weight:800}
+    .step h3{margin:14px 0 8px;color:var(--ink);font-size:16px;font-weight:750}
+    .step p{margin:0;color:var(--muted);font-size:13.5px;line-height:1.65}
+
+    /* 精选合规与技术 FAQ（增强首页 SEO 长尾覆盖） */
+    .faq-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+    .faq-item{padding:20px 22px;border:1px solid var(--line);border-radius:16px;background:#fff;box-shadow:var(--shadow-sm)}
+    .faq-item h3{margin:0 0 8px;font-size:15px;font-weight:750;color:var(--ink);line-height:1.4}
+    .faq-item p{margin:0;font-size:13.5px;line-height:1.68;color:var(--muted)}
+
+    /* ══════════════════════════════════════════
+       5. CTA & Footer & 合规弹窗
+       ══════════════════════════════════════════ */
+    .final-cta{padding:48px 0 76px}
+    .cta-panel{
+      display:flex;align-items:center;justify-content:space-between;gap:24px;padding:30px 32px;
+      border:1px solid var(--primary-border);border-radius:20px;
+      background:linear-gradient(135deg,var(--primary-tint) 0%,#ffffff 62%,#f5f3ff 100%);
+      box-shadow:var(--shadow);
+    }
+    .cta-panel h2{margin:0;color:var(--ink);font-size:clamp(22px,2.6vw,32px);font-weight:800;letter-spacing:-.03em}
+    .cta-panel p{margin:8px 0 0;color:var(--muted);font-size:14.5px;line-height:1.65;max-width:600px}
+
+    .site-footer{border-top:1px solid var(--line);padding:32px 0;background:var(--bg-sidebar)}
+    .footer-inner{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+    .footer-brand{display:flex;align-items:center;gap:9px;font-weight:800;color:var(--ink);font-size:14px}
+    .footer-brand .brand-mark{width:26px;height:26px;border-radius:8px}
+    .footer-copy{color:var(--soft);font-size:12.5px;margin:0}
+    .footer-links{display:flex;align-items:center;gap:14px;flex-wrap:wrap;color:var(--muted);font-size:12.5px;font-weight:600}
+    .footer-links a,.footer-links button{display:inline-flex;align-items:center;gap:4px;background:transparent;border:0;padding:0;color:inherit;cursor:pointer}
+    .footer-links a:hover,.footer-links button:hover{color:var(--primary)}
+
+    /* 合规弹窗 */
+    .modal-backdrop{
+      position:fixed;inset:0;z-index:90;background:rgba(24,24,27,.45);
+      display:grid;place-items:center;padding:20px;backdrop-filter:blur(4px);
+    }
+    .modal-backdrop[hidden]{display:none}
+    .modal-box{
+      width:100%;max-width:560px;max-height:82vh;overflow-y:auto;
+      background:#fff;border:1px solid var(--line);border-radius:18px;padding:24px;box-shadow:var(--shadow-strong);
+    }
+    .modal-head{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+    .modal-head h3{margin:0;font-size:17px;font-weight:800;color:var(--ink)}
+    .modal-close{width:30px;height:30px;border-radius:8px;border:1px solid var(--line);background:var(--bg);cursor:pointer;font-weight:700}
+    .modal-body{margin-top:14px;font-size:13.5px;line-height:1.75;color:var(--muted)}
+    .modal-body p{margin:0 0 10px}
+
+    /* ══════════════════════════════════════════
+       6. 响应式与动画
+       ══════════════════════════════════════════ */
+    .hero-copy,.visual{opacity:0;animation:fadeUp .5s var(--ease) forwards}
+    .visual{animation-delay:.08s}
+    @keyframes fadeUp{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+
+    @media(max-width:1080px){
+      .nav-links{display:none}
+      .wb-shell,.wb-ide{grid-template-columns:1fr}
+      .wb-sidebar{display:none}
+      .wb-tree-pane{border-right:0;border-bottom:1px solid var(--line)}
+      .capability-grid,.pipeline,.spec-strip,.faq-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+      .section-head{align-items:flex-start;flex-direction:column}
+    }
+
+    @media(max-width:760px){
+      body::before{display:none}
+      .topbar{padding:10px 10px 0}
+      .nav{height:54px;padding-left:12px}
+      .nav-actions .btn.ghost{display:none}
+      .wrap{width:calc(100% - 28px)}
+      .hero{padding:82px 0 36px}
+      .hero-meta,.capability-grid,.pipeline,.spec-strip,.faq-grid{grid-template-columns:1fr}
+      .wb-stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+      .wb-split{grid-template-columns:1fr}
+      .wb-projects{border-right:0;border-bottom:1px solid var(--line)}
+      .section{padding:52px 0}
+      .cta-panel{align-items:flex-start;flex-direction:column;padding:22px}
+      .footer-inner{flex-direction:column;align-items:flex-start}
+    }
+
+    @media(max-width:440px){
+      .lang-switch,.wb-live-pill{display:none}
+      .hero-cta .btn{width:100%}
+    }
+
+    @media(prefers-reduced-motion:reduce){
+      *,*::before,*::after{animation-duration:.001ms!important;transition-duration:.001ms!important;scroll-behavior:auto!important}
+      .hero-copy,.visual{opacity:1!important;transform:none!important}
+    }
+    /* Compact landing page; workbench mirrors the supplied product screenshot. */
+    :root{--bg:#f8f7f2;--bg-sidebar:#f1f1eb;--primary:#bf6242;--primary-hover:#a34d30;--line:#deded5;--shadow-sm:0 1px 3px #18181b0a;--shadow-strong:0 12px 36px #18181b12}
+    body{background:var(--bg)} body::before{display:none}.nav{border-radius:12px;backdrop-filter:none;background:var(--bg)}.brand-mark{background:linear-gradient(145deg,#c46643,#a885c0)}
+    .hero{padding:102px 0 26px}.hero-inner{gap:28px}.hero-copy,.visual{opacity:1;animation:none}.hero-highlight{color:var(--ink)}.eyebrow{box-shadow:none;background:transparent;border:0;padding:0}.lead{max-width:720px}.visual{max-width:1240px}.workbench-window{border-radius:12px}.wb-topbar{background:var(--bg)}.wb-shell{grid-template-columns:162px minmax(0,1fr);min-height:0}.wb-main{padding:18px;gap:13px}.wb-sidebar{justify-content:space-between}.wb-stat-card{border-radius:9px}.wb-panel-tabs{padding:0;min-height:38px}.wb-tab{min-width:152px;justify-content:center;border-right:1px solid var(--line)}.wb-split{grid-template-columns:minmax(200px,34%) minmax(0,1fr);min-height:370px;height:clamp(370px,44vw,440px)}.wb-projects,.wb-detail{padding:14px;gap:12px;min-height:0}.project-scroll,.wb-dll-list{flex:1 1 0;min-height:0;overflow:auto;overscroll-behavior:contain;display:flex;flex-direction:column;gap:8px}.wb-proj-card{padding:13px;min-height:65px;flex:none;border-radius:7px}.wb-dll-row{display:flex;align-items:stretch;flex-direction:column;gap:5px;min-height:87px;padding:11px 12px;flex:none;border-radius:7px}.dll-heading{display:flex;justify-content:space-between;gap:8px;align-items:center;min-width:0}.dll-heading label{display:flex;gap:6px;align-items:center;min-width:0;overflow-wrap:anywhere;font-size:12.5px}.wb-dll-size{padding-left:23px}.wb-dll-actions{justify-content:flex-end}.wb-filter-row{gap:6px}.wb-search{min-width:100px;flex:1;height:34px}.select-label{font-size:11px;font-weight:400;color:var(--muted);margin-left:5px}.wb-empty{padding:20px;text-align:center;font-size:12px;color:var(--soft)}input[type=checkbox]{accent-color:var(--primary)}.ide-context{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:10px 12px;font-size:12px;border-bottom:1px solid var(--line)}.ide-context button{margin-left:auto}.wb-ide{grid-template-columns:minmax(175px,30%) minmax(0,1fr)}.wb-tree-pane{min-height:355px}.wb-tree-pane>.wb-search{flex:none;width:100%}.wb-tree-list{max-height:285px;flex:1}.wb-editor-tabs{height:auto;min-height:36px;gap:5px;justify-content:flex-start;flex-wrap:wrap;padding:4px 8px}.wb-editor-tab{margin-right:auto;min-width:0;overflow-wrap:anywhere}.wb-editor-tabs .wb-sort-btn{height:24px}.wb-editor-pane{min-height:355px}.wb-code-scroll{height:285px;flex:none;white-space:pre;overflow:auto;font-size:12px}.wb-code-line{width:max-content;min-width:100%}.code-text{white-space:pre}.code-status{background:var(--primary);color:white;padding:5px 10px;font-size:11px;margin-top:auto;overflow-wrap:anywhere}.wb-notice{font-size:11.5px}.section{padding:34px 0}.section-head{margin-bottom:16px}.section h2{font-size:clamp(23px,3vw,31px)}.section-kicker{letter-spacing:.05em}.demo-section .wrap{max-width:1000px}.video-card{padding:10px;border-radius:12px;box-shadow:none}.video-shell{background:#252525}.video-fallback{padding:10px 14px;background:#fff;color:var(--primary);font-size:12px;text-align:right}.video-fallback a{text-decoration:underline}.iframe-wrap iframe[hidden]{display:none}.capability-card,.spec-strip{border-radius:9px;box-shadow:none}.site-footer{padding:22px 0}.footer-inner{gap:12px}.wb-sidebar-foot{font-size:11px}
+    @media(max-width:1080px){.wb-shell{grid-template-columns:1fr}.wb-sidebar{display:none}.wb-ide{grid-template-columns:minmax(160px,30%) minmax(0,1fr)}.wb-tree-pane{border-right:1px solid var(--line);border-bottom:0}.nav-links{display:flex}.nav-links a:first-child,.nav-links a:last-child,.nav-links a:nth-child(4){display:none}}
+    @media(max-width:760px){.hero{padding-top:84px}.nav-links{display:none}.nav{gap:5px}.wb-main{padding:9px}.wb-split,.wb-ide{grid-template-columns:1fr}.wb-split{height:auto}.project-scroll{height:155px;flex:none}.wb-dll-list{height:250px;flex:none}.wb-tree-pane{min-height:0;border-right:0;border-bottom:1px solid var(--line)}.wb-tree-list{max-height:140px}.wb-editor-pane{min-height:0}.wb-code-scroll{height:260px}.wb-projects,.wb-detail{padding:10px}.wb-tab{min-width:0;flex:1;padding:10px}.wb-tab-group{width:100%}.wb-live-pill{white-space:normal;text-align:right}.section{padding:28px 0}.wb-header-actions{flex-wrap:wrap}.capability-card{padding:16px}}
+    @media(max-width:440px){.lang-switch{display:inline-flex}.lang-btn{min-width:27px;padding:0 5px}.nav .btn{padding:0 9px;font-size:11px}.brand{font-size:13px;gap:5px}.brand-mark{width:24px;height:24px}.wb-live-pill{display:inline-flex;font-size:10px}.wb-url{font-size:10px}.wb-topbar{padding:0 8px}.wb-top-left{gap:5px}.wb-stat-card{padding:6px}.video-tags{display:none}}
+
+  </style>
+<link href="/assets/languages.css" rel="stylesheet"/>
+<script defer="" src="/assets/site-locales.js"></script>
+<meta content="width=device-width,initial-scale=1" name="viewport"/><meta content="#faf9f5" name="theme-color"/><title>CPP2IL - Décompilateur Unity IL2CPP, analyse de code C# et audit de sécurité</title><meta content="CPP2IL est une plateforme de décompilation et d'analyse de code Unity IL2CPP destinée à la recherche de sécurité autorisée, à la reconstruction de structures C# et à l'analyse des métadonnées de binaires APK, IPA, WebGL, WASM et natifs." name="description"/><meta content="CPP2IL, Unity CPP2IL, Unity3D, Unity IL2CPP, décompilateur Unity, décompilateur IL2CPP, rétro-ingénierie Unity, analyse IL2CPP, IL2CPP vers C#, reconstruction de code C#, récupération de code source C#, décompilateur APK Unity, analyse APK, analyse IPA, iOS IL2CPP, décompilateur Unity WebGL, décompilateur WASM, analyse WebAssembly, ARM64, ARM32, x86, x64, ELF, PE, Mach-O, global-metadata.dat, analyseur de métadonnées IL2CPP, GameAssembly.dll, libil2cpp.so, Assembly-CSharp.dll, reconstruction d'AST, analyse du flux de contrôle, analyse du graphe d'appels, analyse binaire, audit de sécurité applicative, audit de code, vérification du durcissement, diagnostics de compatibilité, recherche de sécurité autorisée" name="keywords"/><meta content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" name="robots"/><link href="/assets/favicon.svg" rel="icon" type="image/svg+xml"/><link href="/sitemap.xml" rel="sitemap" type="application/xml"/><meta content="website" property="og:type"/><meta content="CPP2IL" property="og:site_name"/><meta content="fr" property="og:locale"/><meta content="CPP2IL - Décompilateur Unity IL2CPP, analyse de code C# et audit de sécurité" property="og:title"/><meta content="CPP2IL est une plateforme de décompilation et d'analyse de code Unity IL2CPP destinée à la recherche de sécurité autorisée, à la reconstruction de structures C# et à l'analyse des métadonnées de binaires APK, IPA, WebGL, WASM et natifs." property="og:description"/><meta content="https://cpp2il.com/fr/" property="og:url"/><meta content="https://cpp2il.com/assets/og.png" property="og:image"/><meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/><meta content="CPP2IL Analyse de code Unity IL2CPP" property="og:image:alt"/><meta content="summary_large_image" name="twitter:card"/><meta content="CPP2IL - Décompilateur Unity IL2CPP, analyse de code C# et audit de sécurité" name="twitter:title"/><meta content="CPP2IL est une plateforme de décompilation et d'analyse de code Unity IL2CPP destinée à la recherche de sécurité autorisée, à la reconstruction de structures C# et à l'analyse des métadonnées de binaires APK, IPA, WebGL, WASM et natifs." name="twitter:description"/><meta content="https://cpp2il.com/assets/og.png" name="twitter:image"/><script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://cpp2il.com/#organization", "name": "词元（广州）技术研究有限公司", "url": "https://cpp2il.com/", "logo": "https://cpp2il.com/assets/favicon.svg"}, {"@type": "WebSite", "@id": "https://cpp2il.com/#website", "name": "CPP2IL", "url": "https://cpp2il.com/", "publisher": {"@id": "https://cpp2il.com/#organization"}}, {"@type": "SoftwareApplication", "@id": "https://cpp2il.com/#software", "name": "CPP2IL", "url": "https://cpp2il.com/fr/", "applicationCategory": "DeveloperApplication", "operatingSystem": "Web", "description": "CPP2IL est une plateforme de décompilation et d'analyse de code Unity IL2CPP destinée à la recherche de sécurité autorisée, à la reconstruction de structures C# et à l'analyse des métadonnées de binaires APK, IPA, WebGL, WASM et natifs.", "inLanguage": "fr", "publisher": {"@id": "https://cpp2il.com/#organization"}}]}</script><style>.lang-btn{display:inline-flex;align-items:center;justify-content:center;text-decoration:none}.nav{border-radius:12px;box-shadow:0 5px 20px #2525200a}.brand{color:#b95132}.hero-highlight{color:#272720}.hero-copy{max-width:860px}.hero{padding-top:106px}.hero-inner{gap:24px}.workbench-window{box-shadow:0 16px 48px #25252012}.site-footer{line-height:1.7}.legal-inline{font-size:13px;color:var(--muted);line-height:1.7;margin:12px 0}.legal-inline a,.resource-links a{text-decoration:underline;text-underline-offset:3px}.resource-links{display:flex;flex-wrap:wrap;gap:12px 20px;margin-top:18px}.wb-dll-row{min-height:82px}.wb-code-scroll{font-size:13px}.nav-links a{white-space:nowrap}@media(max-width:440px){.nav{gap:6px}.nav-actions{gap:4px}.wb-topbar{flex-wrap:wrap;height:auto;min-height:44px}.wb-live-pill{white-space:normal}.wb-header-actions{flex-wrap:wrap}}</style><script>(function(){const u=new URL(location.href);const l=u.searchParams.get('lang');if(!l)return;const to=/^en/i.test(l)?'/en/':/^zh/i.test(l)?'/':null;if(to&&document.documentElement.lang!==(/^en/i.test(l)?'en':'zh-CN')){u.searchParams.delete('lang');location.replace(to+u.search+u.hash);}})();</script><link href="https://cpp2il.com/fr/" rel="canonical"/><link href="https://cpp2il.com/" hreflang="zh-CN" rel="alternate"/><link href="https://cpp2il.com/en/" hreflang="en" rel="alternate"/><link href="https://cpp2il.com/zh-tw/" hreflang="zh-TW" rel="alternate"/><link href="https://cpp2il.com/ja/" hreflang="ja" rel="alternate"/><link href="https://cpp2il.com/ko/" hreflang="ko" rel="alternate"/><link href="https://cpp2il.com/ru/" hreflang="ru" rel="alternate"/><link href="https://cpp2il.com/de/" hreflang="de" rel="alternate"/><link href="https://cpp2il.com/fr/" hreflang="fr" rel="alternate"/><link href="https://cpp2il.com/es/" hreflang="es" rel="alternate"/><link href="https://cpp2il.com/pt-br/" hreflang="pt-BR" rel="alternate"/><link href="https://cpp2il.com/vi/" hreflang="vi" rel="alternate"/><link href="https://cpp2il.com/id/" hreflang="id" rel="alternate"/><link href="https://cpp2il.com/th/" hreflang="th" rel="alternate"/><link href="https://cpp2il.com/tr/" hreflang="tr" rel="alternate"/><link href="https://cpp2il.com/ar/" hreflang="ar" rel="alternate"/><link href="https://cpp2il.com/hi/" hreflang="hi" rel="alternate"/><link href="https://cpp2il.com/pl/" hreflang="pl" rel="alternate"/><link href="https://cpp2il.com/it/" hreflang="it" rel="alternate"/><link href="https://cpp2il.com/uk/" hreflang="uk" rel="alternate"/><link href="https://cpp2il.com/nl/" hreflang="nl" rel="alternate"/><link href="https://cpp2il.com/ms/" hreflang="ms" rel="alternate"/><link href="https://cpp2il.com/fil/" hreflang="fil" rel="alternate"/><link href="https://cpp2il.com/sv/" hreflang="sv" rel="alternate"/><link href="https://cpp2il.com/cs/" hreflang="cs" rel="alternate"/><link href="https://cpp2il.com/ro/" hreflang="ro" rel="alternate"/><link href="https://cpp2il.com/hu/" hreflang="hu" rel="alternate"/><link href="https://cpp2il.com/el/" hreflang="el" rel="alternate"/><link href="https://cpp2il.com/he/" hreflang="he" rel="alternate"/><link href="https://cpp2il.com/fa/" hreflang="fa" rel="alternate"/><link href="https://cpp2il.com/bn/" hreflang="bn" rel="alternate"/><link href="https://cpp2il.com/" hreflang="x-default" rel="alternate"/><script defer="True" src="/assets/language-detect.js"></script></head>
+<body>
+<a class="skip-link" data-i18n="a11y.skip" href="#main-content">Aller au contenu principal</a>
+<!-- ═══ 导航 ═══ -->
+<header class="topbar">
+<nav aria-label="Navigation CPP2IL" class="nav" data-i18n-attr="aria-label:nav.aria">
+<a aria-label="Accueil CPP2IL" class="brand" data-i18n-attr="aria-label:nav.homeAria" href="#top">
+<span aria-hidden="true" class="brand-mark"></span>
+<span>CPP2IL</span>
+</a>
+<div aria-label="Navigation de page" class="nav-links">
+<a data-i18n="nav.home" href="#top">Accueil</a>
+<a data-i18n="nav.workbench" href="#workbench">Démo interactive</a>
+<a data-i18n="nav.demo" href="#demo">Vidéo de démonstration</a>
+<a data-i18n="nav.capabilities" href="#capabilities">Fonctionnalités</a>
+<a data-i18n="nav.qa" href="/fr/qa.html">FAQ</a>
+<a href="/fr/features/">Technologie</a></div>
+<div class="nav-actions">
+<a class="btn ghost" data-play-demo="" href="#demo"><span class="play-icon">▶</span><span data-i18n="nav.watchDemo">Vidéo de démonstration</span></a>
+<a class="btn primary" data-i18n="nav.beta" href="https://ccna3po7lqul.feishu.cn/share/base/form/shrcnSKePcBYvea3LNF4h8wgvII" rel="noopener noreferrer" target="_blank">Rejoindre la bêta →</a>
+</div>
+<details class="v4-language-picker"><summary>🌐 Français</summary><div><a data-site-locale="zh-CN" href="/?lang=zh-CN" hreflang="zh-CN" lang="zh-CN">简体中文</a><a data-site-locale="en" href="/en/" hreflang="en" lang="en">English</a><a data-site-locale="zh-TW" href="/zh-tw/" hreflang="zh-TW" lang="zh-TW">繁體中文</a><a data-site-locale="ja" href="/ja/" hreflang="ja" lang="ja">日本語</a><a data-site-locale="ko" href="/ko/" hreflang="ko" lang="ko">한국어</a><a data-site-locale="ru" href="/ru/" hreflang="ru" lang="ru">Русский</a><a data-site-locale="de" href="/de/" hreflang="de" lang="de">Deutsch</a><a aria-current="page" data-site-locale="fr" href="/fr/" hreflang="fr" lang="fr">Français</a><a data-site-locale="es" href="/es/" hreflang="es" lang="es">Español</a><a data-site-locale="pt-BR" href="/pt-br/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a><a data-site-locale="vi" href="/vi/" hreflang="vi" lang="vi">Tiếng Việt</a><a data-site-locale="id" href="/id/" hreflang="id" lang="id">Bahasa Indonesia</a><a data-site-locale="th" href="/th/" hreflang="th" lang="th">ไทย</a><a data-site-locale="tr" href="/tr/" hreflang="tr" lang="tr">Türkçe</a><a data-site-locale="ar" href="/ar/" hreflang="ar" lang="ar">العربية</a><a data-site-locale="hi" href="/hi/" hreflang="hi" lang="hi">हिन्दी</a><a data-site-locale="pl" href="/pl/" hreflang="pl" lang="pl">Polski</a><a data-site-locale="it" href="/it/" hreflang="it" lang="it">Italiano</a><a data-site-locale="uk" href="/uk/" hreflang="uk" lang="uk">Українська</a><a data-site-locale="nl" href="/nl/" hreflang="nl" lang="nl">Nederlands</a><a data-site-locale="ms" href="/ms/" hreflang="ms" lang="ms">Bahasa Melayu</a><a data-site-locale="fil" href="/fil/" hreflang="fil" lang="fil">Filipino</a><a data-site-locale="sv" href="/sv/" hreflang="sv" lang="sv">Svenska</a><a data-site-locale="cs" href="/cs/" hreflang="cs" lang="cs">Čeština</a><a data-site-locale="ro" href="/ro/" hreflang="ro" lang="ro">Română</a><a data-site-locale="hu" href="/hu/" hreflang="hu" lang="hu">Magyar</a><a data-site-locale="el" href="/el/" hreflang="el" lang="el">Ελληνικά</a><a data-site-locale="he" href="/he/" hreflang="he" lang="he">עברית</a><a data-site-locale="fa" href="/fa/" hreflang="fa" lang="fa">فارسی</a><a data-site-locale="bn" href="/bn/" hreflang="bn" lang="bn">বাংলা</a></div></details></nav>
+</header>
+<!-- ═══ 主体 ═══ -->
+<main id="main-content">
+<!-- ────── Hero + 交互式工作台（项目管理 + Assembly-CSharp 视图） ────── -->
+<section class="hero" id="top">
+<div class="wrap hero-inner">
+<div class="hero-copy">
+<p class="eyebrow" data-i18n="hero.eyebrow">UNITY IL2CPP · ANALYSE DE CODE AUTORISÉE</p>
+<h1><span data-i18n="hero.titlePrefix">CPP2IL</span> <span class="hero-highlight" data-i18n="hero.titleHighlight">Analyse de code Unity IL2CPP</span></h1>
+<p class="lead" data-i18n="hero.lead">Examinez les artefacts de compilation Unity IL2CPP, les métadonnées et les structures C# reconstruites pour des audits de sécurité autorisés et des diagnostics de compatibilité. Explorez l'exemple interactif ci-dessous.</p>
+<div class="hero-cta">
+<a class="btn primary" data-i18n="hero.apply" href="https://ccna3po7lqul.feishu.cn/share/base/form/shrcnSKePcBYvea3LNF4h8wgvII" rel="noopener noreferrer" target="_blank">Demander l'accès à la bêta →</a>
+<a class="btn ghost" data-play-demo="" href="#demo"><span class="play-icon">▶</span><span data-i18n="hero.watch">Regarder la vidéo de démonstration</span></a>
+</div>
+</div>
+<!-- 交互式功能效果演示 -->
+<div aria-label="Démo interactive de l'atelier CPP2IL" class="visual" data-i18n-attr="aria-label:hero.visualAria" id="workbench">
+<div class="workbench-window">
+<div class="wb-topbar">
+<div class="wb-top-left">
+<div aria-hidden="true" class="lights"><span></span><span></span><span></span></div>
+<div class="wb-url">CPP2IL / Démo de l'espace de travail</div>
+</div>
+<span class="wb-live-pill" data-i18n="wb.liveBadge">Démo interactive · Données d'exemple locales</span>
+</div>
+<div class="wb-shell">
+<aside aria-label="Menu de l'atelier" class="wb-sidebar">
+<div class="wb-nav-list">
+<button class="wb-nav-btn active" data-wb-tab="projects" type="button"><span aria-hidden="true">▱</span><span data-i18n="wb.sideProjects">Projets</span></button>
+<button class="wb-nav-btn" data-wb-tab="ide" type="button"><span aria-hidden="true">▤</span><span data-i18n="wb.sideEditor">Assembly-CSharp</span></button>
+<button class="wb-nav-btn" data-v4-legal="compliance" type="button"><span aria-hidden="true">◇</span><span data-i18n="wb.sideCompliance">Conformité</span></button>
+</div>
+<div class="wb-sidebar-foot">
+<span data-i18n="wb.localLabel">Démo locale</span>
+</div>
+</aside>
+<div class="wb-main">
+<div class="wb-header">
+<div class="wb-title-group">
+<h3>
+<span data-i18n="wb.heading">Gestion des projets</span>
+<span class="wb-count-pill" data-i18n="wb.projectCount">5 projets d'exemple</span>
+</h3>
+<p data-i18n="wb.subheading">Sélectionnez un projet, filtrez les DLL et examinez les structures C# d'exemple.</p>
+</div>
+<div class="wb-header-actions">
+<button class="wb-btn-sm" data-i18n="wb.resetBtn" id="wb-reset-btn" type="button">Réinitialiser</button>
+<a class="wb-btn-sm primary" data-i18n="wb.uploadBtn" href="https://ccna3po7lqul.feishu.cn/share/base/form/shrcnSKePcBYvea3LNF4h8wgvII" rel="noopener noreferrer" target="_blank">Demander l'accès →</a>
+</div>
+</div>
+<div class="wb-stats">
+<div class="wb-stat-card"><span class="wb-stat-dot blue">▱</span><strong>5</strong><span data-i18n="wb.statAll">Tous les projets</span></div>
+<div class="wb-stat-card"><span class="wb-stat-dot green">✓</span><strong>5</strong><span data-i18n="wb.statDone">Terminé</span></div>
+<div class="wb-stat-card"><span class="wb-stat-dot amber">⟳</span><strong>0</strong><span data-i18n="wb.statRun">En cours</span></div>
+<div class="wb-stat-card"><span class="wb-stat-dot red">✕</span><strong>0</strong><span data-i18n="wb.statFail">Échec</span></div>
+</div>
+<div class="wb-panel">
+<div class="wb-panel-tabs">
+<div class="wb-tab-group">
+<button class="wb-tab active" data-i18n="wb.tabProjects" data-wb-tab="projects" type="button">Projets</button>
+<button class="wb-tab" data-i18n="wb.tabEditor" data-wb-tab="ide" type="button">Assembly-CSharp</button>
+</div>
+</div>
+<!-- 授权合规提示条（同步 cpp2il.com 界面） -->
+<div class="wb-notice">
+<span data-i18n="wb.noticeText">ⓘ Données d'exemple locales — utilisation autorisée uniquement ; aucune analyse en direct</span>
+<button class="wb-notice-link" data-i18n="wb.noticeLink" data-v4-legal="compliance" type="button">Politique de conformité</button>
+</div>
+<div id="wb-body">
+<!-- JS 渲染视图 1 或视图 2 -->
+<div class="wb-split"><div class="wb-projects"><strong>Projets d'exemple</strong><p>libil2cpp.so</p><p>sample-unity-app.apk</p><p>GameAssembly.dll</p><p>WebAssembly.wasm</p></div><div class="wb-detail"><strong>Assembly-CSharp.dll</strong><p>Il2CppDummyDll.dll · Mono.Security.dll · mscorlib.dll</p><p>Activez JavaScript pour explorer les données d'exemple locales.</p></div></div></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- ────── Demo Video ────── -->
+<section aria-label="Démo produit CPP2IL" class="section demo-section" data-i18n-attr="aria-label:demo.aria" id="demo">
+<div class="wrap">
+<div class="section-head">
+<div>
+<p class="section-kicker" data-i18n="demo.kicker">Vidéo de démonstration</p>
+<h2 data-i18n="demo.title">Découvrez le véritable flux d'analyse CPP2IL</h2>
+</div>
+<p class="section-desc" data-i18n="demo.desc">Découvrez le flux complet, de l'importation du paquet et de la détection des métadonnées à la récupération structurelle et à l'inspection du code C#.</p>
+</div>
+<div class="video-card">
+<div class="video-toolbar">
+<div aria-label="Sélecteur de vidéo" class="video-tabs" role="tablist">
+<button aria-selected="true" class="video-tab-btn active" data-i18n="demo.tabFull" data-video-tab="demo" role="tab" type="button">Démo produit complète (8:00)</button>
+<button aria-selected="false" class="video-tab-btn" data-i18n="demo.tabIntro" data-video-tab="intro" role="tab" type="button">Présentation de la plateforme (2:30)</button>
+</div>
+<div aria-label="Étiquettes de démonstration" class="video-tags" data-i18n-attr="aria-label:demo.tagsAria">
+<span data-i18n="demo.tag1">Importation du paquet</span>
+<span data-i18n="demo.tag2">Analyse des métadonnées</span>
+<span data-i18n="demo.tag3">Récupération de l'AST</span>
+<span data-i18n="demo.tag4">Export d'audit</span>
+</div>
+</div>
+<p class="legal-inline">Le lecteur tiers se charge directement. <a href="/en/legal/privacy/">Avis de confidentialité</a></p><div class="video-shell">
+<div class="video-panel" data-video-panel="demo">
+<div class="iframe-wrap">
+<iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="true" data-en-src="https://www.youtube.com/embed/UOFBK9RiGUw?si=Xwl80n7ziI9Q9JIb" data-i18n-attr="title:demo.videoTitle" data-video-iframe="demo" data-zh-src="https://player.bilibili.com/player.html?isOutside=true&amp;aid=116822724576489&amp;bvid=BV1Rm7W6uEJM&amp;cid=39460079403&amp;p=1&amp;high_quality=1&amp;danmaku=0" frameborder="0" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" scrolling="no" src="https://www.youtube.com/embed/UOFBK9RiGUw?si=Xwl80n7ziI9Q9JIb" title="Vidéo de démonstration du produit CPP2IL"></iframe>
+</div>
+</div>
+<!-- 切换标签时直接加载原生 iframe，无额外播放封面 -->
+<div class="video-panel" data-video-panel="intro" hidden="">
+<div class="iframe-wrap">
+<iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="true" data-en-src="https://www.youtube.com/embed/uleAhjYoUIY?si=lIrOrIOAfjR_hW61" data-i18n-attr="title:hero.previewVideoTitle" data-video-iframe="intro" data-zh-src="https://player.bilibili.com/player.html?isOutside=true&amp;aid=116822724707548&amp;bvid=BV1vm7W6gEjL&amp;cid=39458703555&amp;p=1&amp;high_quality=1&amp;danmaku=0" frameborder="0" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" scrolling="no" title="Vidéo de présentation de la plateforme CPP2IL"></iframe>
+</div>
+</div>
+</div>
+<p class="legal-inline">La vidéo tierce intégrée peut se connecter à son fournisseur lors du chargement. <a href="/en/legal/privacy/">Avis de confidentialité</a> · <a href="/fr/demo/product-demo/">Présentation complète</a> · <a href="/fr/demo/platform-intro/">Introduction</a></p></div>
+</div>
+</section>
+<!-- ────── Capabilities & 格式规格矩阵 ────── -->
+<section aria-label="Fonctionnalités de CPP2IL" class="section capabilities" data-i18n-attr="aria-label:capabilities.aria" id="capabilities">
+<div class="wrap">
+<div class="section-head">
+<div>
+<p class="section-kicker" data-i18n="capabilities.kicker">Fonctionnalités</p>
+<h2 data-i18n="capabilities.title">Audit de code Unity IL2CPP et diagnostics de compatibilité</h2>
+</div>
+<p class="section-desc" data-i18n="capabilities.desc">Couvrant les cibles de compilation multiplateformes et l'analyse des métadonnées pour aider les équipes d'ingénierie et de sécurité à vérifier la solidité des protections, à résoudre les problèmes de compatibilité et à mener des audits conformes.</p>
+</div>
+<div class="capability-grid">
+<article class="capability-card">
+<h3 data-i18n="capabilities.card1Title">Analyse structurelle IL2CPP et récupération du C#</h3>
+<p data-i18n="capabilities.card1Desc">Récupérez les espaces de noms, types, champs, signatures de méthodes et structures C# idiomatiques Unity à partir de binaires IL2CPP compilés, pour un auto-audit de sécurité.</p>
+</article>
+<article class="capability-card">
+<h3 data-i18n="capabilities.card2Title">Inspection de paquets multiplateformes</h3>
+<p data-i18n="capabilities.card2Desc">Analysez les cibles Android APK, iOS IPA, WebGL WASM, Windows GameAssembly.dll et Linux ELF sur plusieurs architectures de processeur.</p>
+</article>
+<article class="capability-card">
+<h3 data-i18n="capabilities.card3Title">Métadonnées et structure du code</h3>
+<p data-i18n="capabilities.card3Desc">Examinez les métadonnées, les types et les méthodes disponibles ; l'AST, le flux de contrôle et les relations d'appel dépendent de la compilation et du mode d'analyse pris en charge.</p>
+</article>
+</div>
+<!-- 语义化技术规格矩阵（替代纯词云，对搜索引擎更友好） -->
+<div aria-label="Formats pris en charge et spécifications d'architecture" class="spec-strip">
+<div class="spec-col">
+<h4 data-i18n="spec.col1Title">Formats de paquets pris en charge</h4>
+<p data-i18n="spec.col1Desc">Android APK, iOS IPA, Unity WebGL / WASM, Windows PE (GameAssembly.dll), Linux/Android ELF (libil2cpp.so), macOS Mach-O.</p>
+</div>
+<div class="spec-col">
+<h4 data-i18n="spec.col2Title">Architectures et métadonnées</h4>
+<p data-i18n="spec.col2Desc">ARM64 (ARMv8), ARM32 (ARMv7), x86 / x64 et WebAssembly ; résolution automatique des global-metadata.dat multi-versions.</p>
+</div>
+<div class="spec-col">
+<h4 data-i18n="spec.col3Title">Cas d'usage conformes</h4>
+<p data-i18n="spec.col3Desc">Audit de sécurité interne, vérification de la solidité de l'obfuscation, diagnostics de plantage et de compatibilité multiplateformes et recherche autorisée.</p>
+</div>
+</div>
+<p class="legal-inline">L'analyse est limitée à une utilisation autorisée ; les structures reconstruites ne constituent pas le code source d'origine. La prise en charge réelle varie selon la compilation et le mode d'analyse.</p><div class="resource-links"><a href="/fr/features/il2cpp/">Décompilation Unity IL2CPP et analyse de structure C#</a><a href="/fr/features/metadata/">global-metadata.dat et métadonnées IL2CPP</a><a href="/fr/features/apk/">Analyse Unity APK et libil2cpp.so</a><a href="/fr/features/webgl/">Analyse Unity WebGL et WebAssembly</a><a href="/fr/features/native/">Analyse GameAssembly.dll, ARM64 et binaires natifs</a><a href="/fr/features/security-audit/">Audit de sécurité d'applications Unity et utilisation autorisée</a><a href="/fr/qa.html">FAQ</a></div></div>
+</section>
+</main>
+<!-- ═══ Footer ═══ -->
+<footer class="site-footer">
+<div class="wrap footer-inner">
+<div class="footer-brand">
+<span aria-hidden="true" class="brand-mark"></span>
+<span>CPP2IL</span>
+</div>
+<div class="footer-links">
+<a data-i18n="footer.qa" href="/fr/qa.html">FAQ</a>
+<a href="/public/news/">Actualités</a>
+<a href="/sitemap.xml">Plan du site</a>
+<a href="/en/legal/terms/">Conditions d'utilisation</a>
+<a href="/en/legal/privacy/">Politique de confidentialité</a>
+<span>词元（广州）技术研究有限公司</span>
+<a href="https://beian.miit.gov.cn/" rel="noopener noreferrer" target="_blank">粤ICP备2026169542号</a>
+<a href="https://beian.mps.gov.cn/#/query/webSearch?code=44011102485470" rel="noopener noreferrer" target="_blank"><img alt="" height="13" src="/beian.png" style="vertical-align:middle;margin-inline-end:4px" width="12"/>粤公网安备44011102485470号</a>
+<a href="/en/legal/">Politiques</a><a href="/en/legal/intellectual-property/">PI</a><a href="https://github.com/chenzifeng/cpp2il.github.io/issues">Retours</a><a href="/en/legal/limitations/">Limites techniques</a></div>
+<p class="footer-copy" data-i18n="footer.copy">© 2026 CPP2IL. Strictement réservé à la recherche de sécurité autorisée, aux diagnostics de compatibilité et à l'audit de code.</p>
+</div>
+</footer>
+<!-- ═══ 合规 / 条款 / 隐私弹窗 ═══ -->
+<div aria-labelledby="legal-modal-title" aria-modal="true" class="modal-backdrop" hidden="" id="legal-modal" role="dialog">
+<div class="modal-box">
+<div class="modal-head">
+<h3 id="legal-modal-title">Déclaration d'utilisation autorisée</h3>
+<button aria-label="Fermer" class="modal-close" id="legal-modal-close" type="button">✕</button>
+</div>
+<div class="modal-body" id="legal-modal-body"></div>
+</div>
+</div>
+<!-- ═══ 脚本 ═══ -->
+<script>
+    const I18N = {"zh-CN": {"meta.title": "CPP2IL - Unity IL2CPP 反编译、C# 代码分析与安全审计", "meta.description": "CPP2IL 面向授权的 Unity IL2CPP 反编译、代码分析与安全审计，涵盖 APK、IPA、WebGL、WASM、ARM64、GameAssembly.dll、libil2cpp.so 和 global-metadata.dat，提供可读 C# 结构重建与兼容性诊断。", "a11y.skip": "跳到主要内容", "nav.aria": "CPP2IL 导航", "nav.homeAria": "CPP2IL 首页", "nav.home": "首页", "nav.workbench": "功能演示", "nav.demo": "演示视频", "nav.capabilities": "支持能力", "nav.qa": "常见问题", "nav.watchDemo": "演示视频", "nav.beta": "内测申请 →", "lang.switcher": "语言切换", "hero.eyebrow": "Unity IL2CPP · 授权应用代码分析", "hero.titlePrefix": "CPP2IL", "hero.titleHighlight": "应用代码分析平台", "hero.lead": "面向授权场景的 Unity IL2CPP 反编译、元数据分析与可读 C# 结构重建，辅助应用安全审计、加固验证和兼容性诊断。", "hero.apply": "申请内测 →", "hero.watch": "观看演示视频", "hero.metaAria": "能力摘要", "hero.meta1Title": "IL2CPP → C#", "hero.meta1Desc": "还原可读类型与方法结构", "hero.meta2Title": "ARM / WebGL", "hero.meta2Desc": "多架构原生包体分析", "hero.meta3Title": "授权分析", "hero.meta3Desc": "仅限合法授权", "hero.visualAria": "CPP2IL 工作台交互演示", "hero.previewVideoTitle": "CPP2IL 平台介绍视频", "wb.liveBadge": "交互演示 · 本地示例数据", "wb.localLabel": "本地演示", "wb.sideProjects": "项目管理", "wb.sideEditor": "Assembly-CSharp", "wb.sideCompliance": "合规声明", "wb.heading": "项目管理", "wb.projectCount": "5 个示例项目", "wb.subheading": "选择项目、筛选 DLL 文件，并查看示例 C# 代码结构。", "wb.resetBtn": "重置", "wb.uploadBtn": "申请体验 →", "wb.statAll": "全部项目", "wb.statDone": "已完成", "wb.statRun": "处理中", "wb.statFail": "失败", "wb.tabProjects": "项目管理", "wb.tabEditor": "Assembly-CSharp", "wb.noticeText": "ⓘ 本地示例数据 — 仅限授权使用，不执行真实分析", "wb.noticeLink": "查看合规准则", "wb.projectListTitle": "项目列表", "wb.searchPlaceholder": "搜索 DLL 文件...", "wb.fileSearchPlaceholder": "搜索文件...", "wb.sortSize": "按大小", "wb.sortName": "按名称", "wb.doneBadge": "已完成", "wb.analyzedBadge": "已分析", "wb.viewBtn": "查看", "wb.emptySearch": "未匹配到符合条件的条目", "demo.aria": "CPP2IL 产品演示", "demo.kicker": "演示视频", "demo.title": "观看 CPP2IL 实际分析流程", "demo.desc": "通过完整操作视频，了解包体导入、元数据自动识别、结构还原与 C# 代码审阅的实际工作流。", "demo.tabFull": "产品完整演示 (8:00)", "demo.tabIntro": "平台功能介绍 (2:30)", "demo.tagsAria": "演示标签", "demo.tag1": "包体上传", "demo.tag2": "元数据提取", "demo.tag3": "结构还原", "demo.tag4": "审计导出", "demo.videoTitle": "CPP2IL 产品演示视频", "capabilities.aria": "CPP2IL 支持能力", "capabilities.kicker": "核心能力", "capabilities.title": "面向 Unity IL2CPP 的代码审计与兼容性分析", "capabilities.desc": "覆盖多平台构建产物与元数据解析，帮助研发与安全团队高效验证代码保护强度、排查兼容性问题并开展合规审计。", "capabilities.card1Title": "IL2CPP 结构分析与 C# 源码还原", "capabilities.card1Desc": "从编译后的 IL2CPP 原生二进制中恢复命名空间、类型、字段、方法签名与贴近 Unity 工程习惯的 C# 结构，用于代码审计与安全自查。", "capabilities.card2Title": "多平台构建包体兼容解析", "capabilities.card2Desc": "支持分析 Android APK、iOS IPA、WebGL WASM、Windows GameAssembly.dll 与 Linux ELF 等多种发布目标的符号与程序集布局。", "capabilities.card3Title": "元数据与代码结构分析", "capabilities.card3Desc": "检查可用元数据、类型与方法信息；AST、控制流和调用关系的分析能力取决于构建产物及实际支持的分析模式。", "spec.col1Title": "支持打包格式", "spec.col1Desc": "Android APK、iOS IPA、Unity WebGL / WASM、Windows PE (GameAssembly.dll)、Linux/Android ELF (libil2cpp.so)、macOS Mach-O。", "spec.col2Title": "指令架构与元数据", "spec.col2Desc": "ARM64 (ARMv8)、ARM32 (ARMv7)、x86 / x64 与 WebAssembly；自动识别多版本 global-metadata.dat 元数据映射。", "spec.col3Title": "典型合规场景", "spec.col3Desc": "自有游戏安全审计、代码混淆与加固验证、跨端兼容性异常排查、授权第三方安全评估与学术研究。", "workflow.aria": "CPP2IL 分析流程", "workflow.kicker": "分析流程", "workflow.title": "从包体到可读 C# 的标准化链路", "workflow.desc": "围绕真实研发与安全审计流程，串联上传、识别、还原与导出四个环节。", "workflow.stepsAria": "分析流程步骤", "workflow.step1Title": "上传授权分析包体", "workflow.step1Desc": "支持 APK、IPA、WASM、PE、ELF、Mach-O 等格式，在隔离沙箱中安全接入。", "workflow.step2Title": "自动识别目标架构", "workflow.step2Desc": "自动匹配 CPU 架构、运行平台与 global-metadata.dat 版本，减少人工配置。", "workflow.step3Title": "重建 AST 与调用关系", "workflow.step3Desc": "恢复程序集树、类型定义、方法控制流与调用链，形成结构化中间表示。", "workflow.step4Title": "在线审阅与导出报告", "workflow.step4Desc": "通过文件树与代码视图在线审阅 C# 还原结果，支持按需导出用于合规审计。", "faq.kicker": "合规与技术答疑", "faq.title": "关于 CPP2IL 的常见问题", "faq.more": "查看完整 FAQ →", "faq.q1": "支持哪些 Unity 发布格式与架构？", "faq.a1": "支持 APK、IPA、WebGL WASM、GameAssembly.dll (PE)、libil2cpp.so (ELF) 及 Mach-O，覆盖 ARM64、ARM32、x86/x64 架构与多版本元数据解析。", "faq.q2": "平台的使用合规边界是什么？", "faq.a2": "本平台仅限用于自有应用安全自查、兼容性排查、代码加固验证及获合法授权的安全研究，严禁用于未授权逆向或侵犯他人知识产权。", "faq.q3": "如何保障上传文件与分析结果隐私？", "faq.a3": "传输全程采用 HTTPS 加密，分析任务运行在独立隔离沙箱中，结果仅对授权账号可见，并支持用户随时删除项目与产物数据。", "cta.title": "申请加入 CPP2IL 内测", "cta.desc": "体验多平台 Unity 包体解析、元数据映射与 C# 代码结构还原，助力合规安全审计与兼容性排查。", "cta.apply": "内测申请 →", "cta.faq": "查看常见问题", "footer.qa": "常见问题", "footer.terms": "服务条款", "footer.privacy": "隐私政策", "footer.copy": "© 2026 CPP2IL. 仅供授权安全研究、兼容性排查与代码审计使用。"}, "en": {"meta.title": "CPP2IL - Décompilateur Unity IL2CPP, analyse de code C# et audit de sécurité", "meta.description": "CPP2IL est une plateforme de décompilation et d'analyse de code Unity IL2CPP destinée à la recherche de sécurité autorisée, à la reconstruction de structures C# et à l'analyse des métadonnées de binaires APK, IPA, WebGL, WASM et natifs.", "a11y.skip": "Aller au contenu principal", "nav.aria": "Navigation CPP2IL", "nav.homeAria": "Accueil CPP2IL", "nav.home": "Accueil", "nav.workbench": "Démo interactive", "nav.demo": "Vidéo de démonstration", "nav.capabilities": "Fonctionnalités", "nav.qa": "FAQ", "nav.watchDemo": "Vidéo de démonstration", "nav.beta": "Rejoindre la bêta →", "lang.switcher": "Sélecteur de langue", "hero.eyebrow": "UNITY IL2CPP · ANALYSE DE CODE AUTORISÉE", "hero.titlePrefix": "CPP2IL", "hero.titleHighlight": "Analyse de code Unity IL2CPP", "hero.lead": "Examinez les artefacts de compilation Unity IL2CPP, les métadonnées et les structures C# reconstruites pour des audits de sécurité autorisés et des diagnostics de compatibilité. Explorez l'exemple interactif ci-dessous.", "hero.apply": "Demander l'accès à la bêta →", "hero.watch": "Regarder la vidéo de démonstration", "hero.metaAria": "Résumé des fonctionnalités", "hero.meta1Title": "IL2CPP → C#", "hero.meta1Desc": "Récupérez des types et des méthodes lisibles", "hero.meta2Title": "ARM / WebGL", "hero.meta2Desc": "Prise en charge des binaires multi-architectures", "hero.meta3Title": "Analyse autorisée", "hero.meta3Desc": "Pour un usage licite uniquement", "hero.visualAria": "Démo interactive de l'atelier CPP2IL", "hero.previewVideoTitle": "Vidéo de présentation de la plateforme CPP2IL", "wb.liveBadge": "Démo interactive · Données d'exemple locales", "wb.localLabel": "Démo locale", "wb.sideProjects": "Projets", "wb.sideEditor": "Assembly-CSharp", "wb.sideCompliance": "Conformité", "wb.heading": "Gestion des projets", "wb.projectCount": "5 projets d'exemple", "wb.subheading": "Sélectionnez un projet, filtrez les DLL et examinez les structures C# d'exemple.", "wb.resetBtn": "Réinitialiser", "wb.uploadBtn": "Demander l'accès →", "wb.statAll": "Tous les projets", "wb.statDone": "Terminé", "wb.statRun": "En cours", "wb.statFail": "Échec", "wb.tabProjects": "Projets", "wb.tabEditor": "Assembly-CSharp", "wb.noticeText": "ⓘ Données d'exemple locales — utilisation autorisée uniquement ; aucune analyse en direct", "wb.noticeLink": "Politique de conformité", "wb.projectListTitle": "Liste des projets", "wb.searchPlaceholder": "Rechercher des fichiers DLL...", "wb.fileSearchPlaceholder": "Rechercher des fichiers...", "wb.sortSize": "Par taille", "wb.sortName": "Par nom", "wb.doneBadge": "Terminé", "wb.analyzedBadge": "Analysé", "wb.viewBtn": "Examiner", "wb.emptySearch": "Aucune entrée correspondante", "demo.aria": "Démo produit CPP2IL", "demo.kicker": "Vidéo de démonstration", "demo.title": "Découvrez le véritable flux d'analyse CPP2IL", "demo.desc": "Découvrez le flux complet, de l'importation du paquet et de la détection des métadonnées à la récupération structurelle et à l'inspection du code C#.", "demo.tabFull": "Démo produit complète (8:00)", "demo.tabIntro": "Présentation de la plateforme (2:30)", "demo.tagsAria": "Étiquettes de démonstration", "demo.tag1": "Importation du paquet", "demo.tag2": "Analyse des métadonnées", "demo.tag3": "Récupération de l'AST", "demo.tag4": "Export d'audit", "demo.videoTitle": "Vidéo de démonstration du produit CPP2IL", "capabilities.aria": "Fonctionnalités de CPP2IL", "capabilities.kicker": "Fonctionnalités", "capabilities.title": "Audit de code Unity IL2CPP et diagnostics de compatibilité", "capabilities.desc": "Couvrant les cibles de compilation multiplateformes et l'analyse des métadonnées pour aider les équipes d'ingénierie et de sécurité à vérifier la solidité des protections, à résoudre les problèmes de compatibilité et à mener des audits conformes.", "capabilities.card1Title": "Analyse structurelle IL2CPP et récupération du C#", "capabilities.card1Desc": "Récupérez les espaces de noms, types, champs, signatures de méthodes et structures C# idiomatiques Unity à partir de binaires IL2CPP compilés, pour un auto-audit de sécurité.", "capabilities.card2Title": "Inspection de paquets multiplateformes", "capabilities.card2Desc": "Analysez les cibles Android APK, iOS IPA, WebGL WASM, Windows GameAssembly.dll et Linux ELF sur plusieurs architectures de processeur.", "capabilities.card3Title": "Métadonnées et structure du code", "capabilities.card3Desc": "Examinez les métadonnées, les types et les méthodes disponibles ; l'AST, le flux de contrôle et les relations d'appel dépendent de la compilation et du mode d'analyse pris en charge.", "spec.col1Title": "Formats de paquets pris en charge", "spec.col1Desc": "Android APK, iOS IPA, Unity WebGL / WASM, Windows PE (GameAssembly.dll), Linux/Android ELF (libil2cpp.so), macOS Mach-O.", "spec.col2Title": "Architectures et métadonnées", "spec.col2Desc": "ARM64 (ARMv8), ARM32 (ARMv7), x86 / x64 et WebAssembly ; résolution automatique des global-metadata.dat multi-versions.", "spec.col3Title": "Cas d'usage conformes", "spec.col3Desc": "Audit de sécurité interne, vérification de la solidité de l'obfuscation, diagnostics de plantage et de compatibilité multiplateformes et recherche autorisée.", "workflow.aria": "Flux d'analyse CPP2IL", "workflow.kicker": "Flux de travail", "workflow.title": "Parcours standardisé du paquet au C# lisible", "workflow.desc": "Quatre étapes claires reliant l'importation, la détection, la reconstruction de l'AST et l'export d'audit.", "workflow.stepsAria": "Étapes du flux d'analyse", "workflow.step1Title": "Importer un paquet autorisé", "workflow.step1Desc": "Importez les cibles APK, IPA, WASM, PE, ELF ou Mach-O dans un bac à sable isolé.", "workflow.step2Title": "Détecter la cible et les métadonnées", "workflow.step2Desc": "Identifiez automatiquement l'architecture du processeur, la plateforme d'exécution et la version de global-metadata.dat.", "workflow.step3Title": "Reconstruire l'AST et le graphe d'appels", "workflow.step3Desc": "Reconstruisez les arbres d'assembly, la disposition des types, le flux de contrôle et les relations d'appel entre méthodes.", "workflow.step4Title": "Examiner et exporter le rapport", "workflow.step4Desc": "Parcourez les fichiers C# récupérés dans l'éditeur web et exportez des rapports pour la vérification de l'audit.", "faq.kicker": "FAQ conformité et technique", "faq.title": "Questions fréquentes", "faq.more": "Voir toute la FAQ →", "faq.q1": "Quels formats de compilation et architectures Unity sont pris en charge ?", "faq.a1": "APK, IPA, WebGL WASM, GameAssembly.dll (PE), libil2cpp.so (ELF) et Mach-O sur ARM64, ARM32, x86/x64, avec prise en charge des métadonnées multi-versions.", "faq.q2": "Quelle est la limite de conformité de CPP2IL ?", "faq.a2": "CPP2IL est strictement limité à l'auto-audit de sécurité interne, au débogage de compatibilité, à la vérification du durcissement et à la recherche légalement autorisée.", "faq.q3": "Comment les binaires importés et les résultats sont-ils protégés ?", "faq.a3": "Tout le trafic utilise le chiffrement HTTPS, l'analyse s'exécute dans des bacs à sable isolés, les résultats sont limités à votre compte et les projets peuvent être supprimés à tout moment.", "cta.title": "Demander l'accès à la bêta CPP2IL", "cta.desc": "Découvrez l'analyse de paquets Unity multiplateformes, le mappage des métadonnées et la récupération des structures C# pour des audits conformes.", "cta.apply": "Rejoindre la bêta →", "cta.faq": "Lire la FAQ", "footer.qa": "FAQ", "footer.terms": "Conditions d'utilisation", "footer.privacy": "Politique de confidentialité", "footer.copy": "© 2026 CPP2IL. Strictement réservé à la recherche de sécurité autorisée, aux diagnostics de compatibilité et à l'audit de code."}};
+    /* ═══ 工作台示例数据（同步最新截图：项目管理 + Assembly-CSharp 源码树） ═══ */
+    const PROJECTS = [
+      {
+        id: "so",
+        name: "libil2cpp.so",
+        meta: "ARM64 ELF · 2026/10/16",
+        arch: "ARM64 / Android",
+        dlls: [
+          { name: "Assembly-CSharp.dll", size: "150.5 KB", bytes: 154112 },
+          { name: "Il2CppDummyDll.dll", size: "4 KB", bytes: 4096 },
+          { name: "Mono.Security.dll", size: "5 KB", bytes: 5120 },
+          { name: "mscorlib.dll", size: "1.82 MB", bytes: 1908408 }
+        ]
+      },
+      {
+        id: "apk",
+        name: "sample-unity-app.apk",
+        meta: "Android APK · 2026/10/18",
+        arch: "ARMv8-A + Metadata",
+        dlls: [
+          { name: "Assembly-CSharp.dll", size: "218.4 KB", bytes: 223641 },
+          { name: "UnityEngine.CoreModule.dll", size: "612.0 KB", bytes: 626688 },
+          { name: "System.Configuration.dll", size: "5.5 KB", bytes: 5632 },
+          { name: "Il2CppDummyDll.dll", size: "4 KB", bytes: 4096 }
+        ]
+      },
+      {
+        id: "win",
+        name: "GameAssembly.dll",
+        meta: "Windows PE x64 · 2026/10/15",
+        arch: "x86_64 / Windows",
+        dlls: [
+          { name: "Assembly-CSharp.dll", size: "342.1 KB", bytes: 350310 },
+          { name: "UnityEngine.UI.dll", size: "290.0 KB", bytes: 296960 },
+          { name: "mscorlib.dll", size: "1.82 MB", bytes: 1908408 }
+        ]
+      }
+    ];
+
+    PROJECTS.push(
+      {id:"web",name:"Sample-WebGL.wasm",meta:"WebAssembly · Exemple",arch:"WebGL",dlls:[{name:"Assembly-CSharp.dll",size:"96 KB",bytes:98304},{name:"UnityEngine.CoreModule.dll",size:"128 KB",bytes:131072}]},
+      {id:"ios",name:"Sample-iOS.ipa",meta:"Mach-O · Exemple",arch:"ARM64 / iOS",dlls:[{name:"Assembly-CSharp.dll",size:"120 KB",bytes:122880},{name:"System.Configuration.dll",size:"8 KB",bytes:8192}]}
+    );
+    PROJECTS[0].dlls.push({name:"System.Configuration.dll",size:"5.5 KB",bytes:5632});
+
+    const CS_FILES = [
+      {
+        name: "ArrayPopupAttribute.cs",
+        ver: "v4",
+        lines: [
+          `<span class="dk-kw">using</span> System;`,
+          `<span class="dk-kw">using</span> UnityEngine;`,
+          ``,
+          `[<span class="dk-attr">AttributeUsage</span>(<span class="dk-type">AttributeTargets</span>.Field)]`,
+          `<span class="dk-kw">public class</span> <span class="dk-type">ArrayPopupAttribute</span> : <span class="dk-type">PropertyAttribute</span>`,
+          `{`,
+          `    <span class="dk-kw">public string</span>[] Options { <span class="dk-kw">get</span>; }`,
+          ``,
+          `    <span class="dk-kw">public</span> <span class="dk-attr">ArrayPopupAttribute</span>(<span class="dk-kw">string</span>[] options)`,
+          `    {`,
+          `        Options = options;`,
+          `    }`,
+          `}`
+        ]
+      },
+      {
+        name: "ControlFlow.cs",
+        ver: "v3",
+        lines: [
+          `<span class="dk-kw">using</span> System;`,
+          `<span class="dk-kw">using</span> UnityEngine;`,
+          ``,
+          `<span class="dk-kw">public class</span> <span class="dk-type">ControlFlow</span> : <span class="dk-type">MonoBehaviour</span>`,
+          `{`,
+          `    <span class="dk-kw">public int</span> <span class="dk-attr">EvaluateState</span>(<span class="dk-kw">int</span> code, <span class="dk-kw">bool</span> isReady)`,
+          `    {`,
+          `        <span class="dk-kw">if</span> (!isReady) <span class="dk-kw">return</span> -1;`,
+          `        <span class="dk-kw">return</span> code &gt; 0 ? code * 2 : 0;`,
+          `    }`,
+          `}`
+        ]
+      },
+      {
+        name: "CharacterConfig.cs",
+        ver: "v2",
+        lines: [
+          `<span class="dk-kw">using</span> UnityEngine;`,
+          ``,
+          `[<span class="dk-attr">CreateAssetMenu</span>(menuName = <span class="dk-str">"Config/Character"</span>)]`,
+          `<span class="dk-kw">public class</span> <span class="dk-type">CharacterConfig</span> : <span class="dk-type">ScriptableObject</span>`,
+          `{`,
+          `    <span class="dk-kw">public string</span> DisplayName = <span class="dk-str">"DefaultUnit"</span>;`,
+          `    <span class="dk-kw">public float</span> MoveSpeed = 5.5f;`,
+          `    <span class="dk-kw">public int</span> MaxHealth = 100;`,
+          `}`
+        ]
+      },
+      {
+        name: "Coroutines.cs",
+        ver: "v1",
+        lines: [
+          `<span class="dk-kw">using</span> System.Collections;`,
+          `<span class="dk-kw">using</span> UnityEngine;`,
+          ``,
+          `<span class="dk-kw">public class</span> <span class="dk-type">Coroutines</span> : <span class="dk-type">MonoBehaviour</span>`,
+          `{`,
+          `    <span class="dk-kw">public</span> <span class="dk-type">IEnumerator</span> <span class="dk-attr">WaitAndLog</span>(<span class="dk-kw">float</span> delay)`,
+          `    {`,
+          `        <span class="dk-kw">yield return new</span> <span class="dk-type">WaitForSeconds</span>(delay);`,
+          `        <span class="dk-type">Debug</span>.<span class="dk-attr">Log</span>(<span class="dk-str">"Diagnostics tick completed."</span>);`,
+          `    }`,
+          `}`
+        ]
+      }
+    ];
+
+    // Each project/assembly has its own local sample; no backend calls.
+    const wb = {lang:'zh-CN',tab:'projects',projectId:'so',assembly:'Assembly-CSharp.dll',search:'',exclude:'',sort:'none',fileSearch:'',activeFile:'ArrayPopupAttribute.cs',marked:new Set()};
+    const $ = id => document.getElementById(id);
+    const tr = (zh,en) => ({"files": "fichiers", "Sample": "Exemple", "Inspect": "Examiner", "Selected ": "Sélectionnés ", "Loaded: ": "Chargé : ", "Project list": "Liste des projets", "Completed": "Terminé", "Select all": "Tout sélectionner", "Search DLL files": "Rechercher des fichiers DLL", "Search DLL files…": "Rechercher des fichiers DLL…", "Exclude matching": "Exclure les correspondances", "Exclude matching…": "Exclure les correspondances…", "By size": "Par taille", "By name": "Par nom", "Clear filters": "Effacer les filtres", "Project: ": "Projet : ", "Sample structure": "Structure d'exemple", "Back": "Retour", "Search files": "Rechercher des fichiers", "Search files…": "Rechercher des fichiers…", "Copy": "Copier", "Download .cs": "Télécharger .cs", "Read-only code · illustrative, not live output": "Code en lecture seule · illustratif, pas une sortie en direct", "Code copied": "Code copié", "Clipboard unavailable; select and copy manually": "Presse-papiers indisponible ; sélectionnez et copiez manuellement"})[wb.lang==='en'?en:zh] || (wb.lang==='en'?en:zh);
+    const esc = s => String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+    const project = () => PROJECTS.find(p=>p.id===wb.projectId)||PROJECTS[0];
+    const assembly = () => project().dlls.find(d=>d.name===wb.assembly)||project().dlls[0];
+    const example = (name,lines) => ({name,ver:'v1',lines:lines.map(esc)});
+    const additional = [example('Inventory.cs',['using System.Collections.Generic;','','public class Inventory','{','    public List<string> Items = new List<string>();','    public void Add(string item) => Items.Add(item);','}']),example('PlayerData.cs',['public class PlayerData','{','    public int Level { get; set; } = 1;','    public int Health { get; set; } = 100;','}']),example('WeaponData.cs',['public class WeaponData','{','    public string Name { get; set; }','    public int Damage { get; set; }','}']),example('Methods.cs',['public static class Methods','{','    public static int Add(int a, int b) => a + b;','}'])];
+    function getFiles(){
+      if(assembly().name==='Assembly-CSharp.dll'){
+        if(project().id==='so') return [...CS_FILES,...additional];
+        const names={apk:['MobileConfig','TouchInput'],win:['DesktopConfig','WindowState'],web:['WebConfig','BrowserState'],ios:['IOSConfig','DeviceState']}[project().id];
+        return names.map((n,i)=>example(n+'.cs',[`public class ${n}`,'{',i===0?`    public string Platform = "${project().arch}";`:'    public bool Ready { get; set; }','}']));
+      }
+      // Explicitly illustrative type stubs, not recovered framework source.
+      const n=assembly().name.replace(/\.dll$/,'').replace(/[^a-zA-Z0-9]/g,'')+'Sample';
+      return [example(n+'.cs',['// Illustrative assembly sample (not recovered source).',`public class ${n}`,'{',`    public string AssemblyName = "${assembly().name}";`,'}'])];
+    }
+    const activeFile=()=>getFiles().find(f=>f.name===wb.activeFile)||getFiles()[0];
+    const empty=()=>`<p class="wb-empty">${esc(t(wb.lang,'wb.emptySearch'))}</p>`;
+    const filteredDLLs=()=>{let ds=project().dlls.filter(d=>d.name.toLowerCase().includes(wb.search.toLowerCase().trim())&&(!wb.exclude.trim()||!d.name.toLowerCase().includes(wb.exclude.toLowerCase().trim())));if(wb.sort==='size')ds.sort((a,b)=>b.bytes-a.bytes);if(wb.sort==='name')ds.sort((a,b)=>a.name.localeCompare(b.name));return ds;};
+    function updateDLLs(){const ds=filteredDLLs();$('dll-count').textContent=ds.length+' '+tr('个文件','files');$('dll-results').innerHTML=ds.length?ds.map(d=>`<article class="wb-dll-row"><div class="dll-heading"><label><input type="checkbox" data-mark="${esc(d.name)}" ${wb.marked.has(d.name)?'checked':''}> <strong>${esc(d.name)}</strong></label><span class="wb-badge-analyzed">${tr('示例','Sample')}</span></div><div class="wb-dll-size">${esc(d.size)}</div><div class="wb-dll-actions"><button class="wb-view-btn" type="button" data-open-ide="${esc(d.name)}">${tr('查看','Inspect')} →</button></div></article>`).join(''):empty();const all=$('dll-all');all.checked=ds.length>0&&ds.every(d=>wb.marked.has(d.name));all.indeterminate=ds.some(d=>wb.marked.has(d.name))&&!all.checked;$('dll-selected').textContent=tr('已选 ','Selected ')+wb.marked.size;}
+    function updateFiles(){const fs=getFiles().filter(f=>f.name.toLowerCase().includes(wb.fileSearch.trim().toLowerCase()));$('file-results').innerHTML=fs.length?fs.map(f=>`<button class="wb-tree-item ${f.name===activeFile().name?'active':''}" type="button" data-cs-file="${esc(f.name)}"><span class="wb-tree-left"><span class="wb-dot-green"></span><span>${esc(f.name)}</span></span></button>`).join(''):empty();$('file-count').textContent=fs.length+' / '+getFiles().length+' '+tr('个文件','files');}
+    function updateCode(){const f=activeFile();$('active-code-name').textContent=f.name;$('code-content').innerHTML=f.lines.map((l,i)=>`<div class="wb-code-line"><span class="wb-ln">${i+1}</span><span class="code-text">${l||' '}</span></div>`).join('');$('code-status').textContent=tr('已载入：','Loaded: ')+f.name;updateFiles();}
+    function renderWb(){
+      document.querySelectorAll('[data-wb-tab]').forEach(el=>{const active=el.dataset.wbTab===wb.tab;el.classList.toggle('active',active);el.setAttribute('aria-pressed',String(active));});
+      const p=project(); const b=$('wb-body');
+      if(wb.tab==='projects'){
+        b.innerHTML=`<div class="wb-split"><div class="wb-projects"><div class="wb-col-head">${tr('项目列表','Project list')} <span class="wb-count-pill">${PROJECTS.length}</span></div><div class="project-scroll">${PROJECTS.map(p=>`<button type="button" class="wb-proj-card ${p.id===wb.projectId?'active':''}" data-proj="${p.id}"><div class="wb-proj-top"><span class="wb-proj-name">${esc(p.name)}</span><span class="wb-badge-done">${tr('已完成','Completed')}</span></div><span class="wb-proj-meta">${esc(p.meta)}</span></button>`).join('')}</div></div><div class="wb-detail"><div class="wb-col-head"><span>DLL ${tr('文件','files')} <label class="select-label"><input type="checkbox" id="dll-all"> ${tr('全选','Select all')}</label></span><span id="dll-count" class="wb-count-pill"></span></div><div class="wb-filter-row"><input type="search" class="wb-search" id="wb-dll-search" aria-label="${tr('搜索 DLL 文件','Search DLL files')}" placeholder="${tr('搜索 DLL 文件…','Search DLL files…')}" value="${esc(wb.search)}"><input type="search" class="wb-search" id="wb-exclude" aria-label="${tr('排除包含','Exclude matching')}" placeholder="${tr('排除包含…','Exclude matching…')}" value="${esc(wb.exclude)}"></div><div class="wb-filter-row"><button type="button" class="wb-sort-btn ${wb.sort==='size'?'active':''}" data-sort="size">↕ ${tr('按大小排序','By size')}</button><button type="button" class="wb-sort-btn ${wb.sort==='name'?'active':''}" data-sort="name">${tr('按名称排序','By name')}</button><button type="button" class="wb-sort-btn" data-clear-filters>${tr('清除筛选','Clear filters')}</button><span class="wb-proj-meta" id="dll-selected"></span></div><div id="dll-results" class="wb-dll-list"></div></div></div>`;
+        updateDLLs();$('wb-dll-search').oninput=e=>{wb.search=e.target.value;updateDLLs();};$('wb-exclude').oninput=e=>{wb.exclude=e.target.value;updateDLLs();};
+        $('dll-all').onchange=e=>{filteredDLLs().forEach(d=>e.target.checked?wb.marked.add(d.name):wb.marked.delete(d.name));updateDLLs();};$('dll-results').onchange=e=>{if(e.target.dataset.mark){e.target.checked?wb.marked.add(e.target.dataset.mark):wb.marked.delete(e.target.dataset.mark);updateDLLs();}};
+      }else{
+        b.innerHTML=`<div class="ide-context"><strong>${tr('项目：','Project: ')}${esc(p.name)}</strong><span>${esc(assembly().name)}</span><span class="wb-badge-done">${tr('示例结构','Sample structure')}</span><button type="button" class="wb-sort-btn" data-wb-tab="projects">← ${tr('返回项目','Back')}</button></div><div class="wb-ide"><div class="wb-tree-pane"><input type="search" id="wb-file-search" class="wb-search" aria-label="${tr('搜索文件','Search files')}" placeholder="${tr('搜索文件…','Search files…')}" value="${esc(wb.fileSearch)}"><div class="wb-tree-list" id="file-results"></div><span class="wb-proj-meta" id="file-count"></span></div><div class="wb-editor-pane"><div class="wb-editor-tabs"><div class="wb-editor-tab"><span class="wb-dot-green"></span><span id="active-code-name"></span></div><button type="button" class="wb-sort-btn" data-copy>${tr('复制','Copy')}</button><button type="button" class="wb-sort-btn" data-download>${tr('下载 .cs','Download .cs')}</button></div><div class="wb-editor-toolbar">${tr('只读代码 · 示例结构，非真实反编译结果','Read-only code · illustrative, not live output')}</div><div class="wb-code-scroll" id="code-content" tabindex="0" aria-label="C# code"></div><div class="code-status" id="code-status" role="status"></div></div></div>`;
+        $('wb-file-search').oninput=e=>{wb.fileSearch=e.target.value;updateFiles();};updateCode();
+      }
+    }
+    function plainCode(){const x=document.createElement('div');return activeFile().lines.map(l=>{x.innerHTML=l;return x.textContent;}).join('\n');}
+    $('workbench').addEventListener('click',async e=>{
+      const btn=e.target.closest('button');if(!btn)return;
+      if(btn.dataset.wbTab){wb.tab=btn.dataset.wbTab;renderWb();return;}
+      if(btn.dataset.proj){Object.assign(wb,{projectId:btn.dataset.proj,assembly:'Assembly-CSharp.dll',search:'',exclude:'',sort:'none',fileSearch:'',activeFile:'',marked:new Set()});renderWb();return;}
+      if(btn.dataset.sort){wb.sort=wb.sort===btn.dataset.sort?'none':btn.dataset.sort;renderWb();return;}
+      if(btn.hasAttribute('data-clear-filters')){Object.assign(wb,{search:'',exclude:'',sort:'none'});renderWb();return;}
+      if(btn.dataset.openIde){Object.assign(wb,{assembly:btn.dataset.openIde,tab:'ide',activeFile:'',fileSearch:''});renderWb();return;}
+      if(btn.dataset.csFile){wb.activeFile=btn.dataset.csFile;updateCode();return;}
+      if(btn.id==='wb-reset-btn'){Object.assign(wb,{tab:'projects',projectId:'so',assembly:'Assembly-CSharp.dll',search:'',exclude:'',sort:'none',fileSearch:'',activeFile:'ArrayPopupAttribute.cs',marked:new Set()});renderWb();return;}
+      if(btn.hasAttribute('data-copy')){try{await navigator.clipboard.writeText(plainCode());if($('code-status'))$('code-status').textContent=tr('已复制代码','Code copied');}catch{if($('code-status'))$('code-status').textContent=tr('无法访问剪贴板，请选中代码手动复制','Clipboard unavailable; select and copy manually');}return;}
+      if(btn.hasAttribute('data-download')){const url=URL.createObjectURL(new Blob([plainCode()],{type:'text/plain;charset=utf-8'}));const a=document.createElement('a');a.href=url;a.download=activeFile().name;a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);}
+    });
+
+    /* ═══ 合规 / 服务条款 / 隐私政策弹窗 ═══ */
+    const LEGAL_DOCS = {
+      "zh-CN": {
+        compliance: {
+          title: "授权使用与合规准则",
+          html: "<p><strong>1. 合法授权前提：</strong>CPP2IL 仅用于您拥有完整知识产权的自有应用代码安全审计、加固效果验证、兼容性排查，或已取得权利人明确书面授权的安全研究活动。</p><p><strong>2. 严禁用途：</strong>禁止使用本平台对未获授权的第三方商业软件进行破解、抄袭、二次打包、绕过安全机制或侵害他人合法权益。</p><p><strong>3. 责任声明：</strong>使用者需对上传文件的合法来源与分析结果的合规使用依法承担相应责任。</p>"
+        },
+        terms: {
+          title: "服务条款摘要",
+          html: "<p>欢迎使用词元（广州）技术研究有限公司提供的 CPP2IL 应用代码分析服务。</p><p>用户注册及提交分析任务即表示承诺遵守《中华人民共和国网络安全法》《著作权法》及相关法律法规，仅将分析能力用于正向研发辅助、安全自查与合法授权测试。</p>"
+        },
+        privacy: {
+          title: "隐私与数据安全政策",
+          html: "<p><strong>1. 数据最小化与隔离：</strong>本首页交互演示使用本地预设样例，不接收或上传用户包体。实际分析服务的数据处理规则请在使用前查阅正式服务政策。</p><p><strong>2. 加密与删除权：</strong>页面内嵌第三方视频播放器加载时或打开内测申请表时将访问相应服务，其个人信息处理适用相关服务政策。</p>"
+        }
+      },
+      en: {
+        compliance: {
+          title: "Authorized Use & Compliance Policy",
+          html: "<p><strong>1. Authorization Required:</strong> CPP2IL is strictly limited to security auditing of your own applications, hardening verification, compatibility diagnostics, or legally authorized research.</p><p><strong>2. Prohibited Conduct:</strong> Unauthorized reverse engineering, copyright infringement, tampering, or bypassing security controls of third-party software is strictly prohibited.</p>"
+        },
+        terms: {
+          title: "Terms of Service Summary",
+          html: "<p>By accessing CPP2IL, you agree to comply with all applicable cybersecurity and intellectual property laws and restrict platform usage to lawful, authorized analysis workflows.</p>"
+        },
+        privacy: {
+          title: "Privacy & Data Protection",
+          html: "<p>This homepage demo uses local sample data and does not upload files. Playing a video or opening the beta form connects to the relevant third-party service. Review the actual platform privacy policy before submitting analysis tasks.</p>"
+        }
+      }
+    };
+
+    const modalEl = document.getElementById("legal-modal");
+    document.addEventListener("click", function(e) {
+      const trigger = e.target.closest("[data-open-modal]");
+      if (trigger && modalEl) {
+        const type = trigger.dataset.openModal;
+        const doc = (LEGAL_DOCS[wb.lang] || LEGAL_DOCS["zh-CN"])[type];
+        if (doc) {
+          document.getElementById("legal-modal-title").textContent = doc.title;
+          document.getElementById("legal-modal-body").innerHTML = doc.html;
+          modalEl.hidden = false;
+        }
+      }
+      if (e.target === modalEl || e.target.closest("#legal-modal-close")) {
+        modalEl.hidden = true;
+      }
+    });
+    document.addEventListener("keydown", function(e) {
+      if (e.key === "Escape" && modalEl && !modalEl.hidden) modalEl.hidden = true;
+    });
+
+    // Native iframe embedding, matching the original landing page.
+    // Keep one active player so changing tabs stops the previous video.
+    function updateVideoEmbeds(lang) {
+      const en = lang === "en";
+      document.querySelectorAll("[data-video-panel]").forEach(panel => {
+        const frame = panel.querySelector("iframe");
+        const src = en ? frame.dataset.enSrc : frame.dataset.zhSrc;
+        if (panel.hidden) {
+          if (frame.hasAttribute("src")) frame.removeAttribute("src");
+        } else if (src && frame.getAttribute("src") !== src) {
+          frame.setAttribute("src", src);
+        }
+        const full = panel.dataset.videoPanel === "demo";
+        const watch = en
+          ? (full ? "https://www.youtube.com/watch?v=UOFBK9RiGUw" : "https://www.youtube.com/watch?v=uleAhjYoUIY")
+          : (full ? "https://www.bilibili.com/video/BV1Rm7W6uEJM/" : "https://www.bilibili.com/video/BV1vm7W6gEjL/");
+        let footer = panel.querySelector(".video-fallback");
+        if (!footer) {
+          footer = document.createElement("div");
+          footer.className = "video-fallback";
+          const link = document.createElement("a");
+          link.target = "_blank";
+          link.rel = "noopener noreferrer";
+          footer.append(link);
+          panel.append(footer);
+        }
+        const link = footer.querySelector("a");
+        link.href = watch;
+        link.textContent = "Regarder sur la plateforme d'origine ↗";
+      });
+    }
+    document.querySelectorAll("[data-video-tab]").forEach(btn => btn.addEventListener("click", () => {
+      document.querySelectorAll("[data-video-tab]").forEach(b => {
+        const active = b === btn;
+        b.classList.toggle("active", active);
+        b.setAttribute("aria-selected", String(active));
+      });
+      document.querySelectorAll("[data-video-panel]").forEach(p => {
+        p.hidden = p.dataset.videoPanel !== btn.dataset.videoTab;
+      });
+      updateVideoEmbeds(wb.lang);
+    }));
+
+    /* ═══ 双语切换逻辑 ═══ */
+    const supportedLangs = ["zh-CN", "en"];
+    function getLangFromUrl() {
+      const lang = new URLSearchParams(window.location.search).get("lang");
+      if (!lang) return null;
+      return /^zh/i.test(lang) ? "zh-CN" : /^en/i.test(lang) ? "en" : null;
+    }
+    function detectUserLang() { return "en"; }
+    function t(lang, key) {
+      return (I18N[lang] && I18N[lang][key]) || I18N["zh-CN"][key] || key;
+    }
+    function setMeta(name, value, attr) {
+      const sel = attr === "property" ? `meta[property="${name}"]` : `meta[name="${name}"]`;
+      const el = document.querySelector(sel);
+      if (el) el.setAttribute("content", value);
+    }
+    function applyLang(lang) {
+      const current = supportedLangs.includes(lang) ? lang : "zh-CN";
+      wb.lang = current;
+      document.documentElement.lang = "fr";
+      document.documentElement.dataset.lang = "fr";
+      document.title = t(current, "meta.title");
+      setMeta("description", t(current, "meta.description"), "name");
+      
+      setMeta("og:title", t(current, "meta.title"), "property");
+      setMeta("og:description", t(current, "meta.description"), "property");
+      setMeta("twitter:title", t(current, "meta.title"), "name");
+      setMeta("twitter:description", t(current, "meta.description"), "name");
+      updateVideoEmbeds(current);
+
+      document.querySelectorAll("[data-i18n]").forEach(el => { el.textContent = t(current, el.dataset.i18n); });
+      document.querySelectorAll("[data-i18n-attr]").forEach(el => {
+        el.dataset.i18nAttr.split(";").forEach(pair => {
+          const parts = pair.split(":");
+          if (parts.length === 2) el.setAttribute(parts[0].trim(), t(current, parts[1].trim()));
+        });
+      });
+      
+      document.querySelectorAll("[data-lang-set]").forEach(btn => {
+        const active = btn.dataset.langSet === current;
+        btn.classList.toggle("active", active);
+        btn.setAttribute("aria-pressed", active ? "true" : "false");
+      });
+      
+      renderWb();
+    }
+
+    
+
+    applyLang(detectUserLang());
+
+    document.querySelectorAll("[data-play-demo]").forEach(btn => {
+      btn.addEventListener("click", function(e) {
+        e.preventDefault();
+        document.getElementById("demo")?.scrollIntoView({ behavior: "smooth", block: "start" });
+      });
+    });
+  
+ document.querySelectorAll("[data-v4-legal]").forEach(b=>b.addEventListener("click",()=>location.href=({"compliance": "/en/legal/acceptable-use/", "terms": "/en/legal/terms/", "privacy": "/en/legal/privacy/"})[b.dataset.v4Legal] || "/en/legal/"));</script>
+<aside class="v4-locale-note"><a href="/en/legal/" lang="en">Legal / English</a></aside></body>
+</html>
