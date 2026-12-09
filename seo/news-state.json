@@ -1,10 +1,102 @@
 {
   "version": 3,
-  "last_generated_at": "2026-12-08T11:54:38.340588+00:00",
+  "last_generated_at": "2026-12-09T12:53:53.200009+00:00",
   "source_errors": [
     "Unity Discussions Latest: HTTP Error 403: Forbidden"
   ],
   "pages": [
+    {
+      "date": "2026-12-09",
+      "path": "/public/news/2026-12-09-unity-il2cpp-reverse-engineering-news.html",
+      "title": "Unity IL2CPP & IL2CPP decompilation News — December 09, 2026",
+      "description": "Curated Unity IL2CPP, IL2CPP decompilation updates for developers and security researchers. 4 relevant releases and technical developments with original sour…",
+      "item_count": 4,
+      "new_item_count": 4,
+      "updated_at": "2026-12-09T12:53:53.200009+00:00",
+      "entries": [
+        {
+          "entry_id": "a1a86f50e2c94e3504a3951b410a1c1c9c77458fb4b72b77a37a5abd251b5d1b",
+          "title": "huangzhuzhu75-bit/game-release-guard — trending GitHub repository",
+          "url": "https://github.com/huangzhuzhu75-bit/game-release-guard",
+          "summary": "Zero-Python 7-8 MB offline CLI & 13-tool MCP for Unity 6, Unreal 5, Godot 4, Cocos & GameMaker. Stop 10-second one-click unpacking & reverse engineering with zero game bloat. GitHub discovery signal: 129 stars, 9 forks, 1 open issues; language Python; last pushed 2026-12-08. Topics: ai-skills, anti-tamper, asset-protection, cocos-creator, game-security, gamemaker, godot, golang, indie-gamedev, mcp.",
+          "source": "GitHub Hot IL2CPP Projects",
+          "source_url": "https://api.github.com/search/repositories?q=il2cpp+in%3Aname%2Cdescription%2Creadme+created%3A%3E%3D2026-08-11+archived%3Afalse+fork%3Afalse+stars%3A%3E%3D2&sort=stars&order=desc&per_page=30",
+          "category": "github-hot-il2cpp",
+          "published": "2026-11-25T08:42:10+00:00",
+          "trust": 8,
+          "source_boost": 19,
+          "topic_terms": [
+            "Unity IL2CPP",
+            "IL2CPP decompilation"
+          ],
+          "matched_terms": [
+            "Unity IL2CPP",
+            "IL2CPP decompilation",
+            "Unity engine releases"
+          ],
+          "score": 49
+        },
+        {
+          "entry_id": "ab2c24c9dfc62fe9b32e6acba1e7028f8e9e9b25e8ac4185c5a627a65b1a317d",
+          "title": "dev/6.1.11305",
+          "url": "https://github.com/Vector35/binaryninja-api/releases/tag/dev%2F6.1.11305",
+          "summary": "Update yasm and scc submodules for ccache fixes",
+          "source": "Binary Ninja API Releases",
+          "source_url": "https://github.com/Vector35/binaryninja-api/releases.atom",
+          "category": "reverse-engineering",
+          "published": "2026-12-09T04:26:35+00:00",
+          "trust": 9,
+          "source_boost": 3,
+          "topic_terms": [
+            "Binary reverse engineering",
+            "Decompiler research"
+          ],
+          "matched_terms": [
+            "Binary reverse engineering",
+            "Decompiler research"
+          ],
+          "score": 22
+        },
+        {
+          "entry_id": "4c60e0671bb6eaa08a534ee4731f19e301729bb50a5ed4d920bcfe7bf5011f94",
+          "title": "dev/6.1.11299: [MCP] Stop every page at 32 KB",
+          "url": "https://github.com/Vector35/binaryninja-api/releases/tag/dev%2F6.1.11299",
+          "summary": "Tools paged by line or row count alone, so long symbol names or strings could produce over 100 KB of output from one call. Every paginated tool now ends a page when the next item would take its text past 32 KB, and sets truncatedBy: \"bytes\" when it does. bn_type_xrefs_from returned every reference in one call. It now takes offset and limit like the other list tools, so its pages also stop at 32 KB.",
+          "source": "Binary Ninja API Releases",
+          "source_url": "https://github.com/Vector35/binaryninja-api/releases.atom",
+          "category": "reverse-engineering",
+          "published": "2026-12-04T21:14:47+00:00",
+          "trust": 9,
+          "source_boost": 3,
+          "topic_terms": [
+            "Binary reverse engineering",
+            "Decompiler research"
+          ],
+          "matched_terms": [
+            "Binary reverse engineering",
+            "Decompiler research"
+          ],
+          "score": 22
+        },
+        {
+          "entry_id": "1b118e6a1a489bfb546d5944e25814a894f45b1f4b145a220f0df6c961a18d1c",
+          "title": "Leveraging Graph Decompositions for Faster Program Analysis and Compiler Optimization",
+          "url": "https://arxiv.org/abs/2612.12706v1",
+          "summary": "Parameterized complexity offers a principled way to tackle computationally hard problems by exploiting structural properties of inputs. This thesis applies this framework to program analysis, formal verification, and compiler optimization, focusing on graph-based representations of programs such as control-flow and call graphs. For program analysis, we leverage structural parameters such as treewidth and treedepth to design fixed-parameter tractable algorithms within the Algebraic Program Analysis (APA) framework. We present an efficient on-demand APA approach that answers multiple source-target queries by combining tree decompositions with centroid decompositions, avoiding the treewidth blowup present in prior work and significantly improving runtime performance. For compiler optimization, we study function merging for binary-size reduction. We introduce a generalized formulation that allows semantics-preserving reordering of branches, enabling more flexible matching between functions. While this generalization makes the problem NP-hard, we analyze it using parameterized complexity and identify key parameters, including branching factor and nesting depth, that govern tractability. In formal verification, we bridge the gap in SAT-based program analysis between theoretically efficient dynamic programming and practically fast conflict-driven clause learning (CDCL). By proving that control-flow graphs of structured programs possess bounded treedepth, we introduce a novel treedepth-guided CDCL algorithm. This hybrid method achieves both practical efficiency and worst-case runtime guarantees that are linear in instance size and exponential only in treedepth. Overall, this thesis demonstrates how exploiting structural parameters enables efficient algorithms across program analysis, verification, and compiler optimization, bridging theory and practical performance improvements.",
+          "source": "arXiv Reverse Engineering Research",
+          "source_url": "https://export.arxiv.org/api/query?search_query=all%3A%22binary%20analysis%22%20OR%20all%3A%22decompilation%22%20OR%20all%3A%22WebAssembly%22%20OR%20all%3A%22program%20analysis%22&start=0&max_results=30&sortBy=submittedDate&sortOrder=descending",
+          "category": "research",
+          "published": "2026-12-08T08:14:19+00:00",
+          "trust": 9,
+          "source_boost": 3,
+          "topic_terms": [],
+          "matched_terms": [
+            "Decompiler research"
+          ],
+          "score": 21
+        }
+      ]
+    },
     {
       "date": "2026-12-08",
       "path": "/public/news/2026-12-08-unity-il2cpp-reverse-engineering-news.html",
