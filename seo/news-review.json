@@ -1,1 +1,33 @@
-{"version":1,"reviews":{}}
+{
+  "reviews": {
+    "08d62b79195c6b8601b8cd4ca0ccdcdeab52587c4262db84bc128a7e3efe0929": {
+      "decision": "approve",
+      "id": "0cd036a75633893a3896a58b4065a43d4bbb531a33e90cc6c2fc3d21604db3b6",
+      "quality": 74,
+      "relevance": 83,
+      "risk": "low"
+    },
+    "851a3e70750b388d42ff565a5a25d4bee682f940b9e8871c21f9e4da9025dc5e": {
+      "decision": "approve",
+      "id": "8399d703228dc42070910d6cf81acb907865631cdd14cb7bc1a0416117d5a5f3",
+      "quality": 85,
+      "relevance": 88,
+      "risk": "low"
+    },
+    "96051665c6a961a4317a7cd8a6c376304e13cbb555586996d0524b51f851bf9a": {
+      "decision": "approve",
+      "id": "ebfa44987630bcdd385c7c822ec7a88d143f27a749ffb3cd18cdb1b77a07157b",
+      "quality": 74,
+      "relevance": 82,
+      "risk": "low"
+    },
+    "ea8298474b15b3284d6bdfc8cf909c225bdb57070d1ad473866e90928cecdb06": {
+      "decision": "reject",
+      "id": "e0fe889d2b4e384cc94c24d6ae1f50dc439fb68b5ce35cd97d457a76e753fa39",
+      "quality": 48,
+      "relevance": 42,
+      "risk": "low"
+    }
+  },
+  "version": 1
+}

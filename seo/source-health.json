@@ -1,599 +1,3084 @@
 {
   "version": 2,
-  "last_checked_at": "2026-12-09T12:53:53.200009+00:00",
+  "last_checked_at": "2026-12-10T14:26:39.182656+00:00",
   "summary": {
-    "configured": 84,
-    "successful": 83,
-    "failed": 1
+    "configured": 384,
+    "successful": 358,
+    "failed": 26,
+    "cooldown": 0
   },
   "sources": {
-    "Unity LTS Releases": {
-      "status": "ok",
-      "item_count": 10,
-      "consecutive_failures": 0,
-      "last_error": "",
-      "last_changed_at": "2026-07-20T06:36:40.636942+00:00"
-    },
     "Unity Beta Releases": {
       "status": "ok",
       "item_count": 10,
       "consecutive_failures": 0,
       "last_error": "",
-      "last_changed_at": "2026-07-20T06:36:40.636942+00:00"
+      "last_changed_at": "2026-07-20T06:36:40.636942+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "Unity LTS Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-07-20T06:36:40.636942+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
     },
     "Unity Alpha Releases": {
       "status": "ok",
       "item_count": 10,
       "consecutive_failures": 0,
       "last_error": "",
-      "last_changed_at": "2026-07-20T06:36:40.636942+00:00"
-    },
-    "Zygisk Il2CppDumper Releases": {
-      "status": "ok",
-      "item_count": 0,
-      "consecutive_failures": 0,
-      "last_error": "",
-      "last_changed_at": "2026-07-24T04:37:48.426658+00:00"
-    },
-    "Il2CppDumper Releases": {
-      "status": "ok",
-      "item_count": 10,
-      "consecutive_failures": 0,
-      "last_error": "",
-      "last_changed_at": "2026-07-20T06:36:40.636942+00:00"
+      "last_changed_at": "2026-07-20T06:36:40.636942+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
     },
     "Unity C# Reference Commits": {
       "status": "ok",
       "item_count": 20,
       "consecutive_failures": 0,
       "last_error": "",
-      "last_changed_at": "2026-07-24T04:37:48.426658+00:00"
-    },
-    "Cpp2IL Development Commits": {
-      "status": "ok",
-      "item_count": 20,
-      "consecutive_failures": 0,
-      "last_error": "",
-      "last_changed_at": "2026-07-20T06:36:40.636942+00:00"
-    },
-    "AssetStudio Releases": {
-      "status": "ok",
-      "item_count": 10,
-      "consecutive_failures": 0,
-      "last_error": "",
-      "last_changed_at": "2026-07-24T04:37:48.426658+00:00"
-    },
-    "Il2CppInspector Releases": {
-      "status": "ok",
-      "item_count": 7,
-      "consecutive_failures": 0,
-      "last_error": "",
-      "last_changed_at": "2026-07-20T06:36:40.636942+00:00"
-    },
-    "Il2CppVersions Commits": {
-      "status": "ok",
-      "item_count": 20,
-      "consecutive_failures": 0,
-      "last_error": "",
-      "last_changed_at": "2026-11-10T08:28:22.137937+00:00"
+      "last_changed_at": "2026-07-24T04:37:48.426658+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
     },
     "Unity Official Blog": {
       "status": "ok",
       "item_count": 50,
       "consecutive_failures": 0,
       "last_error": "",
-      "last_changed_at": "2026-07-20T06:36:40.636942+00:00"
-    },
-    "UABEA Releases": {
-      "status": "ok",
-      "item_count": 9,
-      "consecutive_failures": 0,
-      "last_error": "",
-      "last_changed_at": "2026-07-24T04:37:48.426658+00:00"
-    },
-    "UnityPy Releases": {
-      "status": "ok",
-      "item_count": 0,
-      "consecutive_failures": 0,
-      "last_error": "",
-      "last_changed_at": "2026-07-24T04:37:48.426658+00:00"
-    },
-    "Unity Data Tools Releases": {
-      "status": "ok",
-      "item_count": 10,
-      "consecutive_failures": 0,
-      "last_error": "",
-      "last_changed_at": "2026-07-24T04:37:48.426658+00:00"
-    },
-    "Cpp2IL Releases": {
-      "status": "ok",
-      "item_count": 10,
-      "consecutive_failures": 0,
-      "last_error": "",
-      "last_changed_at": "2026-07-20T06:36:40.636942+00:00"
-    },
-    "AssetRipper Releases": {
-      "status": "ok",
-      "item_count": 10,
-      "consecutive_failures": 0,
-      "last_error": "",
-      "last_changed_at": "2026-07-20T06:36:40.636942+00:00"
-    },
-    "BepInEx Releases": {
-      "status": "ok",
-      "item_count": 10,
-      "consecutive_failures": 0,
-      "last_error": "",
-      "last_changed_at": "2026-07-20T06:36:40.636942+00:00"
-    },
-    "UnityExplorer Releases": {
-      "status": "ok",
-      "item_count": 10,
-      "consecutive_failures": 0,
-      "last_error": "",
-      "last_changed_at": "2026-07-24T04:37:48.426658+00:00"
+      "last_changed_at": "2026-07-20T06:36:40.636942+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
     },
     "MelonLoader Releases": {
       "status": "ok",
       "item_count": 10,
       "consecutive_failures": 0,
       "last_error": "",
-      "last_changed_at": "2026-07-20T06:36:40.636942+00:00"
-    },
-    "MonoMod Releases": {
-      "status": "ok",
-      "item_count": 10,
-      "consecutive_failures": 0,
-      "last_error": "",
-      "last_changed_at": "2026-07-24T04:37:48.426658+00:00"
+      "last_changed_at": "2026-07-20T06:36:40.636942+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
     },
     "Harmony Releases": {
       "status": "ok",
       "item_count": 10,
       "consecutive_failures": 0,
       "last_error": "",
-      "last_changed_at": "2026-07-24T04:37:48.426658+00:00"
+      "last_changed_at": "2026-07-24T04:37:48.426658+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
     },
-    ".NET Blog": {
+    "Unity Data Tools Releases": {
       "status": "ok",
       "item_count": 10,
       "consecutive_failures": 0,
       "last_error": "",
-      "last_changed_at": "2026-07-24T04:37:48.426658+00:00"
+      "last_changed_at": "2026-07-24T04:37:48.426658+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
     },
-    "HarmonyX Releases": {
+    "MonoMod Releases": {
       "status": "ok",
       "item_count": 10,
       "consecutive_failures": 0,
       "last_error": "",
-      "last_changed_at": "2026-07-24T04:37:48.426658+00:00"
-    },
-    "Il2CppInterop Releases": {
-      "status": "ok",
-      "item_count": 10,
-      "consecutive_failures": 0,
-      "last_error": "",
-      "last_changed_at": "2026-07-20T06:36:40.636942+00:00"
-    },
-    "Ghidra Releases": {
-      "status": "ok",
-      "item_count": 10,
-      "consecutive_failures": 0,
-      "last_error": "",
-      "last_changed_at": "2026-07-20T06:36:40.636942+00:00"
-    },
-    "Rizin Releases": {
-      "status": "ok",
-      "item_count": 10,
-      "consecutive_failures": 0,
-      "last_error": "",
-      "last_changed_at": "2026-07-24T04:37:48.426658+00:00"
-    },
-    "Cutter Releases": {
-      "status": "ok",
-      "item_count": 10,
-      "consecutive_failures": 0,
-      "last_error": "",
-      "last_changed_at": "2026-07-24T04:37:48.426658+00:00"
-    },
-    "LIEF Releases": {
-      "status": "ok",
-      "item_count": 10,
-      "consecutive_failures": 0,
-      "last_error": "",
-      "last_changed_at": "2026-07-24T04:37:48.426658+00:00"
-    },
-    ".NET Runtime Releases": {
-      "status": "ok",
-      "item_count": 10,
-      "consecutive_failures": 0,
-      "last_error": "",
-      "last_changed_at": "2026-07-24T04:37:48.426658+00:00"
-    },
-    "radare2 Releases": {
-      "status": "ok",
-      "item_count": 10,
-      "consecutive_failures": 0,
-      "last_error": "",
-      "last_changed_at": "2026-07-24T04:37:48.426658+00:00"
-    },
-    "angr Releases": {
-      "status": "ok",
-      "item_count": 10,
-      "consecutive_failures": 0,
-      "last_error": "",
-      "last_changed_at": "2026-07-24T04:37:48.426658+00:00"
+      "last_changed_at": "2026-07-24T04:37:48.426658+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
     },
     "dnSpyEx Releases": {
       "status": "ok",
       "item_count": 10,
       "consecutive_failures": 0,
       "last_error": "",
-      "last_changed_at": "2026-07-20T06:36:40.636942+00:00"
-    },
-    "Keystone Releases": {
-      "status": "ok",
-      "item_count": 6,
-      "consecutive_failures": 0,
-      "last_error": "",
-      "last_changed_at": "2026-07-24T04:37:48.426658+00:00"
-    },
-    "Frida Tools Releases": {
-      "status": "ok",
-      "item_count": 10,
-      "consecutive_failures": 0,
-      "last_error": "",
-      "last_changed_at": "2026-07-24T04:37:48.426658+00:00"
-    },
-    "Frida Releases": {
-      "status": "ok",
-      "item_count": 10,
-      "consecutive_failures": 0,
-      "last_error": "",
-      "last_changed_at": "2026-07-20T06:36:40.636942+00:00"
-    },
-    "Binary Ninja API Releases": {
-      "status": "ok",
-      "item_count": 10,
-      "consecutive_failures": 0,
-      "last_error": "",
-      "last_changed_at": "2026-07-24T04:37:48.426658+00:00"
-    },
-    "Capstone Releases": {
-      "status": "ok",
-      "item_count": 10,
-      "consecutive_failures": 0,
-      "last_error": "",
-      "last_changed_at": "2026-07-24T04:37:48.426658+00:00"
-    },
-    "Unicorn Releases": {
-      "status": "ok",
-      "item_count": 10,
-      "consecutive_failures": 0,
-      "last_error": "",
-      "last_changed_at": "2026-07-24T04:37:48.426658+00:00"
-    },
-    "RetDec Releases": {
-      "status": "ok",
-      "item_count": 7,
-      "consecutive_failures": 0,
-      "last_error": "",
-      "last_changed_at": "2026-07-24T04:37:48.426658+00:00"
-    },
-    "x64dbg Releases": {
-      "status": "ok",
-      "item_count": 10,
-      "consecutive_failures": 0,
-      "last_error": "",
-      "last_changed_at": "2026-07-24T04:37:48.426658+00:00"
-    },
-    "APKiD Commits": {
-      "status": "ok",
-      "item_count": 20,
-      "consecutive_failures": 0,
-      "last_error": "",
-      "last_changed_at": "2026-07-24T04:37:48.426658+00:00"
+      "last_changed_at": "2026-07-20T06:36:40.636942+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
     },
     "ILSpy Releases": {
       "status": "ok",
       "item_count": 10,
       "consecutive_failures": 0,
       "last_error": "",
-      "last_changed_at": "2026-07-20T06:36:40.636942+00:00"
+      "last_changed_at": "2026-07-20T06:36:40.636942+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
     },
-    "pwntools Releases": {
+    ".NET Blog": {
       "status": "ok",
       "item_count": 10,
       "consecutive_failures": 0,
       "last_error": "",
-      "last_changed_at": "2026-07-24T04:37:48.426658+00:00"
+      "last_changed_at": "2026-07-24T04:37:48.426658+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
     },
-    "reFlutter Releases": {
+    ".NET Runtime Releases": {
       "status": "ok",
       "item_count": 10,
       "consecutive_failures": 0,
       "last_error": "",
-      "last_changed_at": "2026-07-24T04:37:48.426658+00:00"
+      "last_changed_at": "2026-07-24T04:37:48.426658+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
     },
-    "Objection Releases": {
+    "AssetRipper Releases": {
       "status": "ok",
       "item_count": 10,
       "consecutive_failures": 0,
       "last_error": "",
-      "last_changed_at": "2026-07-24T04:37:48.426658+00:00"
+      "last_changed_at": "2026-07-20T06:36:40.636942+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
     },
-    "Apktool Releases": {
+    "radare2 Releases": {
       "status": "ok",
       "item_count": 10,
       "consecutive_failures": 0,
       "last_error": "",
-      "last_changed_at": "2026-07-24T04:37:48.426658+00:00"
+      "last_changed_at": "2026-07-24T04:37:48.426658+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
     },
-    "MobSF Releases": {
+    "Rizin Releases": {
       "status": "ok",
       "item_count": 10,
       "consecutive_failures": 0,
       "last_error": "",
-      "last_changed_at": "2026-07-24T04:37:48.426658+00:00"
+      "last_changed_at": "2026-07-24T04:37:48.426658+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "UnityPy Releases": {
+      "status": "ok",
+      "item_count": 0,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-07-24T04:37:48.426658+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "angr Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-07-24T04:37:48.426658+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "LIEF Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-07-24T04:37:48.426658+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "RetDec Releases": {
+      "status": "ok",
+      "item_count": 7,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-07-24T04:37:48.426658+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "Unicorn Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-07-24T04:37:48.426658+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "Capstone Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-07-24T04:37:48.426658+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "Keystone Releases": {
+      "status": "ok",
+      "item_count": 6,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-07-24T04:37:48.426658+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "x64dbg Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-07-24T04:37:48.426658+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
     },
     "pwndbg Releases": {
       "status": "ok",
       "item_count": 10,
       "consecutive_failures": 0,
       "last_error": "",
-      "last_changed_at": "2026-07-24T04:37:48.426658+00:00"
+      "last_changed_at": "2026-07-24T04:37:48.426658+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
     },
-    "FLOSS Releases": {
+    "pwntools Releases": {
       "status": "ok",
       "item_count": 10,
       "consecutive_failures": 0,
       "last_error": "",
-      "last_changed_at": "2026-07-24T04:37:48.426658+00:00"
+      "last_changed_at": "2026-07-24T04:37:48.426658+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
     },
-    "capa Releases": {
+    "Frida Releases": {
       "status": "ok",
       "item_count": 10,
       "consecutive_failures": 0,
       "last_error": "",
-      "last_changed_at": "2026-07-24T04:37:48.426658+00:00"
+      "last_changed_at": "2026-07-20T06:36:40.636942+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "Binary Ninja API Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-07-24T04:37:48.426658+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "Frida Tools Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-07-24T04:37:48.426658+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "Objection Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-07-24T04:37:48.426658+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
     },
     "JADX Releases": {
       "status": "ok",
       "item_count": 10,
       "consecutive_failures": 0,
       "last_error": "",
-      "last_changed_at": "2026-07-24T04:37:48.426658+00:00"
+      "last_changed_at": "2026-07-24T04:37:48.426658+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
     },
-    "Binaryen Releases": {
+    "Apktool Releases": {
       "status": "ok",
       "item_count": 10,
       "consecutive_failures": 0,
       "last_error": "",
-      "last_changed_at": "2026-07-20T06:36:40.636942+00:00"
+      "last_changed_at": "2026-07-24T04:37:48.426658+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "APKiD Commits": {
+      "status": "ok",
+      "item_count": 20,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-07-24T04:37:48.426658+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "MobSF Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-07-24T04:37:48.426658+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "reFlutter Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-07-24T04:37:48.426658+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "FLOSS Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-07-24T04:37:48.426658+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "capa Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-07-24T04:37:48.426658+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
     },
     "Emscripten Releases": {
       "status": "ok",
       "item_count": 10,
       "consecutive_failures": 0,
       "last_error": "",
-      "last_changed_at": "2026-07-20T06:36:40.636942+00:00"
-    },
-    "Wasmer Releases": {
-      "status": "ok",
-      "item_count": 10,
-      "consecutive_failures": 0,
-      "last_error": "",
-      "last_changed_at": "2026-07-24T04:37:48.426658+00:00"
-    },
-    "Wasmtime Releases": {
-      "status": "ok",
-      "item_count": 10,
-      "consecutive_failures": 0,
-      "last_error": "",
-      "last_changed_at": "2026-07-20T06:36:40.636942+00:00"
-    },
-    "wasm3 Releases": {
-      "status": "ok",
-      "item_count": 9,
-      "consecutive_failures": 0,
-      "last_error": "",
-      "last_changed_at": "2026-09-11T06:04:51.208066+00:00"
-    },
-    "WASI SDK Releases": {
-      "status": "ok",
-      "item_count": 10,
-      "consecutive_failures": 0,
-      "last_error": "",
-      "last_changed_at": "2026-07-24T04:37:48.426658+00:00"
-    },
-    "V8 Blog": {
-      "status": "ok",
-      "item_count": 10,
-      "consecutive_failures": 0,
-      "last_error": "",
-      "last_changed_at": "2026-07-24T04:37:48.426658+00:00"
-    },
-    "Mozilla Hacks": {
-      "status": "ok",
-      "item_count": 20,
-      "consecutive_failures": 0,
-      "last_error": "",
-      "last_changed_at": "2026-10-23T06:04:39.440829+00:00"
-    },
-    "wasm-tools Releases": {
-      "status": "ok",
-      "item_count": 10,
-      "consecutive_failures": 0,
-      "last_error": "",
-      "last_changed_at": "2026-07-24T04:37:48.426658+00:00"
-    },
-    "GitHub Security Blog": {
-      "status": "ok",
-      "item_count": 10,
-      "consecutive_failures": 0,
-      "last_error": "",
-      "last_changed_at": "2026-07-24T04:37:48.426658+00:00"
-    },
-    "Reverse Engineering Stack Exchange": {
-      "status": "ok",
-      "item_count": 30,
-      "consecutive_failures": 0,
-      "last_error": "",
-      "last_changed_at": "2026-07-24T04:37:48.426658+00:00"
+      "last_changed_at": "2026-07-20T06:36:40.636942+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
     },
     "WABT Releases": {
       "status": "ok",
       "item_count": 10,
       "consecutive_failures": 0,
       "last_error": "",
-      "last_changed_at": "2026-07-20T06:36:40.636942+00:00"
+      "last_changed_at": "2026-07-20T06:36:40.636942+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
     },
-    "Chicory Releases": {
+    "Binaryen Releases": {
       "status": "ok",
       "item_count": 10,
       "consecutive_failures": 0,
       "last_error": "",
-      "last_changed_at": "2026-07-24T04:37:48.426658+00:00"
+      "last_changed_at": "2026-07-20T06:36:40.636942+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
     },
-    "wasmi Releases": {
+    "wasm-tools Releases": {
       "status": "ok",
       "item_count": 10,
       "consecutive_failures": 0,
       "last_error": "",
-      "last_changed_at": "2026-07-24T04:37:48.426658+00:00"
+      "last_changed_at": "2026-07-24T04:37:48.426658+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
     },
-    "Google Project Zero": {
+    "WASI SDK Releases": {
       "status": "ok",
       "item_count": 10,
       "consecutive_failures": 0,
       "last_error": "",
-      "last_changed_at": "2026-10-29T07:11:56.055487+00:00"
+      "last_changed_at": "2026-07-24T04:37:48.426658+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
     },
-    "wazero Releases": {
+    "Wasmtime Releases": {
       "status": "ok",
       "item_count": 10,
       "consecutive_failures": 0,
       "last_error": "",
-      "last_changed_at": "2026-07-24T04:37:48.426658+00:00"
+      "last_changed_at": "2026-07-20T06:36:40.636942+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "Wasmer Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-07-24T04:37:48.426658+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
     },
     "WAMR Releases": {
       "status": "ok",
       "item_count": 10,
       "consecutive_failures": 0,
       "last_error": "",
-      "last_changed_at": "2026-07-24T04:37:48.426658+00:00"
+      "last_changed_at": "2026-07-24T04:37:48.426658+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
     },
-    "Trail of Bits Blog": {
+    "wasm3 Releases": {
       "status": "ok",
-      "item_count": 20,
+      "item_count": 9,
       "consecutive_failures": 0,
       "last_error": "",
-      "last_changed_at": "2026-07-24T04:37:48.426658+00:00"
+      "last_changed_at": "2026-09-11T06:04:51.208066+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
     },
-    "arXiv Reverse Engineering Research": {
+    "wasmi Releases": {
       "status": "ok",
-      "item_count": 30,
+      "item_count": 10,
       "consecutive_failures": 0,
       "last_error": "",
-      "last_changed_at": "2026-12-05T09:11:53.827307+00:00"
+      "last_changed_at": "2026-07-24T04:37:48.426658+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
     },
     "WasmEdge Releases": {
       "status": "ok",
       "item_count": 10,
       "consecutive_failures": 0,
       "last_error": "",
-      "last_changed_at": "2026-07-24T04:37:48.426658+00:00"
+      "last_changed_at": "2026-07-24T04:37:48.426658+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "UnityExplorer Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-07-24T04:37:48.426658+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "wazero Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-07-24T04:37:48.426658+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "V8 Blog": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-07-24T04:37:48.426658+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "Mozilla Hacks": {
+      "status": "ok",
+      "item_count": 20,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-10-23T06:04:39.440829+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "Cpp2IL Development Commits": {
+      "status": "ok",
+      "item_count": 20,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-07-20T06:36:40.636942+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "GitHub Security Blog": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-07-24T04:37:48.426658+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "Il2CppDumper Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-07-20T06:36:40.636942+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "Reverse Engineering Stack Exchange": {
+      "status": "ok",
+      "item_count": 30,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-07-24T04:37:48.426658+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "Zygisk Il2CppDumper Releases": {
+      "status": "ok",
+      "item_count": 0,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-07-24T04:37:48.426658+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "Trail of Bits Blog": {
+      "status": "ok",
+      "item_count": 20,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-07-24T04:37:48.426658+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "Il2CppInspector Releases": {
+      "status": "ok",
+      "item_count": 7,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-07-20T06:36:40.636942+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "Google Project Zero": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-10-29T07:11:56.055487+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "Unity-Technologies/Addressables-Sample Releases": {
+      "status": "ok",
+      "item_count": 1,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "Unity-Technologies/EntityComponentSystemSamples Releases": {
+      "status": "ok",
+      "item_count": 0,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "Unity-Technologies/Unity-Robotics-Hub Releases": {
+      "status": "ok",
+      "item_count": 5,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "Unity-Technologies/Unity.Mathematics Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "arXiv Reverse Engineering Research": {
+      "status": "ok",
+      "item_count": 30,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-05T09:11:53.827307+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "Unity-Technologies/UnityRenderStreaming Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "Cysharp/UniTask Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
     },
     "Unity Discussions Latest": {
       "status": "error",
       "item_count": 0,
       "consecutive_failures": 3,
       "last_error": "HTTP Error 403: Forbidden",
-      "last_changed_at": "2026-07-25T04:32:00.184860+00:00"
+      "last_changed_at": "2026-07-25T04:32:00.184860+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "Cysharp/MemoryPack Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "Unity-Technologies/UnityGLTF Releases": {
+      "status": "error",
+      "item_count": 0,
+      "consecutive_failures": 1,
+      "last_error": "HTTP Error 404: Not Found",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "focus-creative-games/luban Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "Tencent/puerts Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "Unity-Technologies/ProjectAuditor Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "esotericsoftware/spine-runtimes Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "dotnet/sdk Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "dotnet/roslyn Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "dotnet/aspnetcore Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "dotnet/diagnostics Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "mono/mono Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "0xd4d/dnlib Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "jbevain/cecil Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "dnSpy/dnSpy Releases": {
+      "status": "ok",
+      "item_count": 1,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "AsmResolver/AsmResolver Releases": {
+      "status": "error",
+      "item_count": 0,
+      "consecutive_failures": 1,
+      "last_error": "HTTP Error 404: Not Found",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "AvaloniaUI/Avalonia Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "Chicory Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-07-24T04:37:48.426658+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "microsoft/WinDbg-Samples Releases": {
+      "status": "ok",
+      "item_count": 0,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "llvm/llvm-project Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "microsoft/ClangSharp Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "microsoft/Detours Releases": {
+      "status": "ok",
+      "item_count": 1,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "google/bloaty Releases": {
+      "status": "ok",
+      "item_count": 2,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "google/binexport Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "google/binnavi Releases": {
+      "status": "ok",
+      "item_count": 3,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "google/syzkaller Releases": {
+      "status": "ok",
+      "item_count": 0,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "google/oss-fuzz Releases": {
+      "status": "ok",
+      "item_count": 0,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "google/AFL Releases": {
+      "status": "ok",
+      "item_count": 4,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "google/fuzztest Releases": {
+      "status": "ok",
+      "item_count": 8,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "AFLplusplus/AFLplusplus Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "trailofbits/manticore Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "trailofbits/mcsema Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "trailofbits/remill Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "trailofbits/pe-parse Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "trailofbits/uthenticode Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "sashs/Ropper Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "JonathanSalwan/ROPgadget Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "nccgroup/TriforceAFL Releases": {
+      "status": "ok",
+      "item_count": 0,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "rizinorg/rz-libdemangle Releases": {
+      "status": "ok",
+      "item_count": 0,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "rizinorg/rz-ghidra Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "radareorg/r2ghidra Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "zyantific/zydis Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "icedland/iced Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "mrexodia/TitanHide Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "hasherezade/pe-sieve Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "hasherezade/pe-bear Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "hasherezade/libpeconv Releases": {
+      "status": "ok",
+      "item_count": 0,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "eliben/pyelftools Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "erocarrera/pefile Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "fox-it/dissect Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "JesusFreke/smali Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "androguard/androguard Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "google/bundletool Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "google/android-classyshark Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "google/dagger Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "google/filament Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "google/oboe Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "google/perfetto Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "google/flatbuffers Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "google/boringssl Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "Genymobile/scrcpy Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "facebook/idb Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "facebook/FBRetainCycleDetector Releases": {
+      "status": "ok",
+      "item_count": 5,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "saurik/ldid Releases": {
+      "status": "error",
+      "item_count": 0,
+      "consecutive_failures": 1,
+      "last_error": "HTTP Error 404: Not Found",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "facebook/hermes Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "UABEA Releases": {
+      "status": "ok",
+      "item_count": 9,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-07-24T04:37:48.426658+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "facebook/fresco Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "apple/swift-driver Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "apple/swift-package-manager Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "WebAssembly/spec Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "WebAssembly/component-model Releases": {
+      "status": "ok",
+      "item_count": 0,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "apple/swift-protobuf Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "WebAssembly/proposals Releases": {
+      "status": "ok",
+      "item_count": 0,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "WebAssembly/design Releases": {
+      "status": "ok",
+      "item_count": 4,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "WebAssembly/threads Releases": {
+      "status": "ok",
+      "item_count": 0,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "WebAssembly/gc Releases": {
+      "status": "ok",
+      "item_count": 0,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "WebAssembly/memory64 Releases": {
+      "status": "ok",
+      "item_count": 0,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "WebAssembly/exception-handling Releases": {
+      "status": "ok",
+      "item_count": 0,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "bytecodealliance/wit-bindgen Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "bytecodealliance/javy Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "bytecodealliance/wasmtime-py Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "bytecodealliance/componentize-py Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "bytecodealliance/cargo-component Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "bytecodealliance/wasm-pkg-tools Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "bytecodealliance/waffle Releases": {
+      "status": "ok",
+      "item_count": 6,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "emscripten-core/emsdk Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "WebAssembly/wasi-libc Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "AssemblyScript/assemblyscript Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "rustwasm/wasm-bindgen Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "wasm-bindgen/wasm-bindgen Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "rustwasm/wasm-pack Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "wasmCloud/wasmCloud Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "fermyon/spin-js-sdk Releases": {
+      "status": "ok",
+      "item_count": 8,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "fermyon/spin Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "web-infra-dev/rspack Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "GoogleChromeLabs/jsvu Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "BepInEx Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-07-20T06:36:40.636942+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "denoland/deno Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "rust-lang/rust Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "nodejs/node Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "rust-lang/cargo Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "ziglang/zig Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "Cpp2IL Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-07-20T06:36:40.636942+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "gcc-mirror/gcc Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "swiftlang/swift Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "swiftlang/llvm-project Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "microsoft/microsoft-pdb Releases": {
+      "status": "ok",
+      "item_count": 0,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "microsoft/DirectXShaderCompiler Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "microsoft/onnxruntime Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "KhronosGroup/SPIRV-Tools Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "GoogleChromeLabs/squoosh Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "KhronosGroup/glslang Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "KhronosGroup/Vulkan-Docs Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "gpuweb/gpuweb Releases": {
+      "status": "ok",
+      "item_count": 1,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "gfx-rs/wgpu Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "google/dawn Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "google/angle Releases": {
+      "status": "ok",
+      "item_count": 0,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "Unity-Technologies/AssetBundles-Browser Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "Android Developers Blog": {
+      "status": "ok",
+      "item_count": 20,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "Ghidra Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-07-20T06:36:40.636942+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "Rust Blog": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "Apple Developer News": {
+      "status": "ok",
+      "item_count": 147,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "Bytecode Alliance Blog": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "Unity-Technologies/Graphics Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "Mozilla Standards": {
+      "status": "ok",
+      "item_count": 21,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "AssetStudio Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-07-24T04:37:48.426658+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "Chrome Developers": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "Microsoft Visual Studio Blog": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "Microsoft C++ Blog": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "WebKit Blog": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "Cloudflare Blog": {
+      "status": "ok",
+      "item_count": 20,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "apple/swift Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "Microsoft Security Blog": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "Google Research Blog": {
+      "status": "ok",
+      "item_count": 100,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "Cutter Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-07-24T04:37:48.426658+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "SANS ISC": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "Google Security Blog": {
+      "status": "ok",
+      "item_count": 25,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "LLVM Blog": {
+      "status": "error",
+      "item_count": 0,
+      "consecutive_failures": 1,
+      "last_error": "HTTP Error 404: Not Found",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "KhronosGroup/SPIRV-Cross Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "PortSwigger Research": {
+      "status": "ok",
+      "item_count": 40,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "Stack Overflow Unity": {
+      "status": "ok",
+      "item_count": 30,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "Binary Ninja Blog": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "DEV Unity": {
+      "status": "ok",
+      "item_count": 12,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "DEV WebAssembly": {
+      "status": "ok",
+      "item_count": 12,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "Qiita Unity": {
+      "status": "ok",
+      "item_count": 4,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "Qiita WebAssembly": {
+      "status": "ok",
+      "item_count": 4,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "Unity Japan Blog": {
+      "status": "ok",
+      "item_count": 50,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "Zenn Unity": {
+      "status": "ok",
+      "item_count": 20,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "Zenn WebAssembly": {
+      "status": "ok",
+      "item_count": 20,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "shader-slang/slang Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "Stack Overflow WebAssembly": {
+      "status": "ok",
+      "item_count": 30,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "Quarkslab Blog": {
+      "status": "ok",
+      "item_count": 15,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "Habr Programming": {
+      "status": "ok",
+      "item_count": 40,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "Il2CppInterop Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-07-20T06:36:40.636942+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "Unity-Technologies/UnityWebRTC Releases": {
+      "status": "error",
+      "item_count": 0,
+      "consecutive_failures": 1,
+      "last_error": "HTTP Error 404: Not Found",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "OpenNET": {
+      "status": "ok",
+      "item_count": 40,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "focus-creative-games/hybridclr Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "Habr Information Security": {
+      "status": "ok",
+      "item_count": 40,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "Stack Overflow IL2CPP": {
+      "status": "ok",
+      "item_count": 30,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "InfoQ Chinese": {
+      "status": "ok",
+      "item_count": 20,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "HarmonyX Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-07-24T04:37:48.426658+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "Genbeta": {
+      "status": "ok",
+      "item_count": 16,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "Phoronix": {
+      "status": "ok",
+      "item_count": 32,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "Xataka": {
+      "status": "ok",
+      "item_count": 30,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "W3C News": {
+      "status": "ok",
+      "item_count": 25,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "Golem": {
+      "status": "ok",
+      "item_count": 40,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "arXiv Software Engineering": {
+      "status": "ok",
+      "item_count": 35,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "Habr Reverse Engineering": {
+      "status": "error",
+      "item_count": 0,
+      "consecutive_failures": 1,
+      "last_error": "HTTP Error 404: Not Found",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "NCC Group Research": {
+      "status": "error",
+      "item_count": 0,
+      "consecutive_failures": 1,
+      "last_error": "Feed returned HTML instead of XML: https://research.nccgroup.com/feed/",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "LWN": {
+      "status": "ok",
+      "item_count": 15,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "arXiv Cryptography and Security": {
+      "status": "ok",
+      "item_count": 63,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "rust-lang/rust-analyzer Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "dev il2cpp": {
+      "status": "ok",
+      "item_count": 5,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "dev csharp": {
+      "status": "ok",
+      "item_count": 12,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "LinuxFr": {
+      "status": "ok",
+      "item_count": 15,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "dev android": {
+      "status": "ok",
+      "item_count": 12,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "Heise Developer": {
+      "status": "ok",
+      "item_count": 20,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "Il2CppVersions Commits": {
+      "status": "ok",
+      "item_count": 20,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-11-10T08:28:22.137937+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "microsoft/CsWin32 Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "Diolinux": {
+      "status": "ok",
+      "item_count": 100,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "dev reverseengineering": {
+      "status": "ok",
+      "item_count": 12,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "dev cybersecurity": {
+      "status": "ok",
+      "item_count": 12,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "dev gamedev": {
+      "status": "ok",
+      "item_count": 12,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "dev dotnet": {
+      "status": "ok",
+      "item_count": 12,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "qiita il2cpp": {
+      "status": "ok",
+      "item_count": 4,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "dev ios": {
+      "status": "ok",
+      "item_count": 12,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "qiita csharp": {
+      "status": "ok",
+      "item_count": 4,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "qiita dotnet": {
+      "status": "ok",
+      "item_count": 4,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "qiita webgl": {
+      "status": "ok",
+      "item_count": 4,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "dev llvm": {
+      "status": "ok",
+      "item_count": 12,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "qiita android": {
+      "status": "ok",
+      "item_count": 4,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "dev compiler": {
+      "status": "ok",
+      "item_count": 12,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "Developpez": {
+      "status": "ok",
+      "item_count": 20,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "qiita ios": {
+      "status": "ok",
+      "item_count": 4,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "dev rust": {
+      "status": "ok",
+      "item_count": 12,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "qiita llvm": {
+      "status": "ok",
+      "item_count": 4,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "OSChina News": {
+      "status": "ok",
+      "item_count": 50,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "dev wasm": {
+      "status": "ok",
+      "item_count": 12,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "qiita リバースエンジニアリング": {
+      "status": "ok",
+      "item_count": 4,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "dev webgl": {
+      "status": "ok",
+      "item_count": 12,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "qiita wasm": {
+      "status": "ok",
+      "item_count": 4,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "dev vulkan": {
+      "status": "ok",
+      "item_count": 12,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "zenn il2cpp": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "qiita ghidra": {
+      "status": "ok",
+      "item_count": 4,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "dev debugging": {
+      "status": "ok",
+      "item_count": 12,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "dev performance": {
+      "status": "ok",
+      "item_count": 12,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "qiita frida": {
+      "status": "ok",
+      "item_count": 4,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "qiita rust": {
+      "status": "ok",
+      "item_count": 4,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "stack c%23": {
+      "status": "ok",
+      "item_count": 30,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "zenn csharp": {
+      "status": "ok",
+      "item_count": 20,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "arXiv Programming Languages": {
+      "status": "error",
+      "item_count": 0,
+      "consecutive_failures": 1,
+      "last_error": "HTTP Error 403: Forbidden",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "stack .net": {
+      "status": "ok",
+      "item_count": 30,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "zenn llvm": {
+      "status": "ok",
+      "item_count": 20,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "stack android": {
+      "status": "ok",
+      "item_count": 30,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "CNBlogs Site": {
+      "status": "ok",
+      "item_count": 20,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "zenn wasm": {
+      "status": "ok",
+      "item_count": 20,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "zenn webgl": {
+      "status": "ok",
+      "item_count": 20,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "stack ghidra": {
+      "status": "ok",
+      "item_count": 30,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "stack llvm": {
+      "status": "ok",
+      "item_count": 30,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "zenn android": {
+      "status": "ok",
+      "item_count": 20,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "zenn rust": {
+      "status": "ok",
+      "item_count": 20,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "stack assembly": {
+      "status": "ok",
+      "item_count": 30,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "stack arm64": {
+      "status": "ok",
+      "item_count": 30,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "Khronos News": {
+      "status": "error",
+      "item_count": 0,
+      "consecutive_failures": 1,
+      "last_error": "Feed returned HTML instead of XML: https://www.khronos.org/news/rss/",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "Stack Overflow Russian": {
+      "status": "ok",
+      "item_count": 30,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "zenn ios": {
+      "status": "ok",
+      "item_count": 20,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "stack reverse-engineering": {
+      "status": "ok",
+      "item_count": 30,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "Stack Overflow Portuguese": {
+      "status": "ok",
+      "item_count": 30,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "Microsoft DevBlogs .NET MAUI": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "Stack Overflow Spanish": {
+      "status": "ok",
+      "item_count": 30,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "stack webgl": {
+      "status": "ok",
+      "item_count": 30,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "Microsoft Azure SDK Blog": {
+      "status": "ok",
+      "item_count": 25,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "zenn ghidra": {
+      "status": "ok",
+      "item_count": 17,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "zenn dotnet": {
+      "status": "ok",
+      "item_count": 20,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "Google Open Source Blog": {
+      "status": "ok",
+      "item_count": 25,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "Mozilla Security Blog": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "Chromium Blog": {
+      "status": "ok",
+      "item_count": 25,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "zenn frida": {
+      "status": "ok",
+      "item_count": 6,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "Mozilla Performance": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "Rust Inside Blog": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "Swift Blog": {
+      "status": "error",
+      "item_count": 0,
+      "consecutive_failures": 1,
+      "last_error": "not well-formed (invalid token): line 1, column 0",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "Kotlin Blog": {
+      "status": "ok",
+      "item_count": 12,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "JetBrains .NET Blog": {
+      "status": "ok",
+      "item_count": 12,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "Go Blog": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "JetBrains CLion": {
+      "status": "ok",
+      "item_count": 12,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "Habr Unity": {
+      "status": "ok",
+      "item_count": 40,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "Google Testing Blog": {
+      "status": "ok",
+      "item_count": 25,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "Chromium Releases": {
+      "status": "ok",
+      "item_count": 25,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "Habr Game Development": {
+      "status": "ok",
+      "item_count": 40,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "Unity-Technologies/ml-agents Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "Unity-Technologies/com.unity.netcode.gameobjects Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "stack frida": {
+      "status": "ok",
+      "item_count": 30,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "Unity-Technologies/arfoundation-samples Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "stack debugging": {
+      "status": "ok",
+      "item_count": 30,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "Stack Overflow Japanese": {
+      "status": "error",
+      "item_count": 0,
+      "consecutive_failures": 1,
+      "last_error": "HTTP Error 404: Not Found",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "Habr .NET": {
+      "status": "ok",
+      "item_count": 40,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "Unity-Technologies/NavMeshComponents Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "Habr C++": {
+      "status": "ok",
+      "item_count": 40,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "Microsoft Developer Blog": {
+      "status": "error",
+      "item_count": 0,
+      "consecutive_failures": 1,
+      "last_error": "HTTP Error 404: Not Found",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "Cysharp/MessagePipe Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "dotnet/source-build Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "stack vulkan": {
+      "status": "ok",
+      "item_count": 30,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "stack ios": {
+      "status": "ok",
+      "item_count": 30,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "microsoft/winget-cli Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "arXiv Systems": {
+      "status": "error",
+      "item_count": 0,
+      "consecutive_failures": 1,
+      "last_error": "HTTP Error 403: Forbidden",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "arXiv Architecture": {
+      "status": "error",
+      "item_count": 0,
+      "consecutive_failures": 1,
+      "last_error": "HTTP Error 403: Forbidden",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "Stack Overflow ja c#": {
+      "status": "ok",
+      "item_count": 30,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "google/googletest Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "Stack Overflow ja android": {
+      "status": "ok",
+      "item_count": 30,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "microsoft/vcpkg Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "Stack Overflow ja ios": {
+      "status": "ok",
+      "item_count": 30,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "Stack Overflow ja webgl": {
+      "status": "ok",
+      "item_count": 5,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "Stack Overflow ja .net": {
+      "status": "ok",
+      "item_count": 30,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "Stack Overflow ja webassembly": {
+      "status": "ok",
+      "item_count": 5,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "Stack Overflow ru c#": {
+      "status": "ok",
+      "item_count": 30,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "Stack Overflow ru android": {
+      "status": "ok",
+      "item_count": 30,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "Stack Overflow ru webassembly": {
+      "status": "ok",
+      "item_count": 18,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "Stack Overflow ru ios": {
+      "status": "ok",
+      "item_count": 30,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "Stack Overflow ru .net": {
+      "status": "ok",
+      "item_count": 30,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "dotnet/efcore Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "Cysharp/MagicOnion Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "Stack Overflow es c#": {
+      "status": "ok",
+      "item_count": 30,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "Stack Overflow ru webgl": {
+      "status": "ok",
+      "item_count": 30,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "Stack Overflow es android": {
+      "status": "ok",
+      "item_count": 30,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "Unity-Technologies/NativeRenderingPlugin Releases": {
+      "status": "ok",
+      "item_count": 4,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "dotnet/corert Releases": {
+      "status": "ok",
+      "item_count": 1,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "Cysharp/ZString Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "mono/CppSharp Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "arXiv Performance": {
+      "status": "error",
+      "item_count": 0,
+      "consecutive_failures": 1,
+      "last_error": "HTTP Error 403: Forbidden",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "Unity-Technologies/FPSSample Releases": {
+      "status": "ok",
+      "item_count": 1,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "microsoft/TypeScript Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "Cysharp/R3 Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "Stack Overflow es webassembly": {
+      "status": "error",
+      "item_count": 0,
+      "consecutive_failures": 1,
+      "last_error": "HTTP Error 429: Too Many Requests",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "Stack Overflow es webgl": {
+      "status": "error",
+      "item_count": 0,
+      "consecutive_failures": 1,
+      "last_error": "HTTP Error 429: Too Many Requests",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "Stack Overflow pt c#": {
+      "status": "error",
+      "item_count": 0,
+      "consecutive_failures": 1,
+      "last_error": "HTTP Error 429: Too Many Requests",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "Stack Overflow pt android": {
+      "status": "error",
+      "item_count": 0,
+      "consecutive_failures": 1,
+      "last_error": "HTTP Error 429: Too Many Requests",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "google/benchmark Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "google/re2 Releases": {
+      "status": "ok",
+      "item_count": 10,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "stack compiler-construction": {
+      "status": "ok",
+      "item_count": 30,
+      "consecutive_failures": 0,
+      "last_error": "",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "Stack Overflow es ios": {
+      "status": "error",
+      "item_count": 0,
+      "consecutive_failures": 1,
+      "last_error": "HTTP Error 429: Too Many Requests",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "Stack Overflow es .net": {
+      "status": "error",
+      "item_count": 0,
+      "consecutive_failures": 1,
+      "last_error": "HTTP Error 429: Too Many Requests",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "Stack Overflow pt ios": {
+      "status": "error",
+      "item_count": 0,
+      "consecutive_failures": 1,
+      "last_error": "HTTP Error 429: Too Many Requests",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "Stack Overflow pt webgl": {
+      "status": "error",
+      "item_count": 0,
+      "consecutive_failures": 1,
+      "last_error": "HTTP Error 429: Too Many Requests",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "Stack Overflow pt webassembly": {
+      "status": "error",
+      "item_count": 0,
+      "consecutive_failures": 1,
+      "last_error": "HTTP Error 429: Too Many Requests",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
+    },
+    "Stack Overflow pt .net": {
+      "status": "error",
+      "item_count": 0,
+      "consecutive_failures": 1,
+      "last_error": "HTTP Error 429: Too Many Requests",
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
     },
     "GitHub Hot IL2CPP Projects": {
       "status": "ok",
       "item_count": 30,
       "consecutive_failures": 0,
       "last_error": "",
-      "last_changed_at": "2026-07-24T04:37:48.426658+00:00"
+      "last_changed_at": "2026-07-24T04:37:48.426658+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
     },
     "GitHub Hot Unity Reverse Engineering": {
       "status": "ok",
       "item_count": 0,
       "consecutive_failures": 0,
       "last_error": "",
-      "last_changed_at": "2026-11-25T09:54:07.993998+00:00"
+      "last_changed_at": "2026-11-25T09:54:07.993998+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
     },
     "GitHub Hot Android Reverse Engineering": {
       "status": "ok",
       "item_count": 13,
       "consecutive_failures": 0,
       "last_error": "",
-      "last_changed_at": "2026-12-08T11:54:38.340588+00:00"
+      "last_changed_at": "2026-12-08T11:54:38.340588+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
     },
     "GitHub Hot iOS Reverse Engineering": {
       "status": "ok",
-      "item_count": 11,
+      "item_count": 12,
       "consecutive_failures": 0,
       "last_error": "",
-      "last_changed_at": "2026-12-05T09:11:53.827307+00:00"
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
     },
     "GitHub Hot Ghidra Extensions": {
       "status": "ok",
       "item_count": 30,
       "consecutive_failures": 0,
       "last_error": "",
-      "last_changed_at": "2026-07-24T04:37:48.426658+00:00"
+      "last_changed_at": "2026-07-24T04:37:48.426658+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
     },
     "GitHub Hot Frida Tools": {
       "status": "ok",
       "item_count": 30,
       "consecutive_failures": 0,
       "last_error": "",
-      "last_changed_at": "2026-07-24T04:37:48.426658+00:00"
+      "last_changed_at": "2026-07-24T04:37:48.426658+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
     },
     "GitHub Hot Decompilers": {
       "status": "ok",
       "item_count": 30,
       "consecutive_failures": 0,
       "last_error": "",
-      "last_changed_at": "2026-07-24T04:37:48.426658+00:00"
+      "last_changed_at": "2026-07-24T04:37:48.426658+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
     },
     "GitHub Hot Binary Analysis": {
       "status": "ok",
       "item_count": 30,
       "consecutive_failures": 0,
       "last_error": "",
-      "last_changed_at": "2026-07-24T04:37:48.426658+00:00"
+      "last_changed_at": "2026-07-24T04:37:48.426658+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
     },
     "GitHub Hot WebAssembly Tools": {
       "status": "ok",
       "item_count": 30,
       "consecutive_failures": 0,
       "last_error": "",
-      "last_changed_at": "2026-07-24T04:37:48.426658+00:00"
+      "last_changed_at": "2026-07-24T04:37:48.426658+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
     },
     "GitHub Hot Program Analysis": {
       "status": "ok",
       "item_count": 25,
       "consecutive_failures": 0,
       "last_error": "",
-      "last_changed_at": "2026-07-24T04:37:48.426658+00:00"
+      "last_changed_at": "2026-07-24T04:37:48.426658+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
     },
     "Hacker News Technical Top Stories": {
       "status": "ok",
-      "item_count": 89,
+      "item_count": 86,
       "consecutive_failures": 0,
       "last_error": "",
-      "last_changed_at": "2026-12-08T11:54:38.340588+00:00"
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
     },
     "Show HN Reverse Engineering Tools": {
       "status": "ok",
-      "item_count": 65,
+      "item_count": 63,
       "consecutive_failures": 0,
       "last_error": "",
-      "last_changed_at": "2026-12-09T12:53:53.200009+00:00"
+      "last_changed_at": "2026-12-10T14:26:39.182656+00:00",
+      "last_attempt_at": "2026-12-10T14:26:39.182656+00:00"
     }
   }
 }
