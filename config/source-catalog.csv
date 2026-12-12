@@ -77,9 +77,9 @@ Unity-Technologies/Unity-Robotics-Hub Releases,RSS/Atom,unity-tools,en,True,http
 Unity-Technologies/Graphics Releases,RSS/Atom,unity-tools,en,True,https://github.com/Unity-Technologies/Graphics/releases.atom,ok,2026-12-10T14:26:39.182656+00:00
 Unity-Technologies/EntityComponentSystemSamples Releases,RSS/Atom,unity-tools,en,True,https://github.com/Unity-Technologies/EntityComponentSystemSamples/releases.atom,ok,2026-12-10T14:26:39.182656+00:00
 Unity-Technologies/Unity.Mathematics Releases,RSS/Atom,unity-tools,en,True,https://github.com/Unity-Technologies/Unity.Mathematics/releases.atom,ok,2026-12-10T14:26:39.182656+00:00
-Unity-Technologies/UnityGLTF Releases,RSS/Atom,unity-tools,en,True,https://github.com/Unity-Technologies/UnityGLTF/releases.atom,error,2026-12-11T09:13:52.718053+00:00
+Unity-Technologies/UnityGLTF Releases,RSS/Atom,unity-tools,en,True,https://github.com/Unity-Technologies/UnityGLTF/releases.atom,error,2026-12-12T05:52:25.544805+00:00
 Unity-Technologies/UnityRenderStreaming Releases,RSS/Atom,unity-tools,en,True,https://github.com/Unity-Technologies/UnityRenderStreaming/releases.atom,ok,2026-12-10T14:26:39.182656+00:00
-Unity-Technologies/UnityWebRTC Releases,RSS/Atom,unity-tools,en,True,https://github.com/Unity-Technologies/UnityWebRTC/releases.atom,error,2026-12-11T09:13:52.718053+00:00
+Unity-Technologies/UnityWebRTC Releases,RSS/Atom,unity-tools,en,True,https://github.com/Unity-Technologies/UnityWebRTC/releases.atom,error,2026-12-12T05:52:25.544805+00:00
 Cysharp/UniTask Releases,RSS/Atom,unity-tools,en,True,https://github.com/Cysharp/UniTask/releases.atom,ok,2026-12-10T14:26:39.182656+00:00
 Cysharp/MemoryPack Releases,RSS/Atom,unity-tools,en,True,https://github.com/Cysharp/MemoryPack/releases.atom,ok,2026-12-10T14:26:39.182656+00:00
 focus-creative-games/hybridclr Releases,RSS/Atom,unity-tools,en,True,https://github.com/focus-creative-games/hybridclr/releases.atom,ok,2026-12-10T14:26:39.182656+00:00
@@ -93,7 +93,7 @@ dotnet/aspnetcore Releases,RSS/Atom,dotnet-tools,en,True,https://github.com/dotn
 dotnet/diagnostics Releases,RSS/Atom,dotnet-tools,en,True,https://github.com/dotnet/diagnostics/releases.atom,ok,2026-12-10T14:26:39.182656+00:00
 mono/mono Releases,RSS/Atom,dotnet-tools,en,True,https://github.com/mono/mono/releases.atom,ok,2026-12-10T14:26:39.182656+00:00
 0xd4d/dnlib Releases,RSS/Atom,dotnet-tools,en,True,https://github.com/0xd4d/dnlib/releases.atom,ok,2026-12-10T14:26:39.182656+00:00
-AsmResolver/AsmResolver Releases,RSS/Atom,dotnet-tools,en,True,https://github.com/AsmResolver/AsmResolver/releases.atom,error,2026-12-11T09:13:52.718053+00:00
+AsmResolver/AsmResolver Releases,RSS/Atom,dotnet-tools,en,True,https://github.com/AsmResolver/AsmResolver/releases.atom,error,2026-12-12T05:52:25.544805+00:00
 jbevain/cecil Releases,RSS/Atom,dotnet-tools,en,True,https://github.com/jbevain/cecil/releases.atom,ok,2026-12-10T14:26:39.182656+00:00
 dnSpy/dnSpy Releases,RSS/Atom,dotnet-tools,en,True,https://github.com/dnSpy/dnSpy/releases.atom,ok,2026-12-10T14:26:39.182656+00:00
 AvaloniaUI/Avalonia Releases,RSS/Atom,dotnet-tools,en,True,https://github.com/AvaloniaUI/Avalonia/releases.atom,ok,2026-12-10T14:26:39.182656+00:00
@@ -141,7 +141,7 @@ google/flatbuffers Releases,RSS/Atom,mobile-tools,en,True,https://github.com/goo
 google/perfetto Releases,RSS/Atom,mobile-tools,en,True,https://github.com/google/perfetto/releases.atom,ok,2026-12-10T14:26:39.182656+00:00
 google/boringssl Releases,RSS/Atom,mobile-tools,en,True,https://github.com/google/boringssl/releases.atom,ok,2026-12-10T14:26:39.182656+00:00
 Genymobile/scrcpy Releases,RSS/Atom,mobile-tools,en,True,https://github.com/Genymobile/scrcpy/releases.atom,ok,2026-12-10T14:26:39.182656+00:00
-saurik/ldid Releases,RSS/Atom,mobile-tools,en,True,https://github.com/saurik/ldid/releases.atom,error,2026-12-11T09:13:52.718053+00:00
+saurik/ldid Releases,RSS/Atom,mobile-tools,en,True,https://github.com/saurik/ldid/releases.atom,error,2026-12-12T05:52:25.544805+00:00
 facebook/idb Releases,RSS/Atom,mobile-tools,en,True,https://github.com/facebook/idb/releases.atom,ok,2026-12-10T14:26:39.182656+00:00
 facebook/FBRetainCycleDetector Releases,RSS/Atom,mobile-tools,en,True,https://github.com/facebook/FBRetainCycleDetector/releases.atom,ok,2026-12-10T14:26:39.182656+00:00
 facebook/hermes Releases,RSS/Atom,mobile-tools,en,True,https://github.com/facebook/hermes/releases.atom,ok,2026-12-10T14:26:39.182656+00:00
@@ -199,8 +199,8 @@ google/dawn Releases,RSS/Atom,compiler-tools,en,True,https://github.com/google/d
 google/angle Releases,RSS/Atom,compiler-tools,en,True,https://github.com/google/angle/releases.atom,ok,2026-12-10T14:26:39.182656+00:00
 shader-slang/slang Releases,RSS/Atom,compiler-tools,en,True,https://github.com/shader-slang/slang/releases.atom,ok,2026-12-10T14:26:39.182656+00:00
 Android Developers Blog,RSS/Atom,mobile-official,en,True,https://android-developers.googleblog.com/feeds/posts/default?alt=rss,ok,2026-12-10T14:26:39.182656+00:00
-Apple Developer News,RSS/Atom,mobile-official,en,True,https://developer.apple.com/news/rss/news.rss,ok,2026-12-10T14:26:39.182656+00:00
-LLVM Blog,RSS/Atom,compiler-official,en,True,https://blog.llvm.org/feed.xml,error,2026-12-11T09:13:52.718053+00:00
+Apple Developer News,RSS/Atom,mobile-official,en,True,https://developer.apple.com/news/rss/news.rss,ok,2026-12-12T05:52:25.544805+00:00
+LLVM Blog,RSS/Atom,compiler-official,en,True,https://blog.llvm.org/feed.xml,error,2026-12-12T05:52:25.544805+00:00
 Rust Blog,RSS/Atom,compiler-official,en,True,https://blog.rust-lang.org/feed.xml,ok,2026-12-10T14:26:39.182656+00:00
 Bytecode Alliance Blog,RSS/Atom,wasm-official,en,True,https://bytecodealliance.org/feed.xml,ok,2026-12-10T14:26:39.182656+00:00
 Chrome Developers,RSS/Atom,web-official,en,True,https://developer.chrome.com/static/blog/feed.xml,ok,2026-12-10T14:26:39.182656+00:00
@@ -212,7 +212,7 @@ Microsoft Security Blog,RSS/Atom,security-research,en,True,https://www.microsoft
 Google Security Blog,RSS/Atom,security-research,en,True,https://security.googleblog.com/feeds/posts/default?alt=rss,ok,2026-12-10T14:26:39.182656+00:00
 Google Research Blog,RSS/Atom,research,en,True,https://research.google/blog/rss/,ok,2026-12-10T14:26:39.182656+00:00
 Cloudflare Blog,RSS/Atom,web-official,en,True,https://blog.cloudflare.com/rss/,ok,2026-12-10T14:26:39.182656+00:00
-NCC Group Research,RSS/Atom,security-research,en,True,https://research.nccgroup.com/feed/,error,2026-12-11T09:13:52.718053+00:00
+NCC Group Research,RSS/Atom,security-research,en,True,https://research.nccgroup.com/feed/,error,2026-12-12T05:52:25.544805+00:00
 Quarkslab Blog,RSS/Atom,security-research,en,True,https://blog.quarkslab.com/feeds/all.atom.xml,ok,2026-12-10T14:26:39.182656+00:00
 Binary Ninja Blog,RSS/Atom,security-research,en,True,https://binary.ninja/feed.xml,ok,2026-12-10T14:26:39.182656+00:00
 PortSwigger Research,RSS/Atom,security-research,en,True,https://portswigger.net/research/rss,ok,2026-12-10T14:26:39.182656+00:00
@@ -228,7 +228,7 @@ Zenn Unity,RSS/Atom,community-ja,ja,True,https://zenn.dev/topics/unity/feed,ok,2
 Zenn WebAssembly,RSS/Atom,community-ja,ja,True,https://zenn.dev/topics/webassembly/feed,ok,2026-12-10T14:26:39.182656+00:00
 Unity Japan Blog,RSS/Atom,community-ja,ja,True,https://blog.unity.com/ja/rss,ok,2026-12-10T14:26:39.182656+00:00
 Habr Programming,RSS/Atom,community-ru,ru,True,https://habr.com/ru/rss/hubs/programming/articles/?fl=ru,ok,2026-12-10T14:26:39.182656+00:00
-Habr Reverse Engineering,RSS/Atom,community-ru,ru,True,https://habr.com/ru/rss/hubs/reverse_engineering/articles/?fl=ru,error,2026-12-11T09:13:52.718053+00:00
+Habr Reverse Engineering,RSS/Atom,community-ru,ru,True,https://habr.com/ru/rss/hubs/reverse_engineering/articles/?fl=ru,error,2026-12-12T05:52:25.544805+00:00
 Habr Information Security,RSS/Atom,community-ru,ru,True,https://habr.com/ru/rss/hubs/infosecurity/articles/?fl=ru,ok,2026-12-10T14:26:39.182656+00:00
 OpenNET,RSS/Atom,community-ru,ru,True,https://www.opennet.ru/opennews/opennews_all.rss,ok,2026-12-10T14:26:39.182656+00:00
 OSChina News,RSS/Atom,community-zh,zh-CN,True,https://www.oschina.net/news/rss,ok,2026-12-10T14:26:39.182656+00:00
@@ -237,17 +237,17 @@ InfoQ Chinese,RSS/Atom,community-zh,zh-CN,True,https://www.infoq.cn/feed,ok,2026
 LinuxFr,RSS/Atom,community-fr,fr,True,https://linuxfr.org/news.atom,ok,2026-12-10T14:26:39.182656+00:00
 Developpez,RSS/Atom,community-fr,fr,True,https://www.developpez.com/index/rss,ok,2026-12-10T14:26:39.182656+00:00
 Heise Developer,RSS/Atom,community-de,de,True,https://www.heise.de/developer/rss/news-atom.xml,ok,2026-12-10T14:26:39.182656+00:00
-Golem,RSS/Atom,community-de,de,True,https://rss.golem.de/rss.php?feed=RSS2.0,ok,2026-12-11T09:13:52.718053+00:00
+Golem,RSS/Atom,community-de,de,True,https://rss.golem.de/rss.php?feed=RSS2.0,ok,2026-12-12T05:52:25.544805+00:00
 Genbeta,RSS/Atom,community-es,es,True,https://www.genbeta.com/index.xml,ok,2026-12-10T14:26:39.182656+00:00
 Xataka,RSS/Atom,community-es,es,True,https://www.xataka.com/index.xml,ok,2026-12-10T14:26:39.182656+00:00
 Diolinux,RSS/Atom,community-pt,pt-BR,True,https://diolinux.com.br/feed,ok,2026-12-10T14:26:39.182656+00:00
 LWN,RSS/Atom,community,en,True,https://lwn.net/headlines/rss,ok,2026-12-10T14:26:39.182656+00:00
 Phoronix,RSS/Atom,community,en,True,https://www.phoronix.com/rss.php,ok,2026-12-10T14:26:39.182656+00:00
-Khronos News,RSS/Atom,standards,en,True,https://www.khronos.org/news/rss/,error,2026-12-11T09:13:52.718053+00:00
+Khronos News,RSS/Atom,standards,en,True,https://www.khronos.org/news/rss/,error,2026-12-12T05:52:25.544805+00:00
 W3C News,RSS/Atom,standards,en,True,https://www.w3.org/news/feed/,ok,2026-12-10T14:26:39.182656+00:00
-arXiv Programming Languages,RSS/Atom,research,en,True,https://export.arxiv.org/rss/cs.PL,error,2026-12-11T09:13:52.718053+00:00
-arXiv Software Engineering,RSS/Atom,research,en,True,https://export.arxiv.org/rss/cs.SE,error,2026-12-11T09:13:52.718053+00:00
-arXiv Cryptography and Security,RSS/Atom,research,en,True,https://export.arxiv.org/rss/cs.CR,ok,2026-12-11T09:13:52.718053+00:00
+arXiv Programming Languages,RSS/Atom,research,en,True,https://export.arxiv.org/rss/cs.PL,error,2026-12-12T05:52:25.544805+00:00
+arXiv Software Engineering,RSS/Atom,research,en,True,https://export.arxiv.org/rss/cs.SE,error,2026-12-12T05:52:25.544805+00:00
+arXiv Cryptography and Security,RSS/Atom,research,en,True,https://export.arxiv.org/rss/cs.CR,error,2026-12-12T05:52:25.544805+00:00
 dev il2cpp,RSS/Atom,community,en,True,https://dev.to/feed/tag/il2cpp,ok,2026-12-10T14:26:39.182656+00:00
 dev csharp,RSS/Atom,community,en,True,https://dev.to/feed/tag/csharp,ok,2026-12-10T14:26:39.182656+00:00
 dev dotnet,RSS/Atom,community,en,True,https://dev.to/feed/tag/dotnet,ok,2026-12-10T14:26:39.182656+00:00
@@ -301,7 +301,7 @@ stack vulkan,RSS/Atom,community,en,True,https://stackoverflow.com/feeds/tag?tagn
 stack debugging,RSS/Atom,community,en,True,https://stackoverflow.com/feeds/tag?tagnames=debugging&sort=newest,ok,2026-12-10T14:26:39.182656+00:00
 stack arm64,RSS/Atom,community,en,True,https://stackoverflow.com/feeds/tag?tagnames=arm64&sort=newest,ok,2026-12-10T14:26:39.182656+00:00
 stack assembly,RSS/Atom,community,en,True,https://stackoverflow.com/feeds/tag?tagnames=assembly&sort=newest,ok,2026-12-10T14:26:39.182656+00:00
-Stack Overflow Japanese,RSS/Atom,community-ja,ja,True,https://ja.stackoverflow.com/feeds/tag?tagnames=unity&sort=newest,error,2026-12-11T09:13:52.718053+00:00
+Stack Overflow Japanese,RSS/Atom,community-ja,ja,True,https://ja.stackoverflow.com/feeds/tag?tagnames=unity&sort=newest,error,2026-12-12T05:52:25.544805+00:00
 Stack Overflow Russian,RSS/Atom,community-ru,ru,True,https://ru.stackoverflow.com/feeds/tag?tagnames=unity3d&sort=newest,ok,2026-12-10T14:26:39.182656+00:00
 Stack Overflow Spanish,RSS/Atom,community-es,es,True,https://es.stackoverflow.com/feeds/tag?tagnames=unity3d&sort=newest,ok,2026-12-10T14:26:39.182656+00:00
 Stack Overflow Portuguese,RSS/Atom,community-pt,pt-BR,True,https://pt.stackoverflow.com/feeds/tag?tagnames=unity3d&sort=newest,ok,2026-12-10T14:26:39.182656+00:00
@@ -310,7 +310,7 @@ Habr Game Development,RSS/Atom,community-ru,ru,True,https://habr.com/ru/rss/hubs
 Habr C++,RSS/Atom,community-ru,ru,True,https://habr.com/ru/rss/hubs/cpp/articles/?fl=ru,ok,2026-12-10T14:26:39.182656+00:00
 Habr .NET,RSS/Atom,community-ru,ru,True,https://habr.com/ru/rss/hubs/net/articles/?fl=ru,ok,2026-12-10T14:26:39.182656+00:00
 Microsoft DevBlogs .NET MAUI,RSS/Atom,dotnet-official,en,True,https://devblogs.microsoft.com/dotnet/category/maui/feed/,ok,2026-12-10T14:26:39.182656+00:00
-Microsoft Developer Blog,RSS/Atom,compiler-official,en,True,https://devblogs.microsoft.com/developers/feed/,error,2026-12-11T09:13:52.718053+00:00
+Microsoft Developer Blog,RSS/Atom,compiler-official,en,True,https://devblogs.microsoft.com/developers/feed/,error,2026-12-12T05:52:25.544805+00:00
 Microsoft Azure SDK Blog,RSS/Atom,compiler-official,en,True,https://devblogs.microsoft.com/azure-sdk/feed/,ok,2026-12-10T14:26:39.182656+00:00
 Google Open Source Blog,RSS/Atom,compiler-official,en,True,https://opensource.googleblog.com/feeds/posts/default?alt=rss,ok,2026-12-10T14:26:39.182656+00:00
 Google Testing Blog,RSS/Atom,compiler-official,en,True,https://testing.googleblog.com/feeds/posts/default?alt=rss,ok,2026-12-10T14:26:39.182656+00:00
@@ -320,13 +320,13 @@ Mozilla Security Blog,RSS/Atom,security-research,en,True,https://blog.mozilla.or
 Mozilla Performance,RSS/Atom,web-official,en,True,https://blog.mozilla.org/performance/feed/,ok,2026-12-10T14:26:39.182656+00:00
 Rust Inside Blog,RSS/Atom,compiler-official,en,True,https://blog.rust-lang.org/inside-rust/feed.xml,ok,2026-12-10T14:26:39.182656+00:00
 Go Blog,RSS/Atom,compiler-official,en,True,https://go.dev/blog/feed.atom,ok,2026-12-10T14:26:39.182656+00:00
-Swift Blog,RSS/Atom,compiler-official,en,True,https://www.swift.org/atom.xml,error,2026-12-11T09:13:52.718053+00:00
+Swift Blog,RSS/Atom,compiler-official,en,True,https://www.swift.org/atom.xml,error,2026-12-12T05:52:25.544805+00:00
 Kotlin Blog,RSS/Atom,compiler-official,en,True,https://blog.jetbrains.com/kotlin/feed/,ok,2026-12-10T14:26:39.182656+00:00
 JetBrains .NET Blog,RSS/Atom,dotnet-official,en,True,https://blog.jetbrains.com/dotnet/feed/,ok,2026-12-10T14:26:39.182656+00:00
 JetBrains CLion,RSS/Atom,compiler-official,en,True,https://blog.jetbrains.com/clion/feed/,ok,2026-12-10T14:26:39.182656+00:00
-arXiv Systems,RSS/Atom,research,en,True,https://export.arxiv.org/rss/cs.OS,error,2026-12-11T09:13:52.718053+00:00
-arXiv Architecture,RSS/Atom,research,en,True,https://export.arxiv.org/rss/cs.AR,error,2026-12-11T09:13:52.718053+00:00
-arXiv Performance,RSS/Atom,research,en,True,https://export.arxiv.org/rss/cs.PF,error,2026-12-11T09:13:52.718053+00:00
+arXiv Systems,RSS/Atom,research,en,True,https://export.arxiv.org/rss/cs.OS,error,2026-12-12T05:52:25.544805+00:00
+arXiv Architecture,RSS/Atom,research,en,True,https://export.arxiv.org/rss/cs.AR,error,2026-12-12T05:52:25.544805+00:00
+arXiv Performance,RSS/Atom,research,en,True,https://export.arxiv.org/rss/cs.PF,error,2026-12-12T05:52:25.544805+00:00
 Unity-Technologies/com.unity.netcode.gameobjects Releases,RSS/Atom,unity-tools,en,True,https://github.com/Unity-Technologies/com.unity.netcode.gameobjects/releases.atom,ok,2026-12-10T14:26:39.182656+00:00
 Unity-Technologies/ml-agents Releases,RSS/Atom,unity-tools,en,True,https://github.com/Unity-Technologies/ml-agents/releases.atom,ok,2026-12-10T14:26:39.182656+00:00
 Unity-Technologies/FPSSample Releases,RSS/Atom,unity-tools,en,True,https://github.com/Unity-Technologies/FPSSample/releases.atom,ok,2026-12-10T14:26:39.182656+00:00
@@ -355,22 +355,22 @@ Stack Overflow ja webassembly,RSS/Atom,technical-community,ja,True,https://ja.st
 Stack Overflow ja .net,RSS/Atom,technical-community,ja,True,https://ja.stackoverflow.com/feeds/tag?tagnames=.net&sort=newest,ok,2026-12-10T14:26:39.182656+00:00
 Stack Overflow ru c#,RSS/Atom,technical-community,ru,True,https://ru.stackoverflow.com/feeds/tag?tagnames=c%23&sort=newest,ok,2026-12-10T14:26:39.182656+00:00
 Stack Overflow ru android,RSS/Atom,technical-community,ru,True,https://ru.stackoverflow.com/feeds/tag?tagnames=android&sort=newest,ok,2026-12-10T14:26:39.182656+00:00
-Stack Overflow ru ios,RSS/Atom,technical-community,ru,True,https://ru.stackoverflow.com/feeds/tag?tagnames=ios&sort=newest,ok,2026-12-10T14:26:39.182656+00:00
+Stack Overflow ru ios,RSS/Atom,technical-community,ru,True,https://ru.stackoverflow.com/feeds/tag?tagnames=ios&sort=newest,error,2026-12-12T05:52:25.544805+00:00
 Stack Overflow ru webgl,RSS/Atom,technical-community,ru,True,https://ru.stackoverflow.com/feeds/tag?tagnames=webgl&sort=newest,ok,2026-12-10T14:26:39.182656+00:00
-Stack Overflow ru webassembly,RSS/Atom,technical-community,ru,True,https://ru.stackoverflow.com/feeds/tag?tagnames=webassembly&sort=newest,ok,2026-12-10T14:26:39.182656+00:00
+Stack Overflow ru webassembly,RSS/Atom,technical-community,ru,True,https://ru.stackoverflow.com/feeds/tag?tagnames=webassembly&sort=newest,error,2026-12-12T05:52:25.544805+00:00
 Stack Overflow ru .net,RSS/Atom,technical-community,ru,True,https://ru.stackoverflow.com/feeds/tag?tagnames=.net&sort=newest,ok,2026-12-10T14:26:39.182656+00:00
 Stack Overflow es c#,RSS/Atom,technical-community,es,True,https://es.stackoverflow.com/feeds/tag?tagnames=c%23&sort=newest,ok,2026-12-10T14:26:39.182656+00:00
 Stack Overflow es android,RSS/Atom,technical-community,es,True,https://es.stackoverflow.com/feeds/tag?tagnames=android&sort=newest,ok,2026-12-10T14:26:39.182656+00:00
-Stack Overflow es ios,RSS/Atom,technical-community,es,True,https://es.stackoverflow.com/feeds/tag?tagnames=ios&sort=newest,ok,2026-12-11T09:13:52.718053+00:00
-Stack Overflow es webgl,RSS/Atom,technical-community,es,True,https://es.stackoverflow.com/feeds/tag?tagnames=webgl&sort=newest,error,2026-12-11T09:13:52.718053+00:00
-Stack Overflow es webassembly,RSS/Atom,technical-community,es,True,https://es.stackoverflow.com/feeds/tag?tagnames=webassembly&sort=newest,error,2026-12-11T09:13:52.718053+00:00
+Stack Overflow es ios,RSS/Atom,technical-community,es,True,https://es.stackoverflow.com/feeds/tag?tagnames=ios&sort=newest,error,2026-12-12T05:52:25.544805+00:00
+Stack Overflow es webgl,RSS/Atom,technical-community,es,True,https://es.stackoverflow.com/feeds/tag?tagnames=webgl&sort=newest,error,2026-12-12T05:52:25.544805+00:00
+Stack Overflow es webassembly,RSS/Atom,technical-community,es,True,https://es.stackoverflow.com/feeds/tag?tagnames=webassembly&sort=newest,error,2026-12-12T05:52:25.544805+00:00
 Stack Overflow es .net,RSS/Atom,technical-community,es,True,https://es.stackoverflow.com/feeds/tag?tagnames=.net&sort=newest,ok,2026-12-11T09:13:52.718053+00:00
 Stack Overflow pt c#,RSS/Atom,technical-community,pt,True,https://pt.stackoverflow.com/feeds/tag?tagnames=c%23&sort=newest,ok,2026-12-11T09:13:52.718053+00:00
-Stack Overflow pt android,RSS/Atom,technical-community,pt,True,https://pt.stackoverflow.com/feeds/tag?tagnames=android&sort=newest,error,2026-12-11T09:13:52.718053+00:00
-Stack Overflow pt ios,RSS/Atom,technical-community,pt,True,https://pt.stackoverflow.com/feeds/tag?tagnames=ios&sort=newest,error,2026-12-11T09:13:52.718053+00:00
-Stack Overflow pt webgl,RSS/Atom,technical-community,pt,True,https://pt.stackoverflow.com/feeds/tag?tagnames=webgl&sort=newest,error,2026-12-11T09:13:52.718053+00:00
-Stack Overflow pt webassembly,RSS/Atom,technical-community,pt,True,https://pt.stackoverflow.com/feeds/tag?tagnames=webassembly&sort=newest,error,2026-12-11T09:13:52.718053+00:00
-Stack Overflow pt .net,RSS/Atom,technical-community,pt,True,https://pt.stackoverflow.com/feeds/tag?tagnames=.net&sort=newest,error,2026-12-11T09:13:52.718053+00:00
+Stack Overflow pt android,RSS/Atom,technical-community,pt,True,https://pt.stackoverflow.com/feeds/tag?tagnames=android&sort=newest,error,2026-12-12T05:52:25.544805+00:00
+Stack Overflow pt ios,RSS/Atom,technical-community,pt,True,https://pt.stackoverflow.com/feeds/tag?tagnames=ios&sort=newest,error,2026-12-12T05:52:25.544805+00:00
+Stack Overflow pt webgl,RSS/Atom,technical-community,pt,True,https://pt.stackoverflow.com/feeds/tag?tagnames=webgl&sort=newest,error,2026-12-12T05:52:25.544805+00:00
+Stack Overflow pt webassembly,RSS/Atom,technical-community,pt,True,https://pt.stackoverflow.com/feeds/tag?tagnames=webassembly&sort=newest,error,2026-12-12T05:52:25.544805+00:00
+Stack Overflow pt .net,RSS/Atom,technical-community,pt,True,https://pt.stackoverflow.com/feeds/tag?tagnames=.net&sort=newest,error,2026-12-12T05:52:25.544805+00:00
 GitHub Hot IL2CPP Projects,GitHub Search,github-hot-il2cpp,en,True,"il2cpp in:name,description,readme created:>={since} archived:false fork:false",ok,2026-07-24T04:37:48.426658+00:00
 GitHub Hot Unity Reverse Engineering,GitHub Search,github-hot-unity,en,True,"""unity reverse engineering"" in:name,description,readme created:>={since} archived:false fork:false",ok,2026-11-25T09:54:07.993998+00:00
 GitHub Hot Android Reverse Engineering,GitHub Search,github-hot-mobile,en,True,topic:android-reverse-engineering created:>={since} archived:false fork:false,ok,2026-12-08T11:54:38.340588+00:00
@@ -381,5 +381,5 @@ GitHub Hot Decompilers,GitHub Search,github-hot-decompiler,en,True,topic:decompi
 GitHub Hot Binary Analysis,GitHub Search,github-hot-re,en,True,topic:binary-analysis created:>={since} archived:false fork:false,ok,2026-07-24T04:37:48.426658+00:00
 GitHub Hot WebAssembly Tools,GitHub Search,github-hot-wasm,en,True,topic:webassembly created:>={since} archived:false fork:false,ok,2026-07-24T04:37:48.426658+00:00
 GitHub Hot Program Analysis,GitHub Search,github-hot-research,en,True,"""program analysis"" in:name,description,readme created:>={since} archived:false fork:false",ok,2026-07-24T04:37:48.426658+00:00
-Hacker News Technical Top Stories,Hacker News,community-hot,en,True,topstories,ok,2026-12-11T09:13:52.718053+00:00
-Show HN Reverse Engineering Tools,Hacker News,community-hot,en,True,showstories,ok,2026-12-11T09:13:52.718053+00:00
+Hacker News Technical Top Stories,Hacker News,community-hot,en,True,topstories,ok,2026-12-12T05:52:25.544805+00:00
+Show HN Reverse Engineering Tools,Hacker News,community-hot,en,True,showstories,ok,2026-12-12T05:52:25.544805+00:00
