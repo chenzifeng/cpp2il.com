@@ -237,7 +237,7 @@ InfoQ Chinese,RSS/Atom,community-zh,zh-CN,True,https://www.infoq.cn/feed,ok,2026
 LinuxFr,RSS/Atom,community-fr,fr,True,https://linuxfr.org/news.atom,ok,2026-12-10T14:26:39.182656+00:00
 Developpez,RSS/Atom,community-fr,fr,True,https://www.developpez.com/index/rss,ok,2026-12-10T14:26:39.182656+00:00
 Heise Developer,RSS/Atom,community-de,de,True,https://www.heise.de/developer/rss/news-atom.xml,ok,2026-12-10T14:26:39.182656+00:00
-Golem,RSS/Atom,community-de,de,True,https://rss.golem.de/rss.php?feed=RSS2.0,ok,2026-12-16T05:55:46.074561+00:00
+Golem,RSS/Atom,community-de,de,True,https://rss.golem.de/rss.php?feed=RSS2.0,ok,2026-12-16T17:10:51.244163+00:00
 Genbeta,RSS/Atom,community-es,es,True,https://www.genbeta.com/index.xml,ok,2026-12-10T14:26:39.182656+00:00
 Xataka,RSS/Atom,community-es,es,True,https://www.xataka.com/index.xml,ok,2026-12-10T14:26:39.182656+00:00
 Diolinux,RSS/Atom,community-pt,pt-BR,True,https://diolinux.com.br/feed,ok,2026-12-10T14:26:39.182656+00:00
@@ -247,7 +247,7 @@ Khronos News,RSS/Atom,standards,en,True,https://www.khronos.org/news/rss/,error,
 W3C News,RSS/Atom,standards,en,True,https://www.w3.org/news/feed/,ok,2026-12-10T14:26:39.182656+00:00
 arXiv Programming Languages,RSS/Atom,research,en,True,https://export.arxiv.org/rss/cs.PL,error,2026-12-12T05:52:25.544805+00:00
 arXiv Software Engineering,RSS/Atom,research,en,True,https://export.arxiv.org/rss/cs.SE,error,2026-12-12T22:06:22.621100+00:00
-arXiv Cryptography and Security,RSS/Atom,research,en,True,https://export.arxiv.org/rss/cs.CR,error,2026-12-16T05:55:46.074561+00:00
+arXiv Cryptography and Security,RSS/Atom,research,en,True,https://export.arxiv.org/rss/cs.CR,error,2026-12-16T17:10:51.244163+00:00
 dev il2cpp,RSS/Atom,community,en,True,https://dev.to/feed/tag/il2cpp,ok,2026-12-10T14:26:39.182656+00:00
 dev csharp,RSS/Atom,community,en,True,https://dev.to/feed/tag/csharp,ok,2026-12-10T14:26:39.182656+00:00
 dev dotnet,RSS/Atom,community,en,True,https://dev.to/feed/tag/dotnet,ok,2026-12-10T14:26:39.182656+00:00
@@ -364,9 +364,9 @@ Stack Overflow es android,RSS/Atom,technical-community,es,True,https://es.stacko
 Stack Overflow es ios,RSS/Atom,technical-community,es,True,https://es.stackoverflow.com/feeds/tag?tagnames=ios&sort=newest,ok,2026-12-12T22:06:22.621100+00:00
 Stack Overflow es webgl,RSS/Atom,technical-community,es,True,https://es.stackoverflow.com/feeds/tag?tagnames=webgl&sort=newest,ok,2026-12-13T13:24:33.043358+00:00
 Stack Overflow es webassembly,RSS/Atom,technical-community,es,True,https://es.stackoverflow.com/feeds/tag?tagnames=webassembly&sort=newest,error,2026-12-12T05:52:25.544805+00:00
-Stack Overflow es .net,RSS/Atom,technical-community,es,True,https://es.stackoverflow.com/feeds/tag?tagnames=.net&sort=newest,ok,2026-12-14T07:50:55.240517+00:00
-Stack Overflow pt c#,RSS/Atom,technical-community,pt,True,https://pt.stackoverflow.com/feeds/tag?tagnames=c%23&sort=newest,ok,2026-12-16T05:55:46.074561+00:00
-Stack Overflow pt android,RSS/Atom,technical-community,pt,True,https://pt.stackoverflow.com/feeds/tag?tagnames=android&sort=newest,ok,2026-12-16T05:55:46.074561+00:00
+Stack Overflow es .net,RSS/Atom,technical-community,es,True,https://es.stackoverflow.com/feeds/tag?tagnames=.net&sort=newest,error,2026-12-16T17:10:51.244163+00:00
+Stack Overflow pt c#,RSS/Atom,technical-community,pt,True,https://pt.stackoverflow.com/feeds/tag?tagnames=c%23&sort=newest,error,2026-12-16T17:10:51.244163+00:00
+Stack Overflow pt android,RSS/Atom,technical-community,pt,True,https://pt.stackoverflow.com/feeds/tag?tagnames=android&sort=newest,error,2026-12-16T17:10:51.244163+00:00
 Stack Overflow pt ios,RSS/Atom,technical-community,pt,True,https://pt.stackoverflow.com/feeds/tag?tagnames=ios&sort=newest,error,2026-12-12T05:52:25.544805+00:00
 Stack Overflow pt webgl,RSS/Atom,technical-community,pt,True,https://pt.stackoverflow.com/feeds/tag?tagnames=webgl&sort=newest,error,2026-12-12T05:52:25.544805+00:00
 Stack Overflow pt webassembly,RSS/Atom,technical-community,pt,True,https://pt.stackoverflow.com/feeds/tag?tagnames=webassembly&sort=newest,error,2026-12-12T05:52:25.544805+00:00
@@ -381,5 +381,5 @@ GitHub Hot Decompilers,GitHub Search,github-hot-decompiler,en,True,topic:decompi
 GitHub Hot Binary Analysis,GitHub Search,github-hot-re,en,True,topic:binary-analysis created:>={since} archived:false fork:false,ok,2026-07-24T04:37:48.426658+00:00
 GitHub Hot WebAssembly Tools,GitHub Search,github-hot-wasm,en,True,topic:webassembly created:>={since} archived:false fork:false,ok,2026-07-24T04:37:48.426658+00:00
 GitHub Hot Program Analysis,GitHub Search,github-hot-research,en,True,"""program analysis"" in:name,description,readme created:>={since} archived:false fork:false",ok,2026-07-24T04:37:48.426658+00:00
-Hacker News Technical Top Stories,Hacker News,community-hot,en,True,topstories,ok,2026-12-16T05:55:46.074561+00:00
-Show HN Reverse Engineering Tools,Hacker News,community-hot,en,True,showstories,ok,2026-12-16T05:55:46.074561+00:00
+Hacker News Technical Top Stories,Hacker News,community-hot,en,True,topstories,ok,2026-12-16T17:10:51.244163+00:00
+Show HN Reverse Engineering Tools,Hacker News,community-hot,en,True,showstories,ok,2026-12-16T17:10:51.244163+00:00
