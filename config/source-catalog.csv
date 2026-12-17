@@ -237,7 +237,7 @@ InfoQ Chinese,RSS/Atom,community-zh,zh-CN,True,https://www.infoq.cn/feed,ok,2026
 LinuxFr,RSS/Atom,community-fr,fr,True,https://linuxfr.org/news.atom,ok,2026-12-10T14:26:39.182656+00:00
 Developpez,RSS/Atom,community-fr,fr,True,https://www.developpez.com/index/rss,ok,2026-12-10T14:26:39.182656+00:00
 Heise Developer,RSS/Atom,community-de,de,True,https://www.heise.de/developer/rss/news-atom.xml,ok,2026-12-10T14:26:39.182656+00:00
-Golem,RSS/Atom,community-de,de,True,https://rss.golem.de/rss.php?feed=RSS2.0,ok,2026-12-16T17:10:51.244163+00:00
+Golem,RSS/Atom,community-de,de,True,https://rss.golem.de/rss.php?feed=RSS2.0,ok,2026-12-17T12:57:44.080506+00:00
 Genbeta,RSS/Atom,community-es,es,True,https://www.genbeta.com/index.xml,ok,2026-12-10T14:26:39.182656+00:00
 Xataka,RSS/Atom,community-es,es,True,https://www.xataka.com/index.xml,ok,2026-12-10T14:26:39.182656+00:00
 Diolinux,RSS/Atom,community-pt,pt-BR,True,https://diolinux.com.br/feed,ok,2026-12-10T14:26:39.182656+00:00
@@ -381,5 +381,5 @@ GitHub Hot Decompilers,GitHub Search,github-hot-decompiler,en,True,topic:decompi
 GitHub Hot Binary Analysis,GitHub Search,github-hot-re,en,True,topic:binary-analysis created:>={since} archived:false fork:false,ok,2026-07-24T04:37:48.426658+00:00
 GitHub Hot WebAssembly Tools,GitHub Search,github-hot-wasm,en,True,topic:webassembly created:>={since} archived:false fork:false,ok,2026-07-24T04:37:48.426658+00:00
 GitHub Hot Program Analysis,GitHub Search,github-hot-research,en,True,"""program analysis"" in:name,description,readme created:>={since} archived:false fork:false",ok,2026-07-24T04:37:48.426658+00:00
-Hacker News Technical Top Stories,Hacker News,community-hot,en,True,topstories,ok,2026-12-17T00:02:09.917019+00:00
-Show HN Reverse Engineering Tools,Hacker News,community-hot,en,True,showstories,ok,2026-12-17T00:02:09.917019+00:00
+Hacker News Technical Top Stories,Hacker News,community-hot,en,True,topstories,ok,2026-12-17T12:57:44.080506+00:00
+Show HN Reverse Engineering Tools,Hacker News,community-hot,en,True,showstories,ok,2026-12-17T12:57:44.080506+00:00
