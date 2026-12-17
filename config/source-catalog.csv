@@ -70,7 +70,7 @@ Trail of Bits Blog,RSS/Atom,security-research,en,True,https://blog.trailofbits.c
 Google Project Zero,RSS/Atom,security-research,en,True,https://googleprojectzero.blogspot.com/feeds/posts/default?alt=rss,ok,2026-10-29T07:11:56.055487+00:00
 Reverse Engineering Stack Exchange,RSS/Atom,community-qa,en,True,https://reverseengineering.stackexchange.com/feeds,ok,2026-07-24T04:37:48.426658+00:00
 Unity Discussions Latest,RSS/Atom,unity-community,en,True,https://discussions.unity.com/latest.rss,error,2026-07-25T04:32:00.184860+00:00
-arXiv Reverse Engineering Research,RSS/Atom,research,en,True,https://export.arxiv.org/api/query?search_query=all%3A%22binary%20analysis%22%20OR%20all%3A%22decompilation%22%20OR%20all%3A%22WebAssembly%22%20OR%20all%3A%22program%20analysis%22&start=0&max_results=30&sortBy=submittedDate&sortOrder=descending,ok,2026-12-05T09:11:53.827307+00:00
+arXiv Reverse Engineering Research,RSS/Atom,research,en,True,https://export.arxiv.org/api/query?search_query=all%3A%22binary%20analysis%22%20OR%20all%3A%22decompilation%22%20OR%20all%3A%22WebAssembly%22%20OR%20all%3A%22program%20analysis%22&start=0&max_results=30&sortBy=submittedDate&sortOrder=descending,error,2026-12-17T00:02:09.917019+00:00
 Unity-Technologies/Addressables-Sample Releases,RSS/Atom,unity-tools,en,True,https://github.com/Unity-Technologies/Addressables-Sample/releases.atom,ok,2026-12-10T14:26:39.182656+00:00
 Unity-Technologies/AssetBundles-Browser Releases,RSS/Atom,unity-tools,en,True,https://github.com/Unity-Technologies/AssetBundles-Browser/releases.atom,ok,2026-12-10T14:26:39.182656+00:00
 Unity-Technologies/Unity-Robotics-Hub Releases,RSS/Atom,unity-tools,en,True,https://github.com/Unity-Technologies/Unity-Robotics-Hub/releases.atom,ok,2026-12-10T14:26:39.182656+00:00
@@ -199,7 +199,7 @@ google/dawn Releases,RSS/Atom,compiler-tools,en,True,https://github.com/google/d
 google/angle Releases,RSS/Atom,compiler-tools,en,True,https://github.com/google/angle/releases.atom,ok,2026-12-10T14:26:39.182656+00:00
 shader-slang/slang Releases,RSS/Atom,compiler-tools,en,True,https://github.com/shader-slang/slang/releases.atom,ok,2026-12-10T14:26:39.182656+00:00
 Android Developers Blog,RSS/Atom,mobile-official,en,True,https://android-developers.googleblog.com/feeds/posts/default?alt=rss,ok,2026-12-10T14:26:39.182656+00:00
-Apple Developer News,RSS/Atom,mobile-official,en,True,https://developer.apple.com/news/rss/news.rss,ok,2026-12-16T05:55:46.074561+00:00
+Apple Developer News,RSS/Atom,mobile-official,en,True,https://developer.apple.com/news/rss/news.rss,ok,2026-12-17T00:02:09.917019+00:00
 LLVM Blog,RSS/Atom,compiler-official,en,True,https://blog.llvm.org/feed.xml,error,2026-12-12T05:52:25.544805+00:00
 Rust Blog,RSS/Atom,compiler-official,en,True,https://blog.rust-lang.org/feed.xml,ok,2026-12-10T14:26:39.182656+00:00
 Bytecode Alliance Blog,RSS/Atom,wasm-official,en,True,https://bytecodealliance.org/feed.xml,ok,2026-12-10T14:26:39.182656+00:00
@@ -216,7 +216,7 @@ NCC Group Research,RSS/Atom,security-research,en,True,https://research.nccgroup.
 Quarkslab Blog,RSS/Atom,security-research,en,True,https://blog.quarkslab.com/feeds/all.atom.xml,ok,2026-12-10T14:26:39.182656+00:00
 Binary Ninja Blog,RSS/Atom,security-research,en,True,https://binary.ninja/feed.xml,ok,2026-12-10T14:26:39.182656+00:00
 PortSwigger Research,RSS/Atom,security-research,en,True,https://portswigger.net/research/rss,ok,2026-12-10T14:26:39.182656+00:00
-SANS ISC,RSS/Atom,security-research,en,True,https://isc.sans.edu/rssfeed.xml,ok,2026-12-10T14:26:39.182656+00:00
+SANS ISC,RSS/Atom,security-research,en,True,https://isc.sans.edu/rssfeed.xml,error,2026-12-17T00:02:09.917019+00:00
 Stack Overflow Unity,RSS/Atom,community,en,True,https://stackoverflow.com/feeds/tag?tagnames=unity-game-engine&sort=newest,ok,2026-12-10T14:26:39.182656+00:00
 Stack Overflow WebAssembly,RSS/Atom,community,en,True,https://stackoverflow.com/feeds/tag?tagnames=webassembly&sort=newest,ok,2026-12-10T14:26:39.182656+00:00
 Stack Overflow IL2CPP,RSS/Atom,community,en,True,https://stackoverflow.com/feeds/tag?tagnames=il2cpp&sort=newest,ok,2026-12-10T14:26:39.182656+00:00
@@ -247,7 +247,7 @@ Khronos News,RSS/Atom,standards,en,True,https://www.khronos.org/news/rss/,error,
 W3C News,RSS/Atom,standards,en,True,https://www.w3.org/news/feed/,ok,2026-12-10T14:26:39.182656+00:00
 arXiv Programming Languages,RSS/Atom,research,en,True,https://export.arxiv.org/rss/cs.PL,error,2026-12-12T05:52:25.544805+00:00
 arXiv Software Engineering,RSS/Atom,research,en,True,https://export.arxiv.org/rss/cs.SE,error,2026-12-12T22:06:22.621100+00:00
-arXiv Cryptography and Security,RSS/Atom,research,en,True,https://export.arxiv.org/rss/cs.CR,error,2026-12-16T17:10:51.244163+00:00
+arXiv Cryptography and Security,RSS/Atom,research,en,True,https://export.arxiv.org/rss/cs.CR,error,2026-12-17T00:02:09.917019+00:00
 dev il2cpp,RSS/Atom,community,en,True,https://dev.to/feed/tag/il2cpp,ok,2026-12-10T14:26:39.182656+00:00
 dev csharp,RSS/Atom,community,en,True,https://dev.to/feed/tag/csharp,ok,2026-12-10T14:26:39.182656+00:00
 dev dotnet,RSS/Atom,community,en,True,https://dev.to/feed/tag/dotnet,ok,2026-12-10T14:26:39.182656+00:00
@@ -364,9 +364,9 @@ Stack Overflow es android,RSS/Atom,technical-community,es,True,https://es.stacko
 Stack Overflow es ios,RSS/Atom,technical-community,es,True,https://es.stackoverflow.com/feeds/tag?tagnames=ios&sort=newest,ok,2026-12-12T22:06:22.621100+00:00
 Stack Overflow es webgl,RSS/Atom,technical-community,es,True,https://es.stackoverflow.com/feeds/tag?tagnames=webgl&sort=newest,ok,2026-12-13T13:24:33.043358+00:00
 Stack Overflow es webassembly,RSS/Atom,technical-community,es,True,https://es.stackoverflow.com/feeds/tag?tagnames=webassembly&sort=newest,error,2026-12-12T05:52:25.544805+00:00
-Stack Overflow es .net,RSS/Atom,technical-community,es,True,https://es.stackoverflow.com/feeds/tag?tagnames=.net&sort=newest,error,2026-12-16T17:10:51.244163+00:00
-Stack Overflow pt c#,RSS/Atom,technical-community,pt,True,https://pt.stackoverflow.com/feeds/tag?tagnames=c%23&sort=newest,error,2026-12-16T17:10:51.244163+00:00
-Stack Overflow pt android,RSS/Atom,technical-community,pt,True,https://pt.stackoverflow.com/feeds/tag?tagnames=android&sort=newest,error,2026-12-16T17:10:51.244163+00:00
+Stack Overflow es .net,RSS/Atom,technical-community,es,True,https://es.stackoverflow.com/feeds/tag?tagnames=.net&sort=newest,ok,2026-12-17T00:02:09.917019+00:00
+Stack Overflow pt c#,RSS/Atom,technical-community,pt,True,https://pt.stackoverflow.com/feeds/tag?tagnames=c%23&sort=newest,ok,2026-12-17T00:02:09.917019+00:00
+Stack Overflow pt android,RSS/Atom,technical-community,pt,True,https://pt.stackoverflow.com/feeds/tag?tagnames=android&sort=newest,ok,2026-12-17T00:02:09.917019+00:00
 Stack Overflow pt ios,RSS/Atom,technical-community,pt,True,https://pt.stackoverflow.com/feeds/tag?tagnames=ios&sort=newest,error,2026-12-12T05:52:25.544805+00:00
 Stack Overflow pt webgl,RSS/Atom,technical-community,pt,True,https://pt.stackoverflow.com/feeds/tag?tagnames=webgl&sort=newest,error,2026-12-12T05:52:25.544805+00:00
 Stack Overflow pt webassembly,RSS/Atom,technical-community,pt,True,https://pt.stackoverflow.com/feeds/tag?tagnames=webassembly&sort=newest,error,2026-12-12T05:52:25.544805+00:00
@@ -381,5 +381,5 @@ GitHub Hot Decompilers,GitHub Search,github-hot-decompiler,en,True,topic:decompi
 GitHub Hot Binary Analysis,GitHub Search,github-hot-re,en,True,topic:binary-analysis created:>={since} archived:false fork:false,ok,2026-07-24T04:37:48.426658+00:00
 GitHub Hot WebAssembly Tools,GitHub Search,github-hot-wasm,en,True,topic:webassembly created:>={since} archived:false fork:false,ok,2026-07-24T04:37:48.426658+00:00
 GitHub Hot Program Analysis,GitHub Search,github-hot-research,en,True,"""program analysis"" in:name,description,readme created:>={since} archived:false fork:false",ok,2026-07-24T04:37:48.426658+00:00
-Hacker News Technical Top Stories,Hacker News,community-hot,en,True,topstories,ok,2026-12-16T17:10:51.244163+00:00
-Show HN Reverse Engineering Tools,Hacker News,community-hot,en,True,showstories,ok,2026-12-16T17:10:51.244163+00:00
+Hacker News Technical Top Stories,Hacker News,community-hot,en,True,topstories,ok,2026-12-17T00:02:09.917019+00:00
+Show HN Reverse Engineering Tools,Hacker News,community-hot,en,True,showstories,ok,2026-12-17T00:02:09.917019+00:00
