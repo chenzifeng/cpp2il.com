@@ -27,7 +27,7 @@ jobs:
           persist-credentials: false
       - run: python -m pip install -r requirements.txt
       - name: Restore provider cooldowns from last content run
-        uses: actions/cache/restore@5a3ec84eff668545956fd18022155c47e93e2684
+        uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9
         with:
           path: reports/ai-router-state.json
           key: ai-router-v1-${{ github.run_id }}-${{ github.run_attempt }}
