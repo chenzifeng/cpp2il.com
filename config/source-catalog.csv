@@ -361,14 +361,14 @@ Stack Overflow ru webassembly,RSS/Atom,technical-community,ru,True,https://ru.st
 Stack Overflow ru .net,RSS/Atom,technical-community,ru,True,https://ru.stackoverflow.com/feeds/tag?tagnames=.net&sort=newest,ok,2026-12-10T14:26:39.182656+00:00
 Stack Overflow es c#,RSS/Atom,technical-community,es,True,https://es.stackoverflow.com/feeds/tag?tagnames=c%23&sort=newest,ok,2026-12-10T14:26:39.182656+00:00
 Stack Overflow es android,RSS/Atom,technical-community,es,True,https://es.stackoverflow.com/feeds/tag?tagnames=android&sort=newest,ok,2026-12-10T14:26:39.182656+00:00
-Stack Overflow es ios,RSS/Atom,technical-community,es,True,https://es.stackoverflow.com/feeds/tag?tagnames=ios&sort=newest,error,2026-12-20T12:08:18.828294+00:00
+Stack Overflow es ios,RSS/Atom,technical-community,es,True,https://es.stackoverflow.com/feeds/tag?tagnames=ios&sort=newest,ok,2026-12-20T17:18:11.658187+00:00
 Stack Overflow es webgl,RSS/Atom,technical-community,es,True,https://es.stackoverflow.com/feeds/tag?tagnames=webgl&sort=newest,ok,2026-12-13T13:24:33.043358+00:00
 Stack Overflow es webassembly,RSS/Atom,technical-community,es,True,https://es.stackoverflow.com/feeds/tag?tagnames=webassembly&sort=newest,error,2026-12-12T05:52:25.544805+00:00
 Stack Overflow es .net,RSS/Atom,technical-community,es,True,https://es.stackoverflow.com/feeds/tag?tagnames=.net&sort=newest,ok,2026-12-17T00:02:09.917019+00:00
 Stack Overflow pt c#,RSS/Atom,technical-community,pt,True,https://pt.stackoverflow.com/feeds/tag?tagnames=c%23&sort=newest,ok,2026-12-17T00:02:09.917019+00:00
 Stack Overflow pt android,RSS/Atom,technical-community,pt,True,https://pt.stackoverflow.com/feeds/tag?tagnames=android&sort=newest,ok,2026-12-17T00:02:09.917019+00:00
 Stack Overflow pt ios,RSS/Atom,technical-community,pt,True,https://pt.stackoverflow.com/feeds/tag?tagnames=ios&sort=newest,error,2026-12-12T05:52:25.544805+00:00
-Stack Overflow pt webgl,RSS/Atom,technical-community,pt,True,https://pt.stackoverflow.com/feeds/tag?tagnames=webgl&sort=newest,error,2026-12-20T12:08:18.828294+00:00
+Stack Overflow pt webgl,RSS/Atom,technical-community,pt,True,https://pt.stackoverflow.com/feeds/tag?tagnames=webgl&sort=newest,ok,2026-12-20T17:18:11.658187+00:00
 Stack Overflow pt webassembly,RSS/Atom,technical-community,pt,True,https://pt.stackoverflow.com/feeds/tag?tagnames=webassembly&sort=newest,ok,2026-12-20T12:08:18.828294+00:00
 Stack Overflow pt .net,RSS/Atom,technical-community,pt,True,https://pt.stackoverflow.com/feeds/tag?tagnames=.net&sort=newest,error,2026-12-12T05:52:25.544805+00:00
 GitHub Hot IL2CPP Projects,GitHub Search,github-hot-il2cpp,en,True,"il2cpp in:name,description,readme created:>={since} archived:false fork:false",ok,2026-07-24T04:37:48.426658+00:00
@@ -381,5 +381,5 @@ GitHub Hot Decompilers,GitHub Search,github-hot-decompiler,en,True,topic:decompi
 GitHub Hot Binary Analysis,GitHub Search,github-hot-re,en,True,topic:binary-analysis created:>={since} archived:false fork:false,ok,2026-07-24T04:37:48.426658+00:00
 GitHub Hot WebAssembly Tools,GitHub Search,github-hot-wasm,en,True,topic:webassembly created:>={since} archived:false fork:false,ok,2026-07-24T04:37:48.426658+00:00
 GitHub Hot Program Analysis,GitHub Search,github-hot-research,en,True,"""program analysis"" in:name,description,readme created:>={since} archived:false fork:false",ok,2026-07-24T04:37:48.426658+00:00
-Hacker News Technical Top Stories,Hacker News,community-hot,en,True,topstories,ok,2026-12-20T12:08:18.828294+00:00
-Show HN Reverse Engineering Tools,Hacker News,community-hot,en,True,showstories,ok,2026-12-20T12:08:18.828294+00:00
+Hacker News Technical Top Stories,Hacker News,community-hot,en,True,topstories,ok,2026-12-20T17:18:11.658187+00:00
+Show HN Reverse Engineering Tools,Hacker News,community-hot,en,True,showstories,ok,2026-12-20T17:18:11.658187+00:00
