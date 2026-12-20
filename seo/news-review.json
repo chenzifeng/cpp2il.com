@@ -133,6 +133,13 @@
       "relevance": 5,
       "risk": "low"
     },
+    "3087dfd2fdedf491df335e24215473764bc64d38165156f6d942477275ce4fa7": {
+      "decision": "approve",
+      "id": "4a4034686b345676512930da595c461505d88a48b6468b74358b2daf3891af53",
+      "quality": 100,
+      "relevance": 100,
+      "risk": "low"
+    },
     "325e87f20ccb64ca8d3c9dbae4d46600ab89a301f8c5d569092914e9eea4f4a3": {
       "decision": "approve",
       "id": "71dd7c2f13e074a99f23feaae1546bca805b9770c1295db0b9030fb90cb97e03",
@@ -357,11 +364,25 @@
       "relevance": 96,
       "risk": "low"
     },
+    "9811066d5c44f09cb5b3fced4cff12ea0df39cf1e555ff8cda623386cd2bb95d": {
+      "decision": "reject",
+      "id": "0975bd112284a2b951349d468af0f426f4cda3b5e878e20bdad5869544098428",
+      "quality": 60,
+      "relevance": 30,
+      "risk": "low"
+    },
     "9e3588b77c2d617e654c3eeb3695c238ef152dc1f33f520e5523a97886f67a55": {
       "decision": "reject",
       "id": "39f61355814f3591836873afab43fd962142312072f147eeadffe7cc2b309bfd",
       "quality": 65,
       "relevance": 15,
+      "risk": "low"
+    },
+    "a289db3cd39d45d53bf4c9f71736923f0ba91677436884c1ce8e3b5ddcc0b60a": {
+      "decision": "approve",
+      "id": "f3455fdceba5381d14bc6854c84881abc544ce2d03fca2b8b8099874a120691c",
+      "quality": 100,
+      "relevance": 100,
       "risk": "low"
     },
     "a3eb69263e2a9d16cdc6e6b4a954814d0e1f55499a88a2d7371d961074b9b361": {
@@ -377,6 +398,13 @@
       "quality": 100,
       "relevance": 100,
       "risk": "low"
+    },
+    "aedbea189956ff1044fe54fcbd34a41cd352dc2473f0e76ef4f4a1469d9c17f1": {
+      "decision": "approve",
+      "id": "e46ebe23ebe8e0fa39dbd74b79c09cd5d76a41d7b0fe7f5df4ab1acd2a0c6810",
+      "quality": 95,
+      "relevance": 90,
+      "risk": "high"
     },
     "b0304d0e82c0f2eee65b1c302bc325dae8f5cb04fc1d9ab9dd7d1a4551d46489": {
       "decision": "approve",
@@ -455,6 +483,27 @@
       "relevance": 40,
       "risk": "low"
     },
+    "c9650f9d373ec5e0e74a9aa212a20cb28ab631a9c8a9a2c7e2ebc04466e1061d": {
+      "decision": "reject",
+      "id": "6054079e56324b7e80751065d60c50ba7b37bd4227ce42b9726b34af1ac1b58f",
+      "quality": 10,
+      "relevance": 30,
+      "risk": "high"
+    },
+    "ca425e85e9e516e1b0a5acdb6045efabe77409f0b74bff05a6c2db76ba0b6a9f": {
+      "decision": "reject",
+      "id": "760bf58e7a674e279f04485442e6cbd1ecc9a769dfad330a697344597e9f9a3d",
+      "quality": 80,
+      "relevance": 10,
+      "risk": "high"
+    },
+    "d4116cab746fa103619c61ac6aea1614a21682ba432303b20ae1ac3de276d6d4": {
+      "decision": "approve",
+      "id": "210062c29ab413a917f7cbbe4588c6a4f8f565826024e7f4abfd63a6c144b407",
+      "quality": 100,
+      "relevance": 100,
+      "risk": "low"
+    },
     "e383648a36ae870468852756a1aa45aee00b8246cf02a569b5bb8df8e1f545c4": {
       "decision": "approve",
       "id": "659c65cf5d8a20bca176b72c323d83acbefe9fe95d6cefb76e1dba4ef4eaec07",
@@ -497,6 +546,20 @@
       "relevance": 42,
       "risk": "low"
     },
+    "eaecd0580130393ab7d1c7c3d9587f523dc835f3a6ad1a0516020b06c809bd4d": {
+      "decision": "approve",
+      "id": "08b82b020560f05ab46cb0640379445e3b47e6e770168312eef7ee130cc5a95f",
+      "quality": 90,
+      "relevance": 90,
+      "risk": "low"
+    },
+    "eb2dc1332c60a253df8be7fa5aa81b3f57179ee3d0f657336b05eb78ff26d5db": {
+      "decision": "approve",
+      "id": "0f15d9f5e500d4fc32956d254f3737ae68ccb339910d37c10d152908ebbae935",
+      "quality": 95,
+      "relevance": 95,
+      "risk": "low"
+    },
     "ec5c9a56ecd1fb38c502c66526d30eceffee68ff781d53aa63ac6d45b4725dbb": {
       "decision": "reject",
       "id": "6b357aecf78cd61c5c977656dbc76899f34c87614556a260cf0d3d6dc7cbe049",
@@ -524,6 +587,13 @@
       "quality": 0,
       "relevance": 0,
       "risk": "medium"
+    },
+    "effcd7db439a2e3ac2bb6780a325b449d28275712c64bcb88a2fbdc4b3e7433b": {
+      "decision": "approve",
+      "id": "7b588a3f9efe6b05e40f4bdfd82797594acf748e9129cfac4b8bcc0347c53a64",
+      "quality": 80,
+      "relevance": 85,
+      "risk": "low"
     },
     "f16efb91a1ee6714c2c2cb63884901b4485066d5fd962ba2079792cb507bfefc": {
       "decision": "approve",
