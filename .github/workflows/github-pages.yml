@@ -31,7 +31,7 @@ jobs:
       - run: python -m unittest discover -s tests -q
       - run: node tests/language-detect.test.js
       - run: python scripts/site_build.py && python scripts/validate_site.py
-      - uses: actions/upload-pages-artifact@v3.0.1
+      - uses: actions/upload-pages-artifact@v5.0.0
         with:
           path: dist
   deploy:
