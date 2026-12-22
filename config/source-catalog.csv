@@ -247,7 +247,7 @@ Khronos News,RSS/Atom,standards,en,True,https://www.khronos.org/news/rss/,error,
 W3C News,RSS/Atom,standards,en,True,https://www.w3.org/news/feed/,ok,2026-12-10T14:26:39.182656+00:00
 arXiv Programming Languages,RSS/Atom,research,en,True,https://export.arxiv.org/rss/cs.PL,error,2026-12-12T05:52:25.544805+00:00
 arXiv Software Engineering,RSS/Atom,research,en,True,https://export.arxiv.org/rss/cs.SE,error,2026-12-12T22:06:22.621100+00:00
-arXiv Cryptography and Security,RSS/Atom,research,en,True,https://export.arxiv.org/rss/cs.CR,ok,2026-12-21T15:08:35.767480+00:00
+arXiv Cryptography and Security,RSS/Atom,research,en,True,https://export.arxiv.org/rss/cs.CR,ok,2026-12-22T13:56:22.193060+00:00
 dev il2cpp,RSS/Atom,community,en,True,https://dev.to/feed/tag/il2cpp,ok,2026-12-10T14:26:39.182656+00:00
 dev csharp,RSS/Atom,community,en,True,https://dev.to/feed/tag/csharp,ok,2026-12-10T14:26:39.182656+00:00
 dev dotnet,RSS/Atom,community,en,True,https://dev.to/feed/tag/dotnet,ok,2026-12-10T14:26:39.182656+00:00
@@ -381,5 +381,5 @@ GitHub Hot Decompilers,GitHub Search,github-hot-decompiler,en,True,topic:decompi
 GitHub Hot Binary Analysis,GitHub Search,github-hot-re,en,True,topic:binary-analysis created:>={since} archived:false fork:false,ok,2026-07-24T04:37:48.426658+00:00
 GitHub Hot WebAssembly Tools,GitHub Search,github-hot-wasm,en,True,topic:webassembly created:>={since} archived:false fork:false,ok,2026-07-24T04:37:48.426658+00:00
 GitHub Hot Program Analysis,GitHub Search,github-hot-research,en,True,"""program analysis"" in:name,description,readme created:>={since} archived:false fork:false",ok,2026-07-24T04:37:48.426658+00:00
-Hacker News Technical Top Stories,Hacker News,community-hot,en,True,topstories,ok,2026-12-22T00:30:23.781110+00:00
-Show HN Reverse Engineering Tools,Hacker News,community-hot,en,True,showstories,ok,2026-12-22T00:30:23.781110+00:00
+Hacker News Technical Top Stories,Hacker News,community-hot,en,True,topstories,ok,2026-12-22T13:56:22.193060+00:00
+Show HN Reverse Engineering Tools,Hacker News,community-hot,en,True,showstories,ok,2026-12-22T13:56:22.193060+00:00
