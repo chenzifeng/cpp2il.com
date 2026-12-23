@@ -70,7 +70,7 @@ Trail of Bits Blog,RSS/Atom,security-research,en,True,https://blog.trailofbits.c
 Google Project Zero,RSS/Atom,security-research,en,True,https://googleprojectzero.blogspot.com/feeds/posts/default?alt=rss,ok,2026-10-29T07:11:56.055487+00:00
 Reverse Engineering Stack Exchange,RSS/Atom,community-qa,en,True,https://reverseengineering.stackexchange.com/feeds,ok,2026-07-24T04:37:48.426658+00:00
 Unity Discussions Latest,RSS/Atom,unity-community,en,True,https://discussions.unity.com/latest.rss,error,2026-07-25T04:32:00.184860+00:00
-arXiv Reverse Engineering Research,RSS/Atom,research,en,True,https://export.arxiv.org/api/query?search_query=all%3A%22binary%20analysis%22%20OR%20all%3A%22decompilation%22%20OR%20all%3A%22WebAssembly%22%20OR%20all%3A%22program%20analysis%22&start=0&max_results=30&sortBy=submittedDate&sortOrder=descending,error,2026-12-23T05:56:50.484398+00:00
+arXiv Reverse Engineering Research,RSS/Atom,research,en,True,https://export.arxiv.org/api/query?search_query=all%3A%22binary%20analysis%22%20OR%20all%3A%22decompilation%22%20OR%20all%3A%22WebAssembly%22%20OR%20all%3A%22program%20analysis%22&start=0&max_results=30&sortBy=submittedDate&sortOrder=descending,ok,2026-12-23T13:43:29.114229+00:00
 Unity-Technologies/Addressables-Sample Releases,RSS/Atom,unity-tools,en,True,https://github.com/Unity-Technologies/Addressables-Sample/releases.atom,ok,2026-12-10T14:26:39.182656+00:00
 Unity-Technologies/AssetBundles-Browser Releases,RSS/Atom,unity-tools,en,True,https://github.com/Unity-Technologies/AssetBundles-Browser/releases.atom,ok,2026-12-10T14:26:39.182656+00:00
 Unity-Technologies/Unity-Robotics-Hub Releases,RSS/Atom,unity-tools,en,True,https://github.com/Unity-Technologies/Unity-Robotics-Hub/releases.atom,ok,2026-12-10T14:26:39.182656+00:00
@@ -381,5 +381,5 @@ GitHub Hot Decompilers,GitHub Search,github-hot-decompiler,en,True,topic:decompi
 GitHub Hot Binary Analysis,GitHub Search,github-hot-re,en,True,topic:binary-analysis created:>={since} archived:false fork:false,ok,2026-07-24T04:37:48.426658+00:00
 GitHub Hot WebAssembly Tools,GitHub Search,github-hot-wasm,en,True,topic:webassembly created:>={since} archived:false fork:false,ok,2026-07-24T04:37:48.426658+00:00
 GitHub Hot Program Analysis,GitHub Search,github-hot-research,en,True,"""program analysis"" in:name,description,readme created:>={since} archived:false fork:false",ok,2026-07-24T04:37:48.426658+00:00
-Hacker News Technical Top Stories,Hacker News,community-hot,en,True,topstories,ok,2026-12-23T05:56:50.484398+00:00
-Show HN Reverse Engineering Tools,Hacker News,community-hot,en,True,showstories,ok,2026-12-23T05:56:50.484398+00:00
+Hacker News Technical Top Stories,Hacker News,community-hot,en,True,topstories,ok,2026-12-23T13:43:29.114229+00:00
+Show HN Reverse Engineering Tools,Hacker News,community-hot,en,True,showstories,ok,2026-12-23T13:43:29.114229+00:00
