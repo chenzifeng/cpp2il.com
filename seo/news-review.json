@@ -427,6 +427,13 @@
       "relevance": 0,
       "risk": "high"
     },
+    "81f46b18447e3efeb23d1f3fd86cb695cfe80b0fb5098ecaee61d115b2549741": {
+      "decision": "reject",
+      "id": "0f15d9f5e500d4fc32956d254f3737ae68ccb339910d37c10d152908ebbae935",
+      "quality": 30,
+      "relevance": 30,
+      "risk": "high"
+    },
     "851a3e70750b388d42ff565a5a25d4bee682f940b9e8871c21f9e4da9025dc5e": {
       "decision": "approve",
       "id": "8399d703228dc42070910d6cf81acb907865631cdd14cb7bc1a0416117d5a5f3",
@@ -616,12 +623,26 @@
       "relevance": 85,
       "risk": "low"
     },
+    "bdbefdbb78a9ef80de08fb2f7f90578e66dd979d330afa9764b80e0987a85014": {
+      "decision": "reject",
+      "id": "e46ebe23ebe8e0fa39dbd74b79c09cd5d76a41d7b0fe7f5df4ab1acd2a0c6810",
+      "quality": 35,
+      "relevance": 35,
+      "risk": "medium"
+    },
     "beffd9e43466fa9642b55bc069dc028501d7f64a470741067968e587dff7ad2d": {
       "decision": "approve",
       "id": "62b7ae5ab6faf0981082c8430183f5a34d53d11b11aa935b3076d8fad784db58",
       "quality": 80,
       "relevance": 85,
       "risk": "low"
+    },
+    "c2358fad7b7362176fdbb2f1080b732069ae61b099d6e66770b15772241fa6df": {
+      "decision": "reject",
+      "id": "c1828c416a91b22f1f4dbce204480434e0a7b27402a7267f97a9fb7b136d9096",
+      "quality": 30,
+      "relevance": 30,
+      "risk": "high"
     },
     "c396eb7f243c1104714ec54893bd5d106d508159c288a6e675976325afd1732b": {
       "decision": "reject",
