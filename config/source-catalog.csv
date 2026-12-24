@@ -324,7 +324,7 @@ Swift Blog,RSS/Atom,compiler-official,en,True,https://www.swift.org/atom.xml,err
 Kotlin Blog,RSS/Atom,compiler-official,en,True,https://blog.jetbrains.com/kotlin/feed/,ok,2026-12-10T14:26:39.182656+00:00
 JetBrains .NET Blog,RSS/Atom,dotnet-official,en,True,https://blog.jetbrains.com/dotnet/feed/,ok,2026-12-10T14:26:39.182656+00:00
 JetBrains CLion,RSS/Atom,compiler-official,en,True,https://blog.jetbrains.com/clion/feed/,ok,2026-12-10T14:26:39.182656+00:00
-arXiv Systems,RSS/Atom,research,en,True,https://export.arxiv.org/rss/cs.OS,ok,2026-12-24T13:48:05.461489+00:00
+arXiv Systems,RSS/Atom,research,en,True,https://export.arxiv.org/rss/cs.OS,ok,2026-12-24T22:50:23.860207+00:00
 arXiv Architecture,RSS/Atom,research,en,True,https://export.arxiv.org/rss/cs.AR,ok,2026-12-23T05:56:50.484398+00:00
 arXiv Performance,RSS/Atom,research,en,True,https://export.arxiv.org/rss/cs.PF,ok,2026-12-23T05:56:50.484398+00:00
 Unity-Technologies/com.unity.netcode.gameobjects Releases,RSS/Atom,unity-tools,en,True,https://github.com/Unity-Technologies/com.unity.netcode.gameobjects/releases.atom,ok,2026-12-10T14:26:39.182656+00:00
@@ -381,5 +381,5 @@ GitHub Hot Decompilers,GitHub Search,github-hot-decompiler,en,True,topic:decompi
 GitHub Hot Binary Analysis,GitHub Search,github-hot-re,en,True,topic:binary-analysis created:>={since} archived:false fork:false,ok,2026-07-24T04:37:48.426658+00:00
 GitHub Hot WebAssembly Tools,GitHub Search,github-hot-wasm,en,True,topic:webassembly created:>={since} archived:false fork:false,ok,2026-07-24T04:37:48.426658+00:00
 GitHub Hot Program Analysis,GitHub Search,github-hot-research,en,True,"""program analysis"" in:name,description,readme created:>={since} archived:false fork:false",ok,2026-07-24T04:37:48.426658+00:00
-Hacker News Technical Top Stories,Hacker News,community-hot,en,True,topstories,ok,2026-12-24T05:59:03.434401+00:00
-Show HN Reverse Engineering Tools,Hacker News,community-hot,en,True,showstories,ok,2026-12-23T22:53:42.696987+00:00
+Hacker News Technical Top Stories,Hacker News,community-hot,en,True,topstories,ok,2026-12-24T22:50:23.860207+00:00
+Show HN Reverse Engineering Tools,Hacker News,community-hot,en,True,showstories,ok,2026-12-24T22:50:23.860207+00:00
