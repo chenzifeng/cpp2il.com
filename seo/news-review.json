@@ -252,6 +252,13 @@
       "relevance": 10,
       "risk": "high"
     },
+    "3b43a633758fda85b493b8cddd6bab7ffd840bef85087aee11703482e26e8b6c": {
+      "decision": "reject",
+      "id": "e46ebe23ebe8e0fa39dbd74b79c09cd5d76a41d7b0fe7f5df4ab1acd2a0c6810",
+      "quality": 35,
+      "relevance": 15,
+      "risk": "medium"
+    },
     "3f551cf7394330fe24413e6a3fb9d64079c4d1da038eec8a9539f5901280e979": {
       "decision": "reject",
       "id": "b425b45614469b4508104aca4cc45e9b82c0e69e33da5d193c197e8ba7346843",
@@ -454,6 +461,13 @@
       "quality": 20,
       "relevance": 90,
       "risk": "high"
+    },
+    "801aeafa0aa1ea7234a5b2cb2d00ee3ad5eb6190a49b31cf7e2a03dfda9656fb": {
+      "decision": "reject",
+      "id": "f62b8f61993f39421f316639278ad7c6d38bcf71e2d8000547adc72f7dd9b257",
+      "quality": 55,
+      "relevance": 25,
+      "risk": "medium"
     },
     "80c037164c5bcb234973a138b20b18894165b5859e17ee63bd4d2967e61f7088": {
       "decision": "reject",
@@ -665,6 +679,13 @@
       "relevance": 0,
       "risk": "high"
     },
+    "baa12b1a3582dc8d81a8d046cb8980e12143e816355d76317ac3e66df7e3d0dd": {
+      "decision": "reject",
+      "id": "c1828c416a91b22f1f4dbce204480434e0a7b27402a7267f97a9fb7b136d9096",
+      "quality": 50,
+      "relevance": 20,
+      "risk": "medium"
+    },
     "bacd05bd6fa50fb7ebcb1341486a45c043719a7ce298e310b7f1350b84006b38": {
       "decision": "approve",
       "id": "68348653b6d173102169544db7cb71d8aad31fc9e27f14c09a337cf9885a1718",
@@ -714,6 +735,13 @@
       "relevance": 5,
       "risk": "high"
     },
+    "c420eecf4c07e7b5385120a37dd468ad83aec0d1c97a9be4726f97139bbdfa70": {
+      "decision": "reject",
+      "id": "0f15d9f5e500d4fc32956d254f3737ae68ccb339910d37c10d152908ebbae935",
+      "quality": 30,
+      "relevance": 10,
+      "risk": "medium"
+    },
     "c4f7440337b2317ecda564ca7332aa2a04909f08ea240c4e73abb8bfabdd89b6": {
       "decision": "reject",
       "id": "b2be1e68f1f7560924bf35e83467f996a7f475eb5bb4c165607986c9c44debd7",
@@ -726,6 +754,13 @@
       "id": "32b81df953a03ab71f55a8fcb61bdb529a8aa762b88cadd6f96506ef8ed08696",
       "quality": 20,
       "relevance": 90,
+      "risk": "high"
+    },
+    "c5c2b129038671e21f797fd2e2ac9f194a1aecf80d0a1401b05bd7d845d96cf4": {
+      "decision": "reject",
+      "id": "6ad53a1cb01cbe482a93a0e17caa6ae28de361e506479a61c7471547b0e49671",
+      "quality": 40,
+      "relevance": 5,
       "risk": "high"
     },
     "c6f469c547f66b0a68c4900048dd90142d31d16607566ad807c1089a6de29acf": {
