@@ -231,7 +231,7 @@ Habr Programming,RSS/Atom,community-ru,ru,True,https://habr.com/ru/rss/hubs/prog
 Habr Reverse Engineering,RSS/Atom,community-ru,ru,True,https://habr.com/ru/rss/hubs/reverse_engineering/articles/?fl=ru,error,2026-12-12T05:52:25.544805+00:00
 Habr Information Security,RSS/Atom,community-ru,ru,True,https://habr.com/ru/rss/hubs/infosecurity/articles/?fl=ru,ok,2026-12-10T14:26:39.182656+00:00
 OpenNET,RSS/Atom,community-ru,ru,True,https://www.opennet.ru/opennews/opennews_all.rss,ok,2026-12-10T14:26:39.182656+00:00
-OSChina News,RSS/Atom,community-zh,zh-CN,True,https://www.oschina.net/news/rss,ok,2026-12-10T14:26:39.182656+00:00
+OSChina News,RSS/Atom,community-zh,zh-CN,True,https://www.oschina.net/news/rss,ok,2026-12-31T06:13:44.267506+00:00
 CNBlogs Site,RSS/Atom,community-zh,zh-CN,True,https://www.cnblogs.com/rss,ok,2026-12-10T14:26:39.182656+00:00
 InfoQ Chinese,RSS/Atom,community-zh,zh-CN,True,https://www.infoq.cn/feed,ok,2026-12-10T14:26:39.182656+00:00
 LinuxFr,RSS/Atom,community-fr,fr,True,https://linuxfr.org/news.atom,ok,2026-12-10T14:26:39.182656+00:00
@@ -373,7 +373,7 @@ Stack Overflow pt webassembly,RSS/Atom,technical-community,pt,True,https://pt.st
 Stack Overflow pt .net,RSS/Atom,technical-community,pt,True,https://pt.stackoverflow.com/feeds/tag?tagnames=.net&sort=newest,error,2026-12-12T05:52:25.544805+00:00
 GitHub Hot IL2CPP Projects,GitHub Search,github-hot-il2cpp,en,True,"il2cpp in:name,description,readme created:>={since} archived:false fork:false",ok,2026-07-24T04:37:48.426658+00:00
 GitHub Hot Unity Reverse Engineering,GitHub Search,github-hot-unity,en,True,"""unity reverse engineering"" in:name,description,readme created:>={since} archived:false fork:false",ok,2026-11-25T09:54:07.993998+00:00
-GitHub Hot Android Reverse Engineering,GitHub Search,github-hot-mobile,en,True,topic:android-reverse-engineering created:>={since} archived:false fork:false,ok,2026-12-30T06:16:11.660593+00:00
+GitHub Hot Android Reverse Engineering,GitHub Search,github-hot-mobile,en,True,topic:android-reverse-engineering created:>={since} archived:false fork:false,ok,2026-12-31T06:13:44.267506+00:00
 GitHub Hot iOS Reverse Engineering,GitHub Search,github-hot-mobile,en,True,"""ios reverse engineering"" in:name,description,readme created:>={since} archived:false fork:false",ok,2026-12-19T11:58:51.334404+00:00
 GitHub Hot Ghidra Extensions,GitHub Search,github-hot-re,en,True,"ghidra in:name,description,readme created:>={since} archived:false fork:false",ok,2026-07-24T04:37:48.426658+00:00
 GitHub Hot Frida Tools,GitHub Search,github-hot-dynamic,en,True,"frida in:name,description,readme created:>={since} archived:false fork:false",ok,2026-07-24T04:37:48.426658+00:00
@@ -381,5 +381,5 @@ GitHub Hot Decompilers,GitHub Search,github-hot-decompiler,en,True,topic:decompi
 GitHub Hot Binary Analysis,GitHub Search,github-hot-re,en,True,topic:binary-analysis created:>={since} archived:false fork:false,ok,2026-07-24T04:37:48.426658+00:00
 GitHub Hot WebAssembly Tools,GitHub Search,github-hot-wasm,en,True,topic:webassembly created:>={since} archived:false fork:false,ok,2026-07-24T04:37:48.426658+00:00
 GitHub Hot Program Analysis,GitHub Search,github-hot-research,en,True,"""program analysis"" in:name,description,readme created:>={since} archived:false fork:false",ok,2026-07-24T04:37:48.426658+00:00
-Hacker News Technical Top Stories,Hacker News,community-hot,en,True,topstories,ok,2026-12-30T23:36:44.591317+00:00
-Show HN Reverse Engineering Tools,Hacker News,community-hot,en,True,showstories,ok,2026-12-30T23:36:44.591317+00:00
+Hacker News Technical Top Stories,Hacker News,community-hot,en,True,topstories,ok,2026-12-31T06:13:44.267506+00:00
+Show HN Reverse Engineering Tools,Hacker News,community-hot,en,True,showstories,ok,2026-12-31T06:13:44.267506+00:00
